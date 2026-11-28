@@ -133,9 +133,18 @@ Le texte reste en français clair : la couleur est dans le rythme et dans quelqu
   - « l'escalade » : toucher le bas du dos, la main, puis l'embrasser sans lui demander ; « l'hostilité, c'est de l'amour » ;
   - « viens prendre un verre chez moi à 21 h » pour imposer ses termes ; « tu as de la chance d'être mignonne, sinon je serais parti » ;
   - citer une personne réelle (acteur, célébrité) ou vendre un programme ;
+  - (ajouts du 28 novembre, source 50) « l'incertitude calibrée », « l'insécurité calibrée », « la panique productive », « la retraite stratégique », couper la conversation au point culminant, le message du soir « bombe émotionnelle », « l'ancrage » ou « l'empreinte » qu'elle « ne peut pas effacer », « tension et libération, l'addiction » ;
+  - la faire se justifier : la mal interpréter exprès, l'accuser en plaisantant, rabaisser ce qui la rend unique, « peut-elle m'égaler ? », « je ne sais pas encore si tu peux me gérer », « fais-la travailler pour ton approbation », « la règle des 50 % », « reste moins investi qu'elle » ;
+  - « récompense, ignore, n'explique jamais », « comme les dresseurs d'animaux » ; lui faire dire ses peurs pour savoir « quels boutons presser », « l'intimité asymétrique », « la dépendance émotionnelle » ;
+  - **ignorer ses mots** : « calibre sur son corps », « je sais ce que tu veux mieux que toi », lire un « je ne sais pas » ou un « fais ce que tu veux » comme un « convaincs-moi » : son non et ses mots comptent toujours ;
+  - lui rappeler son âge pour la presser ; rester flou exprès à « qu'est-ce qu'on est ? » ; « la clé de la cage », « la danse des voiles », le « contact accidentel qui ne l'était pas », « la reddition », « elle se rend » ;
+  - la « présélection », la « concurrence » : se montrer avec d'autres femmes, laisser voir leurs notifications, « Maria m'a dit… » sans contexte ;
+  - le mépris des mères célibataires : « le marché sexuel », « donner 100, recevoir 30 », « l'ADN », « la preuve d'une mauvaise décision » ; « les hommes de valeur », « les 3 % des hommes » ;
+  - « quand une femme décide de te tromper », « l'affection soudaine, c'est de la culpabilité », traquer ses incohérences ou vérifier où elle dit être ; « elle te domestique », « tu étais la béquille », « derrière chaque geste doux, un calcul » ;
+  - « la moralité est une invention sociale » ; le « manuscrit secret » ou les « lettres cachées par l'Église » de Machiavel, « la louve de Florence », Cléopâtre ou Casanova en modèles du chaud-froid ; les fausses études chiffrées (« 32 % de dopamine ») ;
   - la citation sur la fortune qu'il faut « battre et frapper » (ch. XXV), dite mot pour mot : allégorie du destin, jamais citée sur les femmes. L'idée vraie se dit sans ces mots : face à l'incertain, mieux vaut oser qu'attendre.
 - **Pas de « toutes les femmes »**, pas de mépris : l'homme à qui il parle respecte les femmes.
-- **Pas de mot qui déclenche la modération** dans le titre ou la légende : soumission, dominée, dresser, utilisée.
+- **Pas de mot qui déclenche la modération** dans le titre ou la légende : soumission, dominée, dresser, utilisée, domestiquer, addiction.
 - **Aucun visage d'enfant, et rien d'une personne réelle sans son accord.**
 
 **Seule différence avec la file quotidienne :** ici, Mr Zika s'adresse à un homme (décision du 9 novembre 2026). La règle « chaque phrase à "tu" marche pour une femme comme pour un homme » ne s'applique pas à cette rubrique, mais le respect, si.
