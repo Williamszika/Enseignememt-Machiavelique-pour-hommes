@@ -1,0 +1,456 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-36",
+ "title": "Ne la laisse pas dans le flou",
+ "output": "zm_36_ne_la_laisse_pas_dans_le_flou.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Libreville (telecom antennas, seaside boulevard, company party by the sea), golden hour and blue night light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 136,
+ "character": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE LA LAISSE PAS DANS LE FLOU",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU NE T'ENGAGES PAS. MAIS TU LA GARDES.",
+   "segments": [
+    {
+     "text": "Mon frère… tu ne l'aimes pas assez pour t'engager. Mais tu la gardes pour qu'elle attende.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "engager",
+      "attende"
+     ]
+    },
+    {
+     "text": "Ce soir, si elle demande « qu'est-ce qu'on est ? »… tu changes encore de sujet ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "encore"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Sosthène peut t'éviter de lui voler deux ans.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone screen lighting up on a bedside table at night with a short message, blurred text, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone vibration on wood",
+      "vol": 0.14,
+      "q": "vibration"
+     }
+    },
+    {
+     "prompt": "a wall clock ticking in a dim room, close-up, blue night light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "wind at the top of a telecom mast, distant city traffic",
+      "at": "start",
+      "vol": 0.2,
+      "q": "wind mast"
+     }
+    },
+    {
+     "text": "J'ai un ami, Sosthène. Il est technicien télécom à Libreville.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il voit Bérénice depuis deux ans.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Quand elle demande « qu'est-ce qu'on est ? », il rigole : « Pourquoi mettre un nom ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle attend. Sa brosse à dents est chez lui. C'est pas pour rien.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son collègue Gontran lui dit : « Reste flou. Rappelle-lui ses trente-deux ans. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Sosthène ne fait pas ça. Mais il ne répond pas.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, climbing a red and white telecom mast above Libreville at golden hour, harness and helmet, seen from below and behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a young Gabonese woman sitting on a sofa, seen from behind, face never sharp, looking at a man who looks away, warm lamp",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "two technicians in grey work shirts seen from behind, sitting on a pickup tailgate near an antenna, one talking, sunset",
+     "motion": "push_in",
+     "foley": {
+      "text": "distant traffic and wind",
+      "vol": 0.1,
+      "q": "wind"
+     }
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un vendredi, à la fête de sa boîte, au bord de mer, Bérénice l'accompagne.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son chef demande : « Tu nous présentes madame ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il dit : « Non… c'est une amie. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "amie"
+     ]
+    },
+    {
+     "text": "Bérénice baisse les yeux. Devant toute l'équipe.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le lundi, sur sa table : une trousse. Sa brosse à dents. Et un papier.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Je ne demande pas une bague. Je demande une réponse. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "réponse"
+     ]
+    },
+    {
+     "text": "Silence.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a company party by the sea in Libreville at night, string lights, tables on the sand, people seen from behind",
+     "motion": "push_in",
+     "foley": {
+      "text": "party music and waves at night",
+      "vol": 0.14,
+      "q": "beach party"
+     }
+    },
+    {
+     "prompt": "a young Gabonese woman in a green dress, seen from behind or in profile, face never sharp, lowering her head among a group of people, bokeh lights",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a small zipped toiletry bag and a folded note on a kitchen table, close-up, late afternoon light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, standing still in front of a kitchen table, seen from behind, dusty work boots",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il relit leurs messages. Chaque question, noyée dans une blague.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ça, c'est pas petit dêh. Le flou, c'était pas de la prudence. C'était son jeu.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "jeu"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, close-up, blue light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, sitting on a balcony at night above Libreville, profile, lights of the city below",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, sur le bord de mer, il lui dit : « Je ne suis pas prêt à m'engager. Tu mérites de le savoir aujourd'hui, pas dans deux ans. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle pleure. Elle part. Ça fait mal.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Mais il peut la regarder dans les yeux.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man and a woman seen from behind on a seaside boulevard in Libreville at dusk, a respectful distance between them",
+     "motion": "push_in",
+     "foley": {
+      "text": "waves on the shore",
+      "vol": 0.12,
+      "q": "waves"
+     }
+    },
+    {
+     "prompt": "a woman walking away along the seafront at dusk, seen from behind, the man standing still in the foreground, out of focus",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une trousse posée sur une table lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a window at dawn, Libreville coastline in the distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Elle attend une réponse… ou elle attend que tu oses la dire ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone face down on a table next to a cup of coffee, morning light, nobody touching it",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à la dernière fois qu'elle t'a demandé ce que vous êtes.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on a sea wall at night, seen from behind, waves in the dark",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… le flou exprès, c'est pas de la stratégie. C'est lui faire payer ta peur.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "peur"
+     ]
+    },
+    {
+     "text": "Tu veux construire ? Dis : « Je veux qu'on avance ensemble. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Tu ne veux pas ? Ce soir, dis-le en face : « Je ne suis pas prêt. Tu es libre de choisir. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Et son âge, jamais pour la presser. C'est une menace habillée.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "menace"
+     ]
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre vingt et un du Prince : on estime celui qui se déclare sans réserve. Celui qui reste neutre pour fuir le danger… le plus souvent se perd.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "perd"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, working calmly on a cable cabinet in daylight, profile, tools in hand",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : un oui clair, un non clair, c'est du respect. Un « on verra » de deux ans, c'est un vol.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors dis ce que tu veux. Et laisse-la libre de choisir sa vie !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "vie"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand opening a door wide onto a bright morning street, close-up, strong light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'un autre pose la question à ta place, devant tout le monde.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, walking along the Libreville seafront at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de flou",
+   "segments": [
+    {
+     "text": "Écris « Pas de flou ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Pas de flou"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui dit « on est bien comme ça » depuis deux ans.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on se parle en face.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a small toiletry bag and a folded note on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Si tu ne sais pas ce que tu veux, ne lui vole pas son temps.",
+  "author": "Mr Zika"
+ }
+}

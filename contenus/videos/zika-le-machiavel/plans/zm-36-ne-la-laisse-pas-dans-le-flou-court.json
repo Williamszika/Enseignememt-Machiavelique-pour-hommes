@@ -1,0 +1,232 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-36",
+ "title": "Ne la laisse pas dans le flou",
+ "format": "court (45 à 60 s)",
+ "output": "zm_36_ne_la_laisse_pas_dans_le_flou_court.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Libreville (telecom antennas, seaside boulevard, company party by the sea), golden hour and blue night light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 136,
+ "character": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE LA LAISSE PAS DANS LE FLOU",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU NE T'ENGAGES PAS. MAIS TU LA GARDES.",
+   "segments": [
+    {
+     "text": "Mon frère… tu ne l'aimes pas assez pour t'engager. Mais tu la gardes pour qu'elle attende.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "engager",
+      "attende"
+     ]
+    },
+    {
+     "text": "Tu changes encore de sujet ?",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a wall clock ticking in a dim room, close-up, blue night light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Sosthène, technicien à Libreville. Quand Bérénice demande ce qu'ils sont, il rigole.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "wind at the top of a telecom mast, distant city traffic",
+      "at": "start",
+      "vol": 0.2,
+      "q": "wind mast"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, climbing a red and white telecom mast above Libreville at golden hour, harness and helmet, seen from below and behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "À la fête de sa boîte, son chef demande : « Tu nous présentes madame ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il dit : « C'est une amie. » Elle baisse les yeux.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "amie"
+     ]
+    },
+    {
+     "text": "Le lundi, sur sa table : un papier. « Je demande une réponse. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a company party by the sea in Libreville at night, string lights, tables on the sand, people seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a small zipped toiletry bag and a folded note on a kitchen table, close-up, late afternoon light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : le flou, c'était son jeu.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "jeu"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, close-up, blue light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Je ne suis pas prêt à m'engager. Tu mérites de le savoir aujourd'hui. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle part. Mais c'est propre.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man and a woman seen from behind on a seaside boulevard in Libreville at dusk, a respectful distance between them",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Dis oui ou dis non. Et son âge, jamais pour la presser.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Gabonese man, dark skin, shaved head, wearing a grey telecom technician work shirt with reflective stripes, seen from behind or in profile, face never sharp, walking along the Libreville seafront at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de flou",
+   "segments": [
+    {
+     "text": "Écris « Pas de flou ». Abonne-toi, suis la page, active la cloche : chaque mercredi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Pas de flou"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a small toiletry bag and a folded note on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Si tu ne sais pas ce que tu veux, ne lui vole pas son temps.",
+  "author": "Mr Zika"
+ }
+}

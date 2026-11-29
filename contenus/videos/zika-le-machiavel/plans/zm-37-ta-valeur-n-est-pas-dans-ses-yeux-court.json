@@ -1,0 +1,224 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-37",
+ "title": "Ta valeur n'est pas dans ses yeux",
+ "format": "court (45 à 60 s)",
+ "output": "zm_37_ta_valeur_n_est_pas_dans_ses_yeux_court.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Brussels (Ixelles apartments, rainy streets, gym at dawn), cool grey light with warm interiors, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 137,
+ "character": "a 36-year-old Ivorian man living in Brussels, dark skin, short hair, trimmed beard, wearing a dark wool coat over a light blue shirt, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TA VALEUR N'EST PAS DANS SES YEUX",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU N'AS PLUS DE VIE. TU AS UNE MÉTÉO.",
+   "segments": [
+    {
+     "text": "Mon frère… si ta journée dépend de son sourire, tu n'as plus de vie. Tu as une météo.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "vie",
+      "météo"
+     ]
+    },
+    {
+     "text": "Tu te sens encore nul ce soir ?",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "raindrops running down a window at night, blurred city lights behind, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Lucien, comptable à Bruxelles. Pour Ombeline, il a tout lâché : le foot, la salle.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "rain on a Brussels street, tram bell in the distance",
+      "at": "start",
+      "vol": 0.2,
+      "q": "rain tram"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Ivorian man living in Brussels, dark skin, short hair, trimmed beard, wearing a dark wool coat over a light blue shirt, seen from behind or in profile, face never sharp, at a desk in a Brussels accounting office, spreadsheets on a blurred screen, grey daylight, profile",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "À un dîner, on lui demande sa passion. Il répond : « Euh… elle. » Silence gêné.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "passion"
+     ]
+    },
+    {
+     "text": "Le samedi, elle lui pose son vieux sac de sport sur les genoux : « Tu me manques. Celui qui avait sa vie. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a dinner table in a Brussels apartment at night, candles, guests seen from behind, warm light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a dusty sports bag pulled out from under a bed, old sneakers inside, close-up, morning light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : sa valeur n'était pas dans ses yeux à elle.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "yeux"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Ivorian man living in Brussels, dark skin, short hair, trimmed beard, wearing a dark wool coat over a light blue shirt, seen from behind or in profile, face never sharp, sitting alone at a kitchen table at night, the sports bag at his feet, seen from behind",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il retourne au foot. Et il lui dit : « Tu comptes pour moi. Et ma vie compte aussi. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Ivorian man living in Brussels, dark skin, short hair, trimmed beard, wearing a dark wool coat over a light blue shirt, seen from behind or in profile, face never sharp, in a gym at dawn lifting a barbell, profile, grey light through large windows",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Garde tes amis, ton sport, tes projets.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Ivorian man living in Brussels, dark skin, short hair, trimmed beard, wearing a dark wool coat over a light blue shirt, seen from behind or in profile, face never sharp, walking down a wet Brussels street at sunrise with a sports bag on his shoulder, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je reprends ma vie",
+   "segments": [
+    {
+     "text": "Écris « Je reprends ma vie ». Abonne-toi, suis la page, active la cloche : chaque mercredi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je reprends ma vie"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a football resting on a bench beside a sports bag in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Elle peut aimer ta vie. Elle ne peut pas la vivre à ta place.",
+  "author": "Mr Zika"
+ }
+}

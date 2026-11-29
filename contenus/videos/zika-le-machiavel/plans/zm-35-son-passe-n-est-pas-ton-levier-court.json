@@ -1,0 +1,229 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-35",
+ "title": "Son passé n'est pas ton levier",
+ "format": "court (45 à 60 s)",
+ "output": "zm_35_son_passe_n_est_pas_ton_levier_court.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Treichville bakery before dawn, family courtyard at night), warm oven light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 135,
+ "character": "a 34-year-old Ivorian man, dark skin, short hair, wearing a white baker's apron dusted with flour, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "SON PASSÉ N'EST PAS TON LEVIER",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE T'A CONFIÉ SA BLESSURE. PAS UN COUTEAU.",
+   "segments": [
+    {
+     "text": "Mon frère… elle t'a confié sa blessure. Et toi, tu veux en faire un couteau ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "blessure",
+      "couteau"
+     ]
+    },
+    {
+     "text": "Tu vas t'en servir contre elle ?",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing tightly around an old house key in the dark, close-up, single warm light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Hermann, boulanger à Treichville. Léocadie lui a confié que son père l'a quittée à huit ans.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "bakery before dawn, oven door and dough on wooden table",
+      "at": "start",
+      "vol": 0.2,
+      "q": "bakery"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a white baker's apron dusted with flour, seen from behind or in profile, face never sharp, shaping bread dough on a floured wooden table in a small Treichville bakery before dawn, warm oven glow",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "À un anniversaire, devant la famille, son cousin rigole : « C'est son histoire de papa. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "histoire de papa"
+     ]
+    },
+    {
+     "text": "Lui seul savait.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le soir, elle décolle du frigo de Hermann la photo d'elle avec son père. Et elle part.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an Ivorian family courtyard at night with plastic chairs and string lights, adults seen from behind, no children visible",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a woman's hand peeling an old faded photograph off a fridge door, close-up, cold fridge light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Il comprend : elle ne lui avait pas donné un levier. Elle lui avait donné sa confiance.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "levier",
+      "confiance"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a white baker's apron dusted with flour, seen from behind or in profile, face never sharp, sitting on the edge of a bed in the dark, head in his hands, seen from behind",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Ce que tu m'as confié, c'est à toi. Ça ne sortira plus de ma bouche. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a white baker's apron dusted with flour, seen from behind or in profile, face never sharp, standing at a closed door in an Abidjan street at sunrise, holding a paper bag of fresh bread, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Dans une dispute, parle de la dispute. Jamais de son passé.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a white baker's apron dusted with flour, seen from behind or in profile, face never sharp, walking down a Treichville street at sunrise with a basket of bread, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je garde son secret",
+   "segments": [
+    {
+     "text": "Écris « Je garde son secret ». Abonne-toi, suis la page, active la cloche : chaque mercredi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je garde son secret"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a loaf of bread cooling on a wooden counter in early morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Ce qu'elle t'a confié en pleurant, garde-le comme ta propre parole.",
+  "author": "Mr Zika"
+ }
+}
