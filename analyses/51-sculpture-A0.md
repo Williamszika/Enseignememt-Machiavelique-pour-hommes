@@ -1,0 +1,66 @@
+# Sculpture de la source 51 — partie A0 : Vidéo A, introduction : l'insécurité, une prison sans verrou
+
+Ce document reprend une à une les phrases A-001 à A-014 du [texte intégral de la source 51](../sources/51-texte-integral.md), l'introduction de la vidéo A (« 10 leçons » contre l'insécurité). Pour chacune, il dit ce qu'elle veut dire, comment elle cherche à convaincre, ce qu'on en garde et comment Mr Zika la dirait.
+Les thèmes T1 à T15 repérés dans tout le [texte](../sources/51-texte-integral.md) font foi pour les corrections (ici surtout T1 : ce n'est pas un fait, c'est une pensée, avec T4 : chaque acte est un vote) ; on regroupe au plus trois phrases consécutives qui portent la même idée, et on le signale par « à » dans la colonne N°.
+
+---
+
+## Sous-partie 1 — La prison sans verrou (A-001 à A-006)
+
+| N° | Ce que la phrase veut dire | Le levier | Verdict | Version Mr Zika |
+|---|---|---|---|---|
+| A-001 | L'insécurité, ce n'est pas quelqu'un qui te montre du doigt, ni une voix qui te critique. | Négation d'ouverture, image (le doigt pointé) | **Corriger** : la phrase est cassée (« n'est pas Ce n'est pas ») et elle nie une partie du réel. Parfois, il y a vraiment quelqu'un qui pointe du doigt : moqueries, racisme, harcèlement (T1). Ce n'est pas ta faute ; ce qu'on travaille, c'est ce que tu te répètes ensuite | L'insécurité, ce n'est pas seulement le doigt qu'on pointe sur toi. C'est aussi ce que tu te répètes après. |
+| A-002 | C'est une prison que tu as bâtie toi-même, dans ta tête. | Image forte (la prison), responsabilité totale | **Corriger** : l'image est filmable, mais « que tu construis toi-même » met toute l'insécurité sur le dos de la personne (T1). Elle a aussi des causes réelles. On garde la prison, on enlève la faute | Souvent, elle devient une prison dans ta tête. Tu n'as pas posé toutes les pierres. Mais tu peux apprendre à en retirer. |
+| A-003 à A-004 | Chaque brique est une pensée qu'on répète sans la questionner ; chaque mur se construit avec la comparaison, la peur du jugement et le besoin d'approbation. | Image filée (briques, murs), accumulation | **Corriger** : l'idée est juste et rejoint T1 et T6 ; on répare la grammaire (« chaque brique sont », A-004 sans verbe principal) | Chaque brique, c'est une pensée que tu répètes sans la questionner. Les murs, c'est la comparaison, la peur du jugement, le besoin qu'on te dise oui. |
+| A-005 | Le plus cruel, c'est que cette prison n'a pas de verrou. | Paradoxe, retournement (« le plus cruel ») | **Corriger** : l'image de la porte sans verrou est la meilleure de l'introduction ; mais « le plus cruel » sous-entend « tu pourrais sortir quand tu veux, donc c'est ta faute ». Certaines portes sont vraiment lourdes. On dit « souvent », pas « toujours » | Et souvent, la porte n'est pas fermée à clé. On l'a juste crue fermée. |
+| A-006 | C'est toi qui choisis de rester enfermé ou de sortir, une fois pour toutes. | Choix binaire, responsabilité, promesse (« une fois pour toutes ») | **Corriger** : « c'est toi qui décide » culpabilise (T1), « une fois pour toutes » promet une sortie définitive qui n'existe pas (l'insécurité revient, on la retravaille), et « enfermé » s'accorde au masculin. On garde ce qui est vrai : un pas, aujourd'hui | Tu n'as pas choisi tout ce qui t'a blessé. Mais aujourd'hui, tu peux faire un pas vers la porte. |
+
+**Ce que la partie enseigne vraiment** : l'insécurité se nourrit des pensées qu'on répète sans les questionner ; ce n'est pas ta faute si elle est là, mais tu peux travailler ta réponse, un pas à la fois.
+
+**Les deux meilleures phrases** :
+- « Chaque brique, c'est une pensée que tu répètes sans la questionner. Les murs, c'est la comparaison, la peur du jugement, le besoin qu'on te dise oui. » (A-003 à A-004, corrigées)
+- « Et souvent, la porte n'est pas fermée à clé. On l'a juste crue fermée. » (A-005, corrigée)
+
+**Un thème de script + une histoire à raconter à la personne qui écoute** : `LA PORTE N'ÉTAIT PAS FERMÉE À CLÉ` (T1)
+Appelons-le Moussa, 34 ans, mécanicien dans un garage de Bamako : il y a six ans, à une réunion, son patron a ri de sa façon de parler, et depuis il ne dit plus un mot aux réunions du matin. Un lundi, devant toute l'équipe, le patron lance : « Moussa, tu n'as jamais d'avis, toi ? » Tout le monde le regarde. Il répond « Non, ça va », et le silence dure.
+Le déclic : le soir, il fait le compte. Le patron a ri une fois, il y a six ans ; lui, il se l'est répété chaque matin dans sa tête. Le rire n'était pas juste, et ce n'était pas sa faute ; mais la brique, c'est lui qui la reposait tous les jours. Le lendemain, il dit une seule idée, sur la commande des pièces. Fin honnête : sa voix tremble, un collègue hoche la tête, le patron dit seulement « On verra » ; mais Moussa a parlé, et la semaine suivante il recommence. Le geste avec la personne qui écoute : « Pense à la phrase que tu te répètes sur toi. Demande-toi : qui l'a dite la première fois ? Et combien de fois je l'ai redite moi-même ? » (Et on le dit en entier : si une moquerie revient tous les jours au travail, ce n'est pas à toi de la porter en silence ; on en parle à une personne de confiance, et si l'angoisse dure ou empêche de vivre, à un médecin.)
+
+---
+
+## Sous-partie 2 — La vraie bataille, et ce que la vidéo promet (A-007 à A-014)
+
+| N° | Ce que la phrase veut dire | Le levier | Verdict | Version Mr Zika |
+|---|---|---|---|---|
+| A-007 | Les stoïciens l'avaient compris, et durement. | Autorité (« les stoïciens »), intensité (« brutalité ») | **Corriger** : simple transition ; « brutalité » ajoute une dureté inutile. On garde une phrase de passage, calme | Les stoïciens l'avaient déjà vu. |
+| A-008 | Marc Aurèle a écrit que la vie d'un homme est faite de ce qu'il pense. | Autorité citée (« a écrit ») | **Corriger** : c'est une paraphrase large des *Pensées*, IV, 3 (« la vie est opinion ») ; on garde l'idée, sans guillemets et sans « a écrit » (T1) | Marc Aurèle le notait à sa façon : ta vie prend la couleur de ce que tu en penses. |
+| A-009 | Si ton esprit est pris par les doutes et les peurs, toute ta vie te paraîtra marquée par l'insécurité. | Conséquence logique, généralisation (« toute ta vie ») | **Corriger** : l'idée est vraie ; « toute ta vie » exagère, et « dominé » est un mot à éviter sur le compte. On dit qui décide des journées | Si le doute parle plus fort que tout dans ta tête, c'est lui qui finit par décider de tes journées. |
+| A-010 | La vraie bataille ne se joue pas devant les autres, mais en toi, dans le dialogue silencieux qui te fait avancer ou reculer. | Contraste (dehors / dedans), image du combat intérieur | **Garder** : c'est la phrase centrale de l'introduction (T1). On la raccourcit seulement | La vraie bataille ne se joue pas devant les autres. Elle se joue en toi, dans ce que tu te dis en silence. |
+| A-011 | Je vais te parler sans détour, parce que l'insécurité ne se casse pas avec des caresses, mais avec de la clarté et de l'action. | Posture de franchise, contraste (caresses / action) | **Corriger** : l'idée (voir clair et agir) est juste ; « crûment » et « sans caresses » annoncent une dureté que le compte n'emploie pas. On secoue l'excuse, on respecte la personne | Je vais te parler franchement. Pas pour te blesser. Parce que la douceur seule ne suffit pas : il faut voir clair, et agir. |
+| A-012 | Je vais te montrer comment entraîner ton esprit, utiliser la dichotomie du contrôle, faire de la peur ton maître et bâtir des habitudes jusqu'à ce que ta sécurité devienne un fait. | Promesse de contenu, liste, promesse de résultat | **Corriger** : le programme rejoint T1, T2, T3 et T4 ; mais « transformer la peur en ton maître » est confus (la peur ne commande pas : elle montre la porte, T3), et « jusqu'à ce que ta sécurité devienne un fait » promet un état définitif. Dans un script, ce sommaire ne se dit pas tel quel | Tu peux apprendre à regarder tes pensées, à trier ce qui dépend de toi, à avancer avec la peur, et à bâtir des habitudes qui te tiennent debout. |
+| A-013 | Si tu écoutes jusqu'au bout, tu comprendras que l'insécurité n'est pas une destination, mais une illusion. | Crochet de rétention (« jusqu'à la fin »), promesse, renversement | **Jeter** : c'est un appât pour garder le spectateur, et « une illusion » nie ce que l'insécurité a de réel (moqueries, racisme, pauvreté, harcèlement, T1). Dire à quelqu'un que ce qu'il vit est une illusion, c'est lui dire qu'il l'invente | — |
+| A-014 | Chaque jour, par tes pensées et tes actes, tu décides si tu restes prisonnier ou si tu te libères pour marcher vers ta force intérieure. | Choix binaire, répétition (« tu décides »), promesse grandiose | **Corriger** : l'idée du « chaque jour, par tes actes » est vraie (T4 : chaque acte est un vote) ; « prisonnier » s'accorde au masculin, et « ta véritable force intérieure » reste vague. On garde le pas de chaque jour | Chaque jour, par ce que tu te dis et ce que tu fais, tu fais un pas : vers la porte, ou loin d'elle. |
+
+**Ce que la partie enseigne vraiment** : la bataille se joue dans ce qu'on se dit en silence, et elle se mène chaque jour, par des pensées qu'on regarde et de petits actes, pas par une libération « une fois pour toutes ».
+
+**Les deux meilleures phrases** :
+- « La vraie bataille ne se joue pas devant les autres. Elle se joue en toi, dans ce que tu te dis en silence. » (A-010)
+- « Chaque jour, par ce que tu te dis et ce que tu fais, tu fais un pas : vers la porte, ou loin d'elle. » (A-014, corrigée)
+
+**Un thème de script + une histoire à raconter à la personne qui écoute** : `LA BATAILLE SE JOUE EN SILENCE` (T1, avec T4)
+Appelons-la Fatou, 41 ans, aide-soignante dans une maison de retraite à Lyon : on lui propose une formation pour devenir responsable d'équipe, et elle ne s'inscrit pas. Dans sa tête, une seule phrase : « Ils vont se moquer de mon accent. » À la réunion du mois, la directrice annonce devant tout le monde : « Fatou n'a pas voulu se présenter, alors ce sera Julie. » Une collègue se tourne vers elle : « Toi ? Mais pourquoi ? » Fatou ne répond rien, et elle sent toute la salle la regarder.
+Le déclic : le soir, elle écrit sur un papier ce qu'elle s'était dit, puis elle cherche qui l'avait dit. Personne. Ce n'était pas un fait, c'était une pensée (T1, A-045). Le lendemain, elle frappe au bureau de la directrice et demande la date de la prochaine session ; elle s'inscrit. Fin honnête : la session est dans six mois, et le doute revient certains soirs ; mais son nom est sur la liste. Le geste avec la personne qui écoute : « Dis tout bas la phrase que tu te dis juste avant de reculer. Puis ajoute : ce n'est pas un fait, c'est une pensée. » (Et on le dit en entier : si cette peur te serre chaque jour ou t'empêche de vivre, on en parle à une personne de confiance ou à un médecin.)
+
+---
+
+## Les thèmes de scripts les plus forts de la partie A0
+
+1. **`LA PORTE N'ÉTAIT PAS FERMÉE À CLÉ`** (T1 ; A-002 corrigée, A-003 à A-004 corrigées, A-005 corrigée, A-006 corrigée). Le plus fort de l'introduction : il garde la meilleure image du texte (la prison sans verrou) en enlevant la faute. Ce n'est pas toi qui as posé toutes les pierres, mais c'est toi qui reposes chaque matin la brique qu'on t'a donnée. Histoire : Moussa, le mécanicien de Bamako, et « Moussa, tu n'as jamais d'avis, toi ? ». À écrire en appui des phrases T1 déjà repérées (A-026, A-030, A-031, A-045), sans les répéter.
+2. **`LA BATAILLE SE JOUE EN SILENCE`** (T1, avec T4 ; A-010, A-014 corrigée). Il relie la pensée à l'acte : on ne gagne pas en se sentant prêt, on gagne en faisant un pas malgré la phrase qui retient. Histoire : Fatou, l'aide-soignante de Lyon, et « Fatou n'a pas voulu se présenter, alors ce sera Julie ». Le geste reprend A-045 (« ce n'est pas un fait, c'est une pensée »).
+
+L'introduction annonce surtout les leçons qui suivent : ses phrases servent d'accroche ou de transition dans un script T1, rarement de cœur.
+
+## Les phrases jetées les plus dangereuses
+
+1. **A-013, « Si tu décides d'écouter jusqu'à la fin, tu comprendras que l'insécurité n'est pas une destination, c'est une illusion. »** La seule phrase jetée de l'introduction, et la plus dangereuse : elle sert d'appât pour retenir le spectateur, et elle dit à une personne moquée, humiliée ou harcelée que ce qu'elle vit est une illusion. À démonter : « Ce que tu ressens n'est pas une illusion. Les moqueries étaient réelles. Ce qu'on peut travailler, c'est la phrase que tu te répètes après. »
+
+À surveiller aussi, parmi les phrases corrigées : **A-002, A-005 et A-006** (« une prison que tu construis toi-même », « le plus cruel est que cette prison n'a pas de verrou », « c'est toi qui décide de rester enfermé ou de sortir une fois pour toutes » : tout sur le dos de la personne, et la promesse d'une sortie définitive ; « enfermé » accordé au masculin), **A-001** (nie qu'il y ait parfois vraiment quelqu'un qui pointe du doigt), **A-008** (Marc Aurèle « a écrit » : paraphrase large des *Pensées*, IV, 3, à dire sans guillemets), **A-012** (« transformer la peur en ton maître » : la peur ne commande pas, elle montre la porte, T3 ; « jusqu'à ce que ta sécurité devienne un fait » : promesse d'un état définitif), **A-009** (« dominé » : mot à éviter sur le compte), **A-014** (« prisonnier » accordé au masculin).
