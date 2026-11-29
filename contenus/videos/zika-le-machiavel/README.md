@@ -1,5 +1,7 @@
 # Rubrique « Zika le Machiavel »
 
+> **Règle de Mr Zika (29 novembre 2026) : cet agent écrit et pousse seulement les scripts.** La voix et les vidéos sont faites par l'autre agent, dans le dépôt des vidéos.
+
 > **Règle de Mr Zika (29 novembre 2026) : chaque thème ZM parle de relation** — un homme et une femme, dans leur couple ou leur rencontre. Les thèmes de la vie en général (travail, argent seul, discipline, matins…) vont dans la file stoïcienne et de motivation (`contenus/videos/2min/`).
 
 **Créée le 9 novembre 2026, à la demande de Mr Zika.** C'est une rubrique à part de la file quotidienne de motivation (`../2min/`). Quand Mr Zika envoie un texte, il dit dans quelle rubrique il va. S'il ne le dit pas et que le texte parle de pouvoir, de stratégie ou de Machiavel, l'agent propose cette rubrique. **La décision revient toujours à Mr Zika.**
