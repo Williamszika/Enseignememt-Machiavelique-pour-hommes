@@ -1,0 +1,231 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-41",
+ "title": "Elle sait tout de toi, tu ne sais rien d'elle",
+ "format": "court (45 à 60 s)",
+ "output": "elle_sait_tout_de_toi_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Kinshasa (hospital corridor at night, nurses' station, family wedding hall, small apartment), cool hospital light and warm evening light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 141,
+ "character": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE SAIT TOUT DE TOI, TU NE SAIS RIEN D'ELLE",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE CONNAÎT TON SALAIRE. TOI, PAS MÊME SA MAISON.",
+   "segments": [
+    {
+     "text": "Mon frère… elle connaît ton salaire, tes dettes, tes peurs. Toi, tu ne connais même pas sa maison.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "salaire",
+      "sa maison"
+     ]
+    },
+    {
+     "text": "Tu sais vraiment qui elle est ? Reste avec moi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "vraiment"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a payslip lying on a small wooden table next to a phone, close-up, night lamp light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Dieudonné, infirmier à Kinshasa. Sa copine, Euphrasie, lui pose mille questions.",
+     "pause_after": 0.5,
+     "sfx": {
+      "text": "busy Kinshasa street at dusk with motorbikes and horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city street"
+     }
+    },
+    {
+     "text": "Lui demande : « Et toi ? » Elle : « Tu poses trop de questions. »",
+     "pause_after": 0.7
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, sitting on a sofa at night talking, a woman beside him seen from behind, warm lamp light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Au mariage de sa sœur, sa tante demande : « Elle fait quoi, ta copine ? » Silence.",
+     "pause_after": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a Congolese wedding hall with decorated tables and colorful fabrics, guests seen from behind, warm festive light",
+     "motion": "push_in",
+     "foley": {
+      "text": "wedding party music and chatter",
+      "vol": 0.14,
+      "q": "party crowd"
+     }
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un dimanche, elle lit sa fiche de paie et la glisse dans son sac.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "La nuit, il remplit une fiche patient sur elle. Presque tout est blanc.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "blanc"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a blank medical patient form on a clipboard under a desk lamp at a nurses' station at night, a pen beside it, close-up, no readable text",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « On se connaît à deux. Je te parle de moi quand tu me parles de toi. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "à deux"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, on the phone at a window in morning light, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une confiance à sens unique, c'est pas de l'intimité. Tu ralentis.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ralentis"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing a cardboard file folder firmly on a desk, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, walking down a Kinshasa street at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Et toi ?",
+   "segments": [
+    {
+     "text": "Écris « Et toi ? » en commentaire. Abonne-toi, suis la page, active la cloche : rendez-vous mercredi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Et toi ?"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a clipboard with a closed folder and a pen on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celle qui veut te connaître accepte aussi de se laisser connaître.",
+  "author": "Mr Zika"
+ }
+}

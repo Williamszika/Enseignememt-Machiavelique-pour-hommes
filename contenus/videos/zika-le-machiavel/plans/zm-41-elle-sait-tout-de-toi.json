@@ -1,0 +1,466 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-41",
+ "title": "Elle sait tout de toi, tu ne sais rien d'elle",
+ "output": "elle_sait_tout_de_toi.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Kinshasa (hospital corridor at night, nurses' station, family wedding hall, small apartment), cool hospital light and warm evening light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 141,
+ "character": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE SAIT TOUT DE TOI, TU NE SAIS RIEN D'ELLE",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE CONNAÎT TON SALAIRE. TOI, PAS MÊME SA MAISON.",
+   "segments": [
+    {
+     "text": "Mon frère… elle connaît ton salaire, tes dettes, tes peurs. Toi, tu ne connais même pas sa maison.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "salaire",
+      "sa maison"
+     ]
+    },
+    {
+     "text": "Si on te demande qui elle est… tu sais quoi répondre ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "qui elle est"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Dieudonné peut t'ouvrir les yeux.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a payslip lying on a small wooden table next to a phone, close-up, night lamp light",
+     "motion": "push_in",
+     "foley": {
+      "text": "paper rustle",
+      "vol": 0.12,
+      "q": "paper"
+     }
+    },
+    {
+     "prompt": "a closed apartment door at night in a Kinshasa building corridor, single bulb, seen from a distance",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "busy Kinshasa street at dusk with motorbikes and horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Dieudonné. Infirmier de nuit à Kinshasa.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a une copine : Euphrasie.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Chaque soir, elle demande. Combien tu gagnes ? Tu dois combien ? Tu as peur de quoi ?",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Il répond à tout. Il se croit aimé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Mais quand il demande : « Et toi ? »… elle sourit : « Tu poses trop de questions. »",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Six mois. Il ne sait pas où elle travaille. Jamais vu sa mère.",
+     "pause_after": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, walking down a hospital corridor at night, cool neon light",
+     "motion": "push_in",
+     "foley": {
+      "text": "hospital corridor ambience, distant beeps",
+      "vol": 0.1,
+      "q": "hospital"
+     }
+    },
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, sitting on a sofa at night talking, a woman beside him seen from behind, warm lamp light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a phone screen showing a long chat with many messages on one side and short replies on the other, blurred text, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Pourtant, au mariage de sa sœur, sa tante demande : « Elle fait quoi, ta copine ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Dieudonné ouvre la bouche. Rien ne sort.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Ses cousins rient : « On dit quoi ? Tu ne sais pas ? »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "On dit quoi"
+     ]
+    },
+    {
+     "text": "Il a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un dimanche, elle trouve sa fiche de paie.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle la lit sans demander. Elle la glisse dans son sac.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "sans demander"
+     ]
+    },
+    {
+     "text": "Il demande : « Et ta mère, on la voit quand ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Tu deviens fatigant. » Et elle part.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a Congolese wedding hall with decorated tables and colorful fabrics, guests seen from behind, warm festive light",
+     "motion": "push_in",
+     "foley": {
+      "text": "wedding party music and chatter",
+      "vol": 0.14,
+      "q": "party crowd"
+     }
+    },
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, standing still at a wedding table, an older woman leaning toward him, both seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a young Congolese woman in a colorful wax print dress, seen from behind or in profile, face never sharp, folding a sheet of paper and slipping it into her handbag, close-up on hands",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an empty wooden table in a small apartment, a chair pushed back, a door left ajar, dim light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, à l'hôpital, il est dans son coin, une fiche patient vierge devant lui.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il écrit ce qu'il sait d'elle. Son prénom. Son quartier. C'est tout.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Elle avait tout son dossier. Lui, une feuille blanche.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "feuille blanche"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a blank medical patient form on a clipboard under a desk lamp at a nurses' station at night, a pen beside it, close-up, no readable text",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, sitting alone at a nurses' station at night, head lowered over a clipboard, profile",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui dit : « On se connaît à deux. Je te parle de moi quand tu me parles de toi. Et rends-moi ma fiche de paie. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "à deux"
+     ]
+    },
+    {
+     "text": "Elle se fâche. Elle vient moins. Mais il garde ses projets pour lui, et il dort.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, on the phone at a window in morning light, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, asleep on a bed in a calm room, morning light through curtains, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une feuille blanche lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a window at dawn, the Congo river in the distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Ce que tu sais d'elle… une page, ou une ligne ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a single line of handwriting on an otherwise blank page, close-up, no readable text",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à la dernière chose vraie qu'elle t'a confiée.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on the edge of a bed in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que toutes les femmes font ça. Je dis : celle qui te fait ça, elle te joue.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "te joue"
+     ]
+    },
+    {
+     "text": "Une confiance à sens unique, c'est pas de l'intimité. C'est un dossier qu'on monte sur toi.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "dossier"
+     ]
+    },
+    {
+     "text": "Tu ne mens pas. Tu ne joues pas le mystère. Tu ralentis.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle te questionne ? Tu réponds un peu, puis : « Et toi ? » Si elle esquive toujours, faut pas laisser ça.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Ce soir, garde une chose pour toi.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre dix-huit du Prince : tout le monde voit ce que tu parais… peu touchent ce que tu es.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ce que tu es"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "two coffee cups on a small table, one full and one empty, close-up, soft morning light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, walking out of a hospital at sunrise, bag on his shoulder, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : celle qui t'aime t'ouvre aussi sa porte.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors ferme ton dossier. Et ouvre-le à celle qui ouvre le sien !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "ouvre le sien"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing a cardboard file folder firmly on a desk, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'elle sache ta vie par cœur, sans t'avoir dit la sienne.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing light blue nurse scrubs, seen from behind or in profile, face never sharp, walking down a Kinshasa street at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Et toi ?",
+   "segments": [
+    {
+     "text": "Écris « Et toi ? » en commentaire.",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Et toi ?"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui raconte tout dès le premier mois.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : le mercredi, on se parle entre hommes.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a clipboard with a closed folder and a pen on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celle qui veut te connaître accepte aussi de se laisser connaître.",
+  "author": "Mr Zika"
+ }
+}

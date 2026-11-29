@@ -1,0 +1,471 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-43",
+ "title": "Ni aveugle ni policier",
+ "output": "ni_aveugle_ni_policier.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Abobo cement depot at night, small guard booth, engagement ceremony courtyard), sodium street light and warm festive light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 143,
+ "character": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NI AVEUGLE NI POLICIER",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE T'A TRAHI HIER. ET C'EST CELLE D'AUJOURD'HUI QUI PAIE.",
+   "segments": [
+    {
+     "text": "Mon frère… une femme t'a trahi hier. Et c'est celle d'aujourd'hui que tu mets en prison.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "trahi",
+      "en prison"
+     ]
+    },
+    {
+     "text": "Si elle rentre dix minutes en retard… tu l'interroges comme une suspecte ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "suspecte"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Marcelin peut sauver ton couple.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone screen showing six missed outgoing calls, blurred text, close-up, night",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone ringing tone",
+      "vol": 0.12,
+      "q": "ringback"
+     }
+    },
+    {
+     "prompt": "a small guard booth lit by a single bulb at the gate of a cement depot at night, seen from a distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Abidjan neighborhood at night, distant dogs and motorbikes",
+      "at": "start",
+      "vol": 0.2,
+      "q": "night street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Marcelin. Gardien de nuit à Abobo.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il y a deux ans, sa femme d'avant l'a trompé. Tout le quartier savait. Pas lui.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Aujourd'hui, il a une compagne : Perpétue.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Si elle a dix minutes de retard, il appelle six fois.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Chaque soir : « Tu parlais avec qui ? »",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Avant, il était aveugle. Maintenant, il est policier.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "aveugle",
+      "policier"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, standing at the gate of a cement depot at night, stacks of cement bags behind him, sodium light",
+     "motion": "push_in",
+     "foley": {
+      "text": "metal gate creak",
+      "vol": 0.12,
+      "q": "gate creak"
+     }
+    },
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, sitting in a small guard booth at night holding his phone to his ear, profile",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a phone on a small wooden table in a guard booth, screen lighting up, close-up, night",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Pourtant, aux fiançailles de sa sœur, un homme vient saluer Perpétue.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Marcelin lance, fort : « C'est qui, lui ? »",
+     "pause_after": 0.7,
+     "emphasis": [
+      "C'est qui"
+     ]
+    },
+    {
+     "text": "La famille se tait. Le père : « Son cousin. Ils ont grandi ensemble. »",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Perpétue baisse les yeux. Marcelin a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Une nuit, Perpétue arrive à la guérite avec de l'attiéké.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle pose son téléphone entre eux.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "« Lis, si tu veux. Mais je ne suis pas elle. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "pas elle"
+     ]
+    },
+    {
+     "text": "Il ne touche pas le téléphone. Il le lui rend.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a family engagement ceremony in an Abidjan courtyard, plastic chairs, colorful fabrics, guests seen from behind, warm festive light",
+     "motion": "push_in",
+     "foley": {
+      "text": "family celebration music and chatter",
+      "vol": 0.14,
+      "q": "party crowd"
+     }
+    },
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, standing stiffly among seated family guests, everyone turned toward him, all seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an Ivorian woman in her thirties in a simple pagne dress, seen from behind or in profile, face never sharp, placing a plate of food, a thermos and a phone on a small table in a guard booth at night, close-up on hands",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a phone lying on a small table between two cups, a lit flashlight beside it, close-up, night",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, pendant sa ronde, il comprend.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce n'est pas Perpétue qu'il surveillait. C'était l'autre.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "l'autre"
+     ]
+    },
+    {
+     "text": "Il gardait la porte d'une maison déjà vide.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "déjà vide"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, walking his night round between stacks of cement bags, flashlight beam cutting the dark, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a flashlight beam on an empty doorway of a dark house, chiaroscuro",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Ce que l'autre a fait, ce n'est pas à toi de le payer. Si quelque chose me gêne, je te le dirai en face. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "en face"
+     ]
+    },
+    {
+     "text": "Il va voir un conseiller. Il n'appelle plus six fois. Perpétue n'a rien promis. Elle reste, elle regarde.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, standing at a courtyard door in morning light talking to a woman, both seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, sitting on a bench in a health center waiting room, morning light, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un téléphone posé entre eux lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a depot gate at dawn, Abidjan rooftops in the distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Tu la regardes elle… ou l'autre à travers elle ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a reflection of a man's silhouette in a dark window, a second blurred figure behind the glass, night",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à ta dernière question de policier.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting alone in a guard booth in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… être trahi, ça fait mal. C'est pas petit, dêh.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Mais l'aveugle croit tout et ne voit rien. Le policier soupçonne tout et ne vit plus.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "aveugle",
+      "policier"
+     ]
+    },
+    {
+     "text": "Tu juges sur des faits. Un fait te gêne ? Tu le dis une fois : « Ça me gêne. On en parle. » S'il se répète, tu décides.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce soir, tu l'appelles une fois. Pas six.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Si cette trahison te pèse encore, parle à une personne de confiance, à un professionnel. Si tu as des idées noires, appelle une ligne d'écoute ou les urgences. On est ensemble.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre dix-sept du Prince : trop de confiance rend imprudent… trop de défiance rend insupportable.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "insupportable"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a flashlight switched off and set down on a table, close-up, soft dawn light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, sitting calmly at a small table drinking coffee at dawn, profile",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : celle d'aujourd'hui ne paie pas la dette de celle d'hier.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors garde les yeux ouverts. Et ferme le commissariat !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "ferme le commissariat"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing the door of a small guard booth firmly at sunrise, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas que la bonne parte, fatiguée de payer pour une autre.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, walking home down an Abobo street at sunrise after his night shift, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de dette d'hier",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Pas de dette d'hier ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Pas de dette d'hier"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui n'a jamais guéri d'une trahison.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on parle de couple, entre hommes.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a switched-off flashlight and a thermos on a small wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Ne fais pas payer à celle qui reste la faute de celle qui est partie.",
+  "author": "Mr Zika"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-43",
+ "title": "Ni aveugle ni policier",
+ "format": "court (45 à 60 s)",
+ "output": "ni_aveugle_ni_policier_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Abobo cement depot at night, small guard booth, engagement ceremony courtyard), sodium street light and warm festive light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 143,
+ "character": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NI AVEUGLE NI POLICIER",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE T'A TRAHI HIER. ET C'EST CELLE D'AUJOURD'HUI QUI PAIE.",
+   "segments": [
+    {
+     "text": "Mon frère… une femme t'a trahi hier. Et c'est celle d'aujourd'hui que tu mets en prison.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "trahi",
+      "en prison"
+     ]
+    },
+    {
+     "text": "Tu l'interroges comme une suspecte ? Reste avec moi.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "suspecte"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone screen showing six missed outgoing calls, blurred text, close-up, night",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Marcelin, gardien de nuit à Abobo. Trahi avant. Si Perpétue a dix minutes de retard, il appelle six fois.",
+     "pause_after": 0.8,
+     "sfx": {
+      "text": "Abidjan neighborhood at night, distant dogs and motorbikes",
+      "at": "start",
+      "vol": 0.2,
+      "q": "night street"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, sitting in a small guard booth at night holding his phone to his ear, profile",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Aux fiançailles, un cousin la salue. Marcelin lance : « C'est qui, lui ? » La famille se tait.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "C'est qui"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a family engagement ceremony in an Abidjan courtyard, plastic chairs, colorful fabrics, guests seen from behind, warm festive light",
+     "motion": "push_in",
+     "foley": {
+      "text": "family celebration music and chatter",
+      "vol": 0.14,
+      "q": "party crowd"
+     }
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une nuit, elle pose son téléphone : « Lis, si tu veux. Mais je ne suis pas elle. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il ne le touche pas. Il surveillait l'autre.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "l'autre"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone lying on a small table between two cups, a lit flashlight beside it, close-up, night",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Ce que l'autre a fait, ce n'est pas à toi de le payer. »",
+     "pause_after": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, standing at a courtyard door in morning light talking to a woman, both seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Juge sur des faits, pas sur une peur. Si ça te pèse, parle à une personne de confiance, à un professionnel.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "des faits"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a flashlight switched off and set down on a table, close-up, soft dawn light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 40-year-old Ivorian man, dark skin, shaved head, wearing a dark blue night security guard uniform, seen from behind or in profile, face never sharp, walking home down an Abobo street at sunrise after his night shift, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de dette d'hier",
+   "segments": [
+    {
+     "text": "Écris « Pas de dette d'hier ». Abonne-toi, suis la page, active la cloche.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Pas de dette d'hier"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a switched-off flashlight and a thermos on a small wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Ne fais pas payer à celle qui reste la faute de celle qui est partie.",
+  "author": "Mr Zika"
+ }
+}

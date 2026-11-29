@@ -1,0 +1,487 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-42",
+ "title": "Ta question n'est pas une accusation",
+ "output": "ta_question_n_est_pas_une_accusation.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Bamako (carpentry workshop with sawdust, tea gathering under a tree, red dust courtyard at dusk), warm golden light and dim workshop lamp, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 142,
+ "character": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TA QUESTION N'EST PAS UNE ACCUSATION",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU POSES UNE QUESTION. ET C'EST TOI QUI DEMANDES PARDON.",
+   "segments": [
+    {
+     "text": "Mon frère… tu poses une question. Et c'est toi qui finis par demander pardon.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "pardon"
+     ]
+    },
+    {
+     "text": "Si demain tu demandes où elle était… tu sais déjà comment ça finit ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "déjà"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Firmin peut te rendre ta voix.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone on a wooden workbench with a message being typed, sawdust around, close-up, night",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone typing taps",
+      "vol": 0.12,
+      "q": "typing"
+     }
+    },
+    {
+     "prompt": "a carpenter's workshop at night, a single lamp, planks against the wall, seen from a distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Bamako street ambience with motorbikes and distant voices",
+      "at": "start",
+      "vol": 0.2,
+      "q": "street motorbikes"
+     }
+    },
+    {
+     "text": "J'ai un ami, Firmin. Menuisier à Bamako.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a une copine : Assitan.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Un soir, elle rentre à minuit. Il demande : « Tu étais où ? J'ai appelé trois fois. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle pleure : « Tu m'accuses ? Après tout ce que je fais ? »",
+     "pause_after": 0.7
+    },
+    {
+     "text": "À la fin, c'est lui qui dit pardon.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Une question. Des larmes. Un pardon. Toujours le même ordre.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "même ordre"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, planing a wooden board in his workshop, sawdust in the air, warm light",
+     "motion": "push_in",
+     "foley": {
+      "text": "hand plane on wood",
+      "vol": 0.14,
+      "q": "wood plane"
+     }
+    },
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, standing in a doorway at night while a woman walks past him, both seen from behind, dim light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a woman's hand wiping a tear while a man's hand reaches out, close-up, dim light, faces out of frame",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Pourtant, un vendredi, au grin, Assitan lance devant ses amis : « Firmin me surveille comme un policier ! »",
+     "pause_after": 0.7,
+     "emphasis": [
+      "policier"
+     ]
+    },
+    {
+     "text": "Ils rient. Et Firmin dit encore : « Pardon. »",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Il a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un samedi, Assitan ramène sa moto, le rétroviseur cassé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il demande calmement : « Qu'est-ce qui s'est passé ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Encore tes accusations ! » Elle claque la porte.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Il reste dans la cour, le rétroviseur à la main. Et il tape déjà : « Pardon. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Pardon"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "men seated on low stools under a tree around a small charcoal stove with a teapot, Bamako street at dusk, seen from behind",
+     "motion": "push_in",
+     "foley": {
+      "text": "tea pouring and men chatting outdoors",
+      "vol": 0.14,
+      "q": "tea pour"
+     }
+    },
+    {
+     "prompt": "a young Malian woman in a bright bazin dress and headscarf, seen from behind or in profile, face never sharp, walking past a group of seated men, pointing back, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a small motorbike parked in a red dust courtyard at dusk, a broken side mirror hanging, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, standing alone in a courtyard holding a broken motorbike mirror, seen from behind, dusk light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, à l'atelier, il est dans son coin.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il relit leurs messages. Chaque question finit par le même mot : « pardon ».",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il n'avait jamais accusé. Il avait demandé.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "demandé"
+     ]
+    },
+    {
+     "text": "Le téléphone d'Assitan est resté sur l'établi. Il ne le touche pas. Fouiller, c'est pas lui.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il efface son « pardon ».",
+     "pause_after": 1.2,
+     "emphasis": [
+      "efface"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "wood shavings on a workshop floor under a single lamp at night, close-up",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, close-up, blue light, blurred text",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a phone lying face down on a wooden workbench, untouched, a man's hands resting far from it, close-up",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui rend son téléphone : « Je ne t'accuse de rien. Je pose ma question une fois. Et je ne m'excuse plus de demander. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "une fois"
+     ]
+    },
+    {
+     "text": "Elle explique : sa cousine a fait tomber la moto. Le reste, il le regarde.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, handing a phone to a woman across a table, morning light, both seen from behind or in profile",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, fixing a new mirror on a motorbike in a courtyard, morning light, seen from behind",
+     "motion": "push_in",
+     "foley": {
+      "text": "screwdriver tightening metal",
+      "vol": 0.1,
+      "q": "screwdriver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un rétroviseur cassé lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a workshop door at dawn, the Niger river in the distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Ta dernière question… elle a fini en réponse, ou en excuses ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone on a wooden table with an unsent message, the cursor blinking, close-up, blurred text",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense au dernier pardon que tu as dit sans savoir pourquoi.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on a workbench in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que toutes les femmes font ça. Je dis : celle qui te fait ça, elle te joue.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "te joue"
+     ]
+    },
+    {
+     "text": "Une question n'est pas une accusation, dêh. Et une larme n'est pas une réponse.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "accusation"
+     ]
+    },
+    {
+     "text": "Tu demandes une fois. Calmement : « Je ne t'accuse pas. Je demande. » Et tu écoutes jusqu'au bout.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Tu ne fouilles pas son téléphone. Tu regardes ce qui se répète. Et tu décides.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "tu décides"
+     ]
+    },
+    {
+     "text": "Ce soir, pose la question que tu avales depuis des semaines.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre vingt-trois du Prince : le prince doit être grand demandeur… et patient à écouter la vérité.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "la vérité"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "two glasses of tea on a low table between two people seated face to face, seen from the side, faces out of frame, warm light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, carefully measuring a plank with a tape in his workshop, daylight, profile",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : celle qui t'aime peut entendre une question.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors demande debout. Et arrête de t'excuser d'exister !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "debout"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man standing upright in a workshop doorway, backlit by morning sun, seen from behind, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas de dire pardon pour une faute jamais faite.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Malian man, dark skin, short beard, wearing a dusty beige work shirt with sawdust on his arms, seen from behind or in profile, face never sharp, riding a small motorbike down a red dust road in Bamako at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je demande, je n'accuse pas",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Je demande, je n'accuse pas ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Je demande, je n'accuse pas"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui finit chaque dispute par un pardon.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on se parle d'homme à homme.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a carpenter's tools neatly lined on a workbench in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Une question posée calmement mérite une réponse, pas un procès.",
+  "author": "Mr Zika"
+ }
+}
