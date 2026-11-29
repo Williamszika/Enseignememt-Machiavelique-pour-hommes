@@ -1,0 +1,226 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-33",
+ "format": "court (45 à 60 s)",
+ "title": "Ne deviens pas sa roue de secours",
+ "output": "ne_deviens_pas_sa_roue_de_secours_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Cotonou (Ganhi taxi stand at noon, Fidjrossè beach road at night, inside a car), warm sodium night light and harsh noon sun, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 133,
+ "character": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE DEVIENS PAS SA ROUE DE SECOURS",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE NE REVIENT PAS POUR TOI.",
+   "segments": [
+    {
+     "text": "Mon frère… elle ne revient pas pour toi. Elle revient parce que l'autre l'a déçue.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "l'autre"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Florentin peut te rendre ta place.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a spare tire in the open trunk of a car at night, under a street lamp, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Florentin, chauffeur VTC à Cotonou. Son ex, Eulalie, revient à chaque dispute avec l'autre.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "Cotonou street traffic with motorbike taxis",
+      "at": "start",
+      "vol": 0.2,
+      "q": "motorbike traffic"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, driving a car through Cotonou traffic in daylight, seen from the back seat, hands on the wheel",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un soir, à Fidjrossè, elle pleure dans sa voiture : « C'est toi. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son téléphone vibre. « Cinq minutes. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Quarante minutes plus tard : « Désolée. Il est venu me chercher. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Il est venu me chercher"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a young woman in a yellow dress walking away from a car at night, seen from behind, face never visible",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a colorful headscarf left on an empty passenger seat, dashboard light, close-up",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il voit le schéma : il était sa roue de secours.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "roue de secours"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, close-up, blue light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Je te souhaite le meilleur. Mais je ne suis plus ta solution de rechange. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je te souhaite le meilleur"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb typing a short message on a phone, morning light, close-up, blurred text",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Mon frère, un vrai oui ou un vrai non. Jamais la réserve.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing a car trunk firmly over a spare tire, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, driving away on an empty Cotonou road at sunrise, car seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Plus de réserve",
+   "segments": [
+    {
+     "text": "Écris « Plus de réserve ». Abonne-toi, suis la page, active la cloche : chaque mercredi, d'homme à homme.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Plus de réserve"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "car keys on a dashboard in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celle qui te garde en réserve ne t'a pas choisi. Choisis-toi d'abord.",
+  "author": "Mr Zika"
+ }
+}

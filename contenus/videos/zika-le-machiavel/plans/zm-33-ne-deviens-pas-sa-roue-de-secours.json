@@ -1,0 +1,448 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-33",
+ "title": "Ne deviens pas sa roue de secours",
+ "output": "ne_deviens_pas_sa_roue_de_secours.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Cotonou (Ganhi taxi stand at noon, Fidjrossè beach road at night, inside a car), warm sodium night light and harsh noon sun, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 133,
+ "character": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE DEVIENS PAS SA ROUE DE SECOURS",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE NE REVIENT PAS POUR TOI.",
+   "segments": [
+    {
+     "text": "Mon frère… elle ne revient pas pour toi. Elle revient parce que l'autre l'a déçue.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "l'autre"
+     ]
+    },
+    {
+     "text": "Si ce soir elle t'écrit « toi seul me comprends »… tu sais ce que tu es pour elle ?",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Florentin peut te rendre ta place.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a spare tire in the open trunk of a car at night, under a street lamp, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a phone lighting up on a car dashboard at night with a message notification",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone notification ping",
+      "vol": 0.16,
+      "q": "notification"
+     }
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Cotonou street traffic with motorbike taxis",
+      "at": "start",
+      "vol": 0.2,
+      "q": "motorbike traffic"
+     }
+    },
+    {
+     "text": "J'ai un ami, Florentin. Un homme sérieux. Chauffeur VTC à Cotonou.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son ex, Eulalie, est partie avec un autre.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Depuis, quand l'autre la fâche, elle écrit : « Toi seul me comprends. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il l'écoute jusqu'à deux heures du matin.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Quand l'autre la rappelle… plus rien. Et Florentin attend.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, driving a car through Cotonou traffic in daylight, seen from the back seat, hands on the wheel",
+     "motion": "push_in",
+     "foley": {
+      "text": "car interior engine hum",
+      "vol": 0.1,
+      "q": "car interior"
+     }
+    },
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, sitting in a parked car at night talking on the phone, profile, dashboard light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a phone screen with a long chat at 2 am, blurred text, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "À la station de Ganhi, son téléphone sonne : « Eulalie. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Les chauffeurs rient : « On dit quoi ? L'autre l'a encore déçue ? »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "encore"
+     ]
+    },
+    {
+     "text": "Florentin a honte. Mais il ne change pas.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Un samedi soir, il l'emmène à Fidjrossè. Dans la voiture, elle pleure : « Je me suis trompée. C'est toi. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son téléphone vibre. Elle descend : « Cinq minutes. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Quarante minutes plus tard : « Désolée. Il est venu me chercher. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Il est venu me chercher"
+     ]
+    },
+    {
+     "text": "Florentin reste seul, moteur coupé, son foulard oublié sur le siège.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a row of parked cars at a Cotonou taxi stand at noon, drivers seen from behind laughing, harsh sun",
+     "motion": "push_in",
+     "foley": {
+      "text": "men laughing outdoors street",
+      "vol": 0.14,
+      "q": "men laughing"
+     }
+    },
+    {
+     "prompt": "a car parked by a beach road at night in Fidjrossè, waves in the dark, street lamps",
+     "motion": "slow_zoom",
+     "foley": {
+      "text": "night ocean waves",
+      "vol": 0.12,
+      "q": "waves night"
+     }
+    },
+    {
+     "prompt": "a young woman in a yellow dress walking away from a car at night, seen from behind, face never visible",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a colorful headscarf left on an empty passenger seat, dashboard light, close-up",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il relit un an de messages.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle revient après chaque dispute. Elle disparaît après chaque réconciliation.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il n'était pas son homme. Il était sa roue de secours.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "roue de secours"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, close-up, blue light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a spare tire leaning against a wall in a dark garage, single lamp, chiaroscuro",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui écrit : « Je te souhaite le meilleur. Mais je ne suis plus ta solution de rechange. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Je te souhaite le meilleur"
+     ]
+    },
+    {
+     "text": "Il fait rendre le foulard par la sœur d'Eulalie. Puis il reprend sa vie, doucement.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb typing a short message on a phone, morning light, close-up, blurred text",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, handing a folded headscarf at a front gate in morning light, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un foulard oublié lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette leaning on a car at dawn by the Cotonou seaside",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Elle t'écrit quand elle va bien… ou quand l'autre la laisse ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone ringing face up on a car seat, nobody touching it, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à son dernier retour. Que venait-il de se passer ?",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting alone in a parked car at night, head lowered, seen from the back seat",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que toutes les femmes font ça. Je dis : celle qui te fait ça, elle te garde en réserve.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "en réserve"
+     ]
+    },
+    {
+     "text": "Faut pas laisser ça. Il y a deux réponses propres : un oui avec des conditions claires, ou un non sans haine.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le oui : pas de trahison, elle reconnaît sa part, et toi, tu n'as pas besoin d'elle pour être bien.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Si elle va vraiment mal : « Parle à quelqu'un de confiance. » Mais tu n'es plus la roue.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit dans ses Discours, livre un, chapitre vingt-six : les hommes prennent des voies moyennes, très nuisibles… car ils ne savent être ni tout bons, ni tout mauvais.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "voies moyennes"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, classic Italian political text, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, standing by his car at a Cotonou crossroads in daylight, looking ahead, profile",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : une demi-place dans sa vie, c'est toute la place dans ta tête.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors un vrai oui, ou un vrai non. Mais plus jamais la réserve !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "plus jamais"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand closing a car trunk firmly over a spare tire, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas une autre nuit, moteur coupé, pendant qu'elle monte dans une autre voiture.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 38-year-old Beninese man, dark skin, shaved head, wearing a light blue short-sleeved shirt, seen from behind or in profile, face never sharp, driving away on an empty Cotonou road at sunrise, car seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Plus de réserve",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Plus de réserve ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Plus de réserve"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui répond toujours quand son ex revient.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on garde sa place d'homme, ensemble.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "car keys on a dashboard in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celle qui te garde en réserve ne t'a pas choisi. Choisis-toi d'abord.",
+  "author": "Mr Zika"
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-34",
+ "format": "court (45 à 60 s)",
+ "title": "Tu l'aimes ? Dis-le-lui, ne joue pas l'ami",
+ "output": "tu_l_aimes_dis_le_lui_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Ouagadougou (school classroom with chalkboard, open-air maquis at night, Rood Woko market stalls), dusty golden daylight and warm night bulbs, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 134,
+ "character": "a 36-year-old Burkinabe man, dark skin, short hair, thin glasses, wearing a white shirt and dark trousers, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TU L'AIMES ? DIS-LE-LUI, NE JOUE PAS L'AMI",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU L'AIMES. ET TU JOUES SON MEILLEUR AMI.",
+   "segments": [
+    {
+     "text": "Mon frère… tu l'aimes. Et depuis des mois, tu joues son meilleur ami.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "meilleur ami"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Évariste peut t'éviter des années de silence.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a small notebook with tally marks next to a stack of graded papers on a desk at night, close-up, lamp light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Évariste, professeur de maths à Ouagadougou, aime Apolline depuis huit mois. Il écoute ses histoires d'amour. Il se tait.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "Ouagadougou street with mopeds and distant voices",
+      "at": "start",
+      "vol": 0.2,
+      "q": "moped street"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Burkinabe man, dark skin, short hair, thin glasses, wearing a white shirt and dark trousers, seen from behind or in profile, face never sharp, writing equations on a chalkboard in an empty classroom, seen from behind, dusty golden light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un samedi, au marché Rood Woko, il l'aide à choisir une montre.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« C'est pour mon copain. Nos trois mois. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "mon copain"
+     ]
+    },
+    {
+     "text": "Il tient la boîte : « Il va aimer. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a busy market alley with watch and jewelry stalls in Ouagadougou, daylight, seen from a distance",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a man's hands holding a small open watch box, close-up, a woman's hand pointing at it, faces not visible",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : c'est lui qui s'est caché.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "caché"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Burkinabe man, dark skin, short hair, thin glasses, wearing a white shirt and dark trousers, seen from behind or in profile, face never sharp, sitting at a desk at night with a pile of papers and a small notebook, profile, single lamp",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « J'ai des sentiments pour toi. Et toi ? »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "J'ai des sentiments pour toi"
+     ]
+    },
+    {
+     "text": "Elle dit non, doucement. « Merci d'être franche. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man and a woman standing apart in a schoolyard at the end of the day, both seen from behind, long shadows, faces never visible",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Mon frère, ne devine pas. Demande, et accepte sa réponse.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Burkinabe man, dark skin, short hair, thin glasses, wearing a white shirt and dark trousers, seen from behind or in profile, face never sharp, walking away down a Ouagadougou street at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je le dis",
+   "segments": [
+    {
+     "text": "Écris « Je le dis ». Abonne-toi, suis la page, active la cloche : chaque mercredi, d'homme à homme.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je le dis"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a piece of chalk resting on the ledge of a clean chalkboard in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "L'amour qu'on ne dit pas ne devient jamais une amitié. Il devient un regret.",
+  "author": "Mr Zika"
+ }
+}

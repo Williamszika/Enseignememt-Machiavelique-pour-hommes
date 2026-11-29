@@ -1,0 +1,463 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-32",
+ "title": "Elle a dit « pas maintenant » ? Crois-la, et vis ta vie",
+ "output": "elle_a_dit_pas_maintenant.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Yopougon streets at night, small studio apartment, family courtyard), warm night light and tungsten bulbs, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 132,
+ "character": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE A DIT « PAS MAINTENANT » ? CROIS-LA, ET VIS TA VIE",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE A DIT « PAS MAINTENANT ». TU AS ENTENDU « BIENTÔT ».",
+   "segments": [
+    {
+     "text": "Mon frère… elle t'a dit « pas maintenant ». Et toi, tu as entendu « bientôt ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "pas maintenant",
+      "bientôt"
+     ]
+    },
+    {
+     "text": "Si demain elle t'appelle pour un service… c'est vraiment un début ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "vraiment"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Anicet peut te rendre ton temps.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone lighting up on a workbench next to electrical tools at night, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone vibrating on wood",
+      "vol": 0.16,
+      "q": "phone vibrate"
+     }
+    },
+    {
+     "prompt": "a single light bulb hanging in a dark room flickering on, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "busy Abidjan street at dusk with motorbikes and car horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Anicet. Un bon gars. Électricien à Yopougon.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il aime Léontine.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Dès le premier soir, elle lui a dit : « Je ne cherche pas de relation. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors il attend, depuis un an. Il refait les prises chez la mère de Léontine. Gratuit.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Une sortie ? « Je suis occupée. » Il attend encore.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, on a ladder fixing wires in a Yopougon street junction box, late afternoon light",
+     "motion": "push_in",
+     "foley": {
+      "text": "electrical tools clicking",
+      "vol": 0.12,
+      "q": "tool click"
+     }
+    },
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, installing a ceiling fan in a modest living room, seen from behind, warm light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a phone screen with a short chat reply, blurred text, close-up, night",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Au baptême de son neveu, son cousin lance devant la famille : « On dit quoi ? Ta Léontine, c'est pour quand ? »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "c'est pour quand"
+     ]
+    },
+    {
+     "text": "Anicet baisse la tête. Mais il ne change pas.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Un jeudi soir, Léontine appelle : « Coupure chez moi. Tu peux venir ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il traverse Yopougon avec sa caisse à outils.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Une amie à elle demande : « C'est qui, lui ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Léontine, sans se retourner : « C'est Anicet. Il répare tout. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Il répare tout"
+     ]
+    },
+    {
+     "text": "La lumière revient. Et elle ferme la porte.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a family courtyard celebration in Abidjan with plastic chairs and string lights, adults seen from behind, evening",
+     "motion": "push_in",
+     "foley": {
+      "text": "family gathering chatter and laughter outdoors",
+      "vol": 0.14,
+      "q": "party chatter"
+     }
+    },
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, walking alone down a dark Yopougon street at night carrying a metal toolbox, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "hands with a screwdriver working on an open electrical breaker panel, torch light, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an apartment door closing from the outside at night, warm light disappearing, a man's shadow on the wall",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il est dans son coin, la caisse sur les genoux.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle ne lui a jamais menti. Elle a dit non le premier soir.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "C'est lui qui a imaginé une histoire. Elle, elle avait un électricien.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "électricien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, sitting alone on a bed at night with a metal toolbox on his knees, profile, single lamp",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a thumb scrolling up a chat on a phone at night, blue light, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui écrit : « Je comprends. Je te crois. Prends soin de toi. Pour l'électricité, voici le numéro d'un collègue. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Je te crois"
+     ]
+    },
+    {
+     "text": "Pas de fantôme. Pas de reproche.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ça fait mal un moment. Puis il reprend le foot du dimanche.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb typing a message on a phone, morning light, close-up, blurred text",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, on a dusty football pitch on Sunday morning with friends seen from behind, golden light",
+     "motion": "push_in",
+     "foley": {
+      "text": "amateur football match ambience",
+      "vol": 0.1,
+      "q": "football field"
+     }
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une porte fermée lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a window at dawn over Yopougon rooftops",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Elle a dit quoi, mot pour mot… et toi, tu as entendu quoi ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone face down on a wooden table, a cup of coffee beside it, nobody touching it",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à la dernière phrase claire qu'elle t'a dite.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on a plastic chair in a dark courtyard, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… souvent, elle n'a pas menti. Tu as refusé d'entendre.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "refusé d'entendre"
+     ]
+    },
+    {
+     "text": "Je ne dis pas que toutes les femmes font ça. Je dis : celle qui dit non à l'amour mais oui à tes services, elle te joue.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "te joue"
+     ]
+    },
+    {
+     "text": "Quand elle dit « je ne cherche pas de relation », tu réponds : « Je comprends. Prends soin de toi. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Je suis occupée » ? « Pas de souci. Propose-moi un jour. » Et tu vis ta vie.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Un an d'attente, c'est pas petit dêh.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre quinze du Prince : il vaut mieux suivre la vérité effective des choses… que l'idée qu'on s'en fait.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "vérité effective"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, reading messages on his phone at a small table at night, profile, warm lamp",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : attendre une femme qui t'a dit non, ce n'est pas de l'amour. C'est une salle d'attente.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors crois ses mots. Et sors de là !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "sors"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man standing up from a row of empty waiting room chairs and walking toward a bright doorway, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas la prochaine coupure pour voir que tu es le dépanneur.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, walking away down a Yopougon street at sunrise with his toolbox, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je la crois",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Je la crois ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Je la crois"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui attend encore.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, la vérité en face, d'homme à homme.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a metal toolbox closed on a workbench in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Ce qu'elle te dit, crois-le. Ce que tu imagines, c'est toi qui l'écris.",
+  "author": "Mr Zika"
+ }
+}

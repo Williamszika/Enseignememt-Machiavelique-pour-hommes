@@ -1,0 +1,220 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-32",
+ "format": "court (45 à 60 s)",
+ "title": "Elle a dit « pas maintenant » ? Crois-la, et vis ta vie",
+ "output": "elle_a_dit_pas_maintenant_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Yopougon streets at night, small studio apartment, family courtyard), warm night light and tungsten bulbs, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 132,
+ "character": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE A DIT « PAS MAINTENANT » ? CROIS-LA, ET VIS TA VIE",
+  "shot": 0
+ },
+ "intro": {
+  "title_card": false
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE A DIT « PAS MAINTENANT ». TU AS ENTENDU « BIENTÔT ».",
+   "segments": [
+    {
+     "text": "Mon frère… elle t'a dit « pas maintenant ». Et toi, tu as entendu « bientôt ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "pas maintenant",
+      "bientôt"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Anicet peut te rendre ton temps.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a single light bulb hanging in a dark room flickering on, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Anicet, électricien à Yopougon. Léontine lui a dit : « Je ne cherche pas de relation. » Lui, il attend, et il répare tout chez elle.",
+     "pause_after": 1.0,
+     "sfx": {
+      "text": "busy Abidjan street at dusk with motorbikes and car horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city street"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, on a ladder fixing wires in a Yopougon street junction box, late afternoon light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un soir, coupure. Son amie demande : « C'est qui, lui ? » Léontine : « C'est Anicet. Il répare tout. »",
+     "pause_after": 0.6,
+     "emphasis": [
+      "Il répare tout"
+     ]
+    },
+    {
+     "text": "Elle ferme la porte.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "hands with a screwdriver working on an open electrical breaker panel, torch light, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an apartment door closing from the outside at night, warm light disappearing, a man's shadow on the wall",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : elle n'a jamais menti. C'est lui qui a imaginé.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, sitting alone on a bed at night with a metal toolbox on his knees, profile, single lamp",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Je te crois. Prends soin de toi. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je te crois"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb typing a message on a phone, morning light, close-up, blurred text",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Mon frère, quand elle dit non, crois-la. Et vis ta vie.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man, dark skin, short hair, wearing a grey electrician work shirt and a tool belt, seen from behind or in profile, face never sharp, walking away down a Yopougon street at sunrise with his toolbox, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je la crois",
+   "segments": [
+    {
+     "text": "Écris « Je la crois ». Abonne-toi, suis la page, active la cloche : chaque mercredi, d'homme à homme.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je la crois"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a metal toolbox closed on a workbench in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Ce qu'elle te dit, crois-le. Ce que tu imagines, c'est toi qui l'écris.",
+  "author": "Mr Zika"
+ }
+}
