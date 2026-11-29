@@ -1,0 +1,490 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-46",
+ "title": "Ses mots comptent : un non n'est pas un peut-être",
+ "output": "zm_46_ses_mots_comptent.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Yaoundé (university campus of Ngoa-Ekellé, student room, library), soft daylight and warm evening lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 146,
+ "character": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "SES MOTS COMPTENT : UN NON N'EST PAS UN PEUT-ÊTRE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "« JE NE SAIS PAS », CE N'EST PAS « INSISTE ».",
+   "segments": [
+    {
+     "text": "Mon frère… quand elle te dit « je ne sais pas », tu entends « insiste ».",
+     "pause_after": 0.7,
+     "emphasis": [
+      "insiste"
+     ]
+    },
+    {
+     "text": "Si une vidéo te dit « ignore ce qu'elle dit »… tu écoutes la vidéo, ou la femme ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "la femme"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Aristide peut te garder son respect.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone propped on a desk playing a video in a dark student room, the screen blurred, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "muffled voice from a phone video",
+      "vol": 0.12,
+      "q": "phone speaker voice"
+     }
+    },
+    {
+     "prompt": "a closed law book and a phone side by side on a desk, single lamp, chiaroscuro",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "university campus courtyard with students talking",
+      "at": "start",
+      "vol": 0.18,
+      "q": "campus crowd"
+     }
+    },
+    {
+     "text": "J'ai un ami, Aristide. Il est étudiant en droit à Yaoundé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il fréquente Dorcas, une fille de son amphi.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il propose. « Je ne sais pas. » Alors il insiste : « Allez, juste une fois. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "insiste"
+     ]
+    },
+    {
+     "text": "Elle finit par dire oui.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le soir, son colocataire regarde des vidéos de coachs. Une voix répète : « Ignore ce qu'elle dit. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Ignore"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp, walking down the steps of a university lecture hall in Yaoundé among students, seen from behind, daylight",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a young Cameroonian woman with braids and a green dress, seen from behind, face never sharp, sitting in a lecture hall taking notes",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a small student room at night, a man lying on a bunk bed watching a phone, seen from behind, blue screen light",
+     "motion": "push_in",
+     "foley": {
+      "text": "muffled voice from a phone video",
+      "vol": 0.1,
+      "q": "phone speaker voice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un samedi, à la soirée des partiels, Dorcas est là. Parce qu'il a insisté trois jours.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Elle reste dans son coin.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Une amie lui demande devant tout le monde : « Tu voulais pas venir ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Dorcas répond doucement : « Il a insisté. » Toute la table le regarde.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Il a insisté"
+     ]
+    },
+    {
+     "text": "Lundi, sur un banc : « Samedi, on sort, nous deux ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Je ne sais pas. » Il pense à la vidéo : « Allez, tu vas voir… »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Dorcas pose son Code civil devant lui.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Tu connais le cours. Un oui arraché, ça vaut quoi ? »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "arraché"
+     ]
+    },
+    {
+     "text": "Elle part.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Silence.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a student end-of-exams party in a courtyard at night, plastic chairs, string lights, a woman sitting apart with a handbag on her knees, seen from behind, no faces",
+     "motion": "push_in",
+     "foley": {
+      "text": "party chatter and music in a courtyard",
+      "vol": 0.14,
+      "q": "party crowd"
+     }
+    },
+    {
+     "prompt": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp, standing at a crowded table while people look at him, seen from behind, warm lamp light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a thick law code book placed on a concrete campus bench, close-up, afternoon light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a young woman walking away along a campus path under trees, seen from behind, face never visible",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il repense à chaque « je ne sais pas ». Il les a tous transformés en oui, à force de pousser.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "pousser"
+     ]
+    },
+    {
+     "text": "Elle venait. Mais elle n'était pas avec lui.",
+     "pause_after": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a hand turning off a phone screen in a dark student room, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp, sitting at a desk at night, a closed law code book in front of him, seen in profile, face never sharp",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, à la bibliothèque, il lui rend son Code civil.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« J'ai insisté. Pardon. Je te demande une seule fois : samedi, tu veux ? Si c'est non, ou pas maintenant, je l'entends. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "une seule fois"
+     ]
+    },
+    {
+     "text": "« Pas maintenant. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Pas maintenant"
+     ]
+    },
+    {
+     "text": "« D'accord. » Et il retourne réviser.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Peut-être qu'elle ne dira jamais oui. Mais elle lui dit bonjour sans gêne.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a university library reading room with long tables and lamps, a man handing a thick book across a table to a woman, both seen from the side, faces never sharp",
+     "motion": "push_in",
+     "foley": {
+      "text": "quiet library ambience, pages turning",
+      "vol": 0.1,
+      "q": "library"
+     }
+    },
+    {
+     "prompt": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp, back at a library table, opening his notes, seen from behind, soft daylight",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un Code civil lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an empty concrete campus bench under trees at dusk",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Son dernier « je ne sais pas »… tu l'as écouté, ou poussé ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone face up on a bed with an unanswered conversation, blurred text, dim light, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à une fois où tu as insisté jusqu'au oui.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting alone on the steps of a lecture hall at night, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… cette vidéo ne t'apprend pas à plaire. Elle t'apprend à ne plus écouter.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ne plus écouter"
+     ]
+    },
+    {
+     "text": "Ses mots comptent. Toujours. Ça, c'est pas petit dêh.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Toujours"
+     ]
+    },
+    {
+     "text": "« Non », c'est non. « Je ne sais pas », c'est pas maintenant. « Fais ce que tu veux », ce n'est pas un oui.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "c'est non"
+     ]
+    },
+    {
+     "text": "Tu demandes une fois : « Tu veux ? » Et tu acceptes la réponse. Même un oui, elle peut le reprendre.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce soir, supprime cette vidéo.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre dix-neuf du Prince : ce qui rend un prince haï, c'est de s'emparer des biens et des femmes de ses sujets.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "haï"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a thumb pressing delete on a video in a phone gallery, blurred screen, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : ce qu'on ne te donne pas, tu ne le prends pas.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors écoute ses mots. Et redeviens un homme qu'on peut croire !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "croire"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hand closing a thick law code book firmly on a desk, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas de lire la gêne dans ses yeux.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 23-year-old Cameroonian man, dark skin, short hair, wearing a white shirt with rolled sleeves and carrying a canvas bag of law books, seen from behind or in profile, face never sharp, walking across a Yaoundé campus at sunrise, hills in the distance, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Son non compte",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Son non compte ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Son non compte"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui dit « allez, juste une fois ».",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a law code book and a notebook on a library table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Un non n'est pas une porte à forcer. C'est une parole à respecter.",
+  "author": "Mr Zika"
+ }
+}

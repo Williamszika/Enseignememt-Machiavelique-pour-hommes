@@ -1,0 +1,231 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-40",
+ "title": "Tu n'as pas besoin de la rabaisser pour lui plaire",
+ "format": "court (45 à 60 s)",
+ "output": "zm_40_tu_n_as_pas_besoin_de_la_rabaisser_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Lyon (office afterwork bar, pastry competition hall, Saône quays at night), cool evening light with warm accents, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 140,
+ "character": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TU N'AS PAS BESOIN DE LA RABAISSER POUR LUI PLAIRE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "POUR LUI PLAIRE, TU LA RABAISSES.",
+   "segments": [
+    {
+     "text": "Mon frère… pour lui plaire, tu la rabaisses. Et tu appelles ça du caractère.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "rabaisses"
+     ]
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an elegant pastry on a plate with a small crack in its glaze, close-up, cool evening light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Célestin, commercial à Lyon. Il voit Héloïse, pâtissière.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Chaque compliment arrive avec un « mais ». Elle se justifie. Lui croit qu'il gagne.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "mais"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp, walking along the Saône quays in Lyon at dusk, phone in hand, seen from behind",
+     "motion": "push_in",
+     "foley": {
+      "text": "footsteps on stone quay",
+      "vol": 0.1,
+      "q": "footsteps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le soir où elle gagne le prix régional, devant le jury, il glisse : « Pas mal, pour une débutante. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "débutante"
+     ]
+    },
+    {
+     "text": "Elle range son badge : « Avec toi, je me fais toujours plus petite. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "plus petite"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a pastry competition hall with display cakes and a jury table, seen from a distance, soft light, faces out of frame",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a woman's hand unclipping a ribbon badge and slipping it into a handbag, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : chaque fois qu'elle brillait, il appuyait. Par peur.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Par peur"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, blurred text, close-up, blue light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui écrit : « Je t'ai rabaissée pour me sentir grand. Ton prix, tu l'as mérité. Je ne te demande rien. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man typing a long message on a phone by a window in the morning, close-up on hands, soft light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une vraie question, une vraie écoute, ton vrai avis. Un compliment sans « mais ».",
+     "pause_after": 0.8,
+     "emphasis": [
+      "vraie"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "two coffee cups on a café table in Lyon, a man's hand resting calmly, the other person's face out of frame, daylight",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp, walking along the Saône quays in Lyon at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Sans mais",
+   "segments": [
+    {
+     "text": "Écris « Sans mais ». Abonne-toi, suis la page et active la cloche.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Sans mais"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a ribbon badge resting on a small pastry box on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Un homme grand n'a pas besoin de baisser une femme pour se mesurer.",
+  "author": "Mr Zika"
+ }
+}

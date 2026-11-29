@@ -1,0 +1,230 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-38",
+ "title": "Ne te sers jamais d'une autre pour te faire valoir",
+ "format": "court (45 à 60 s)",
+ "output": "zm_38_ne_te_sers_jamais_d_une_autre_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Adjamé fabric market, wax-print stalls, family courtyard in Yopougon), warm daylight and neon at dusk, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 138,
+ "character": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE TE SERS JAMAIS D'UNE AUTRE POUR TE FAIRE VALOIR",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU VEUX COMPTER ? TU LUI MONTRES D'AUTRES FEMMES.",
+   "segments": [
+    {
+     "text": "Mon frère… tu veux compter pour elle ? Alors tu lui montres d'autres femmes.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "d'autres femmes"
+     ]
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a smartphone lying face up on a wooden table, screen lighting up with notifications, blurred, close-up, warm night light",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone notification ping",
+      "vol": 0.16,
+      "q": "notification"
+     }
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Hyacinthe, vendeur de pagnes à Adjamé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Pour compter aux yeux de Ghislaine, il laisse s'allumer les messages des clientes.",
+     "pause_after": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, folding wax-print fabrics behind his stall in Adjamé market, warm daylight",
+     "motion": "push_in",
+     "foley": {
+      "text": "fabric being folded and shaken",
+      "vol": 0.12,
+      "q": "fabric"
+     }
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un jour, il poste une photo avec une cliente, Pulchérie. Elle vient à l'étal : « Je ne suis pas ton décor. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "décor"
+     ]
+    },
+    {
+     "text": "Le soir, Ghislaine lui rend son pagne, bien plié : « Je ne suis pas en compétition. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a woman in a headscarf seen from behind walking away between market stalls, vendors watching in the background, blurred",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a neatly folded wax-print fabric placed on a wooden shop counter by a woman's hand, close-up, dusk light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il comprend : chaque fois qu'il se sentait petit, il sortait une autre femme.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "petit"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, sitting alone in his closed stall at night, phone light on his hands, profile, face never sharp",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Je me suis servi d'une autre pour me faire valoir. C'était de la peur. Je ne le referai plus. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb pressing delete on a photo on a phone, close-up, morning light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Ta valeur, c'est ta parole et ta présence. Pas une autre femme.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ta parole"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, walking through Adjamé market at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de décor",
+   "segments": [
+    {
+     "text": "Écris « Pas de décor ». Abonne-toi, suis la page et active la cloche.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Pas de décor"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a folded wax-print fabric on a wooden counter in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celui qui a besoin d'une autre pour briller n'a pas allumé sa propre lampe.",
+  "author": "Mr Zika"
+ }
+}

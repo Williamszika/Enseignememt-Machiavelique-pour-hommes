@@ -1,0 +1,481 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-38",
+ "title": "Ne te sers jamais d'une autre pour te faire valoir",
+ "output": "zm_38_ne_te_sers_jamais_d_une_autre.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Adjamé fabric market, wax-print stalls, family courtyard in Yopougon), warm daylight and neon at dusk, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 138,
+ "character": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "NE TE SERS JAMAIS D'UNE AUTRE POUR TE FAIRE VALOIR",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU VEUX COMPTER ? TU LUI MONTRES D'AUTRES FEMMES.",
+   "segments": [
+    {
+     "text": "Mon frère… tu veux compter pour elle ? Alors tu lui montres d'autres femmes.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "d'autres femmes"
+     ]
+    },
+    {
+     "text": "Si demain elle doute de toi… tu vas encore laisser ton téléphone allumé sur la table ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "allumé"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Hyacinthe peut sauver ton nom.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a smartphone lying face up on a wooden table, screen lighting up with notifications, blurred, close-up, warm night light",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone notification ping",
+      "vol": 0.16,
+      "q": "notification"
+     }
+    },
+    {
+     "prompt": "stacks of colorful folded wax-print fabrics on a market stall, a phone glowing among them, close-up",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "busy Adjamé market with vendors calling and car horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "market street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Hyacinthe. Il vend des pagnes à Adjamé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a une copine : Ghislaine.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Quand elle est occupée, il a peur de compter moins.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors il laisse son téléphone face visible. Les messages des clientes s'allument.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "face visible"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, folding wax-print fabrics behind his stall in Adjamé market, warm daylight",
+     "motion": "push_in",
+     "foley": {
+      "text": "fabric being folded and shaken",
+      "vol": 0.12,
+      "q": "fabric"
+     }
+    },
+    {
+     "prompt": "a man's hand placing a phone face up on a table next to a woman's hand, close-up, warm light, faces out of frame",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un dimanche, chez la mère de Ghislaine, il montre ces messages aux cousines.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Personne ne rit. La mère pose sa cuillère. C'est pas pour rien.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Personne"
+     ]
+    },
+    {
+     "text": "Hyacinthe a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un mardi, il poste une photo avec une cliente, Pulchérie. Pour que Ghislaine la voie.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Pour que Ghislaine la voie"
+     ]
+    },
+    {
+     "text": "Le lendemain, Pulchérie arrive à l'étal : « Mon mari l'a vue. Je ne suis pas ton décor. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "décor"
+     ]
+    },
+    {
+     "text": "Le soir, Ghislaine pose sur le comptoir le pagne qu'il lui avait offert, bien plié.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "« Je ne suis pas en compétition. Garde ton pagne. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "compétition"
+     ]
+    },
+    {
+     "text": "Silence. Les néons du marché s'éteignent un par un.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a family courtyard at Sunday lunch, an older woman seen from behind putting down a spoon, plates on a table, warm afternoon light, faces out of frame",
+     "motion": "push_in",
+     "foley": {
+      "text": "cutlery on plates, quiet courtyard",
+      "vol": 0.12,
+      "q": "cutlery"
+     }
+    },
+    {
+     "prompt": "a phone screen showing a photo post with a small heart icon, blurred, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a woman in a headscarf seen from behind walking away between market stalls, vendors watching in the background, blurred",
+     "motion": "push_in",
+     "foley": {
+      "text": "market chatter fading",
+      "vol": 0.14,
+      "q": "market crowd"
+     }
+    },
+    {
+     "prompt": "a neatly folded wax-print fabric placed on a wooden shop counter by a woman's hand, close-up, dusk light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "market neon lights switching off one by one at night, a lone stall, wide shot",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il est dans son coin.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Chaque fois qu'il se sentait petit, il sortait une autre femme.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "petit"
+     ]
+    },
+    {
+     "text": "Il voulait paraître désiré. Il a gâté son nom.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "gâté son nom"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, sitting alone in his closed stall at night, phone light on his hands, profile, face never sharp",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "the folded wax-print fabric on the counter under a single bulb, chiaroscuro",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il efface la photo. À Pulchérie et son mari : « Pardon. C'était petit. »",
+     "pause_after": 0.7
+    },
+    {
+     "text": "À Ghislaine : « Je me suis servi d'une autre pour me faire valoir. C'était de la peur. Je ne le referai plus. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "C'était de la peur"
+     ]
+    },
+    {
+     "text": "Elle met une semaine à répondre : « On se voit samedi. Ton téléphone reste dans ta poche. »",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb pressing delete on a photo on a phone, close-up, morning light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, standing at a shop door speaking to a couple seen from behind, morning light, faces out of frame",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a man sliding his phone into his trouser pocket, close-up, soft daylight",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un pagne plié sur un comptoir lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at the edge of Adjamé market at dawn, empty stalls",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Quand tu montres d'autres femmes… c'est pour elle, ou pour cacher ta peur ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone face down on a wooden table, nobody touching it, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à la dernière fois que tu as laissé traîner un message exprès.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on the edge of a bed in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que tu es un mauvais homme. Je dis : ce jeu-là te rend petit.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "petit"
+     ]
+    },
+    {
+     "text": "Une autre femme n'est pas un décor. Et la tienne n'est pas une rivale à faire courir.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "décor"
+     ]
+    },
+    {
+     "text": "Quand tu as peur de compter moins, tu le dis : « J'ai besoin qu'on se voie plus. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce soir, ton téléphone reste dans ta poche.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre vingt du Prince : la meilleure forteresse qui soit… c'est de ne pas être haï.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ne pas être haï"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, measuring a length of wax-print fabric for a customer seen from behind, daylight",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an old stone fortress wall at dusk, a single lit window, wide shot",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : la jalousie que tu fabriques ne te rend pas précieux. Elle te rend suspect.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "suspect"
+     ]
+    },
+    {
+     "text": "Alors sois l'homme qu'on choisit pour lui-même !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "pour lui-même"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hand turning a phone face down on a table firmly, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'une femme rende ton cadeau devant tout le marché.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 32-year-old Ivorian man, dark skin, short hair, wearing a bright wax-print shirt, a tape measure around his neck, seen from behind or in profile, face never sharp, walking through Adjamé market at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Pas de décor",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Pas de décor ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Pas de décor"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui laisse traîner ses messages.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on se parle sans détour.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a folded wax-print fabric on a wooden counter in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celui qui a besoin d'une autre pour briller n'a pas allumé sa propre lampe.",
+  "author": "Mr Zika"
+ }
+}

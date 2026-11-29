@@ -1,0 +1,462 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-44",
+ "title": "Quand tu es avec elle, sois avec elle",
+ "output": "zm_44_quand_tu_es_avec_elle_sois_avec_elle.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Paris (small apartment at night, cafe terrace by the Canal Saint-Martin), soft cold blue screen light against warm lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 144,
+ "character": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "QUAND TU ES AVEC ELLE, SOIS AVEC ELLE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "TU ES EN FACE D'ELLE. TA TÊTE EST DANS TON TÉLÉPHONE.",
+   "segments": [
+    {
+     "text": "Mon frère… tu es assis en face d'elle. Mais ta tête est dans ton téléphone.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "téléphone"
+     ]
+    },
+    {
+     "text": "Si elle te dit « j'ai une chose importante à te dire »… tu lèves les yeux ?",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Euloge peut te garder ta place à table.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a smartphone screen glowing in a man's hands across a dinner table, a woman's hands resting alone on the other side, night, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone vibration on wood",
+      "vol": 0.15,
+      "q": "phone vibrate"
+     }
+    },
+    {
+     "prompt": "two plates and two glasses on a small table, one chair turned toward a glowing phone, warm lamp",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Paris street at night with distant traffic",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city night street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Euloge. Un garçon d'Abidjan. Il est développeur à Paris.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a une compagne : Sidonie.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le soir, elle lui parle. Lui répond « hum hum », les yeux sur l'écran.",
+     "pause_after": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp, typing on a laptop at a small desk in a Paris apartment at night, screen light on his profile",
+     "motion": "push_in",
+     "foley": {
+      "text": "keyboard typing",
+      "vol": 0.12,
+      "q": "keyboard"
+     }
+    },
+    {
+     "prompt": "a young Ivorian woman in a yellow sweater, seen from behind, face never sharp, talking on a sofa while a man next to her looks at his phone, warm lamp",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un samedi, à l'anniversaire de sa sœur, Sidonie lui demande : « Tu coupes le gâteau ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il ne lève pas la tête.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "La sœur rigole : « Laisse, il est là sans être là. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sans être là"
+     ]
+    },
+    {
+     "text": "Toute la table le regarde.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un dimanche, au café, Sidonie pose sa tasse : « J'ai une chose importante à te dire. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Son téléphone vibre. « Deux secondes. »",
+     "pause_after": 0.7,
+     "emphasis": [
+      "Deux secondes"
+     ]
+    },
+    {
+     "text": "Quand il relève les yeux, la chaise est vide.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Sur une serviette en papier, au stylo : « Deux secondes. Ça fait six mois. »",
+     "pause_after": 1.2,
+     "emphasis": [
+      "six mois"
+     ]
+    },
+    {
+     "text": "Silence.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a birthday cake with lit candles on a crowded table in a Paris apartment, adults clapping, seen from behind, no faces, warm light",
+     "motion": "push_in",
+     "foley": {
+      "text": "people singing and clapping indoors",
+      "vol": 0.14,
+      "q": "birthday party"
+     }
+    },
+    {
+     "prompt": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp, head down on his phone at a festive table while people around look at him, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a cafe terrace by the Canal Saint-Martin on a grey Sunday, two coffee cups on a small round table",
+     "motion": "push_in",
+     "foley": {
+      "text": "cafe terrace ambience",
+      "vol": 0.12,
+      "q": "cafe"
+     }
+    },
+    {
+     "prompt": "an empty chair at a cafe table, a paper napkin with handwritten ink lines, unreadable, next to a half-full cup, close-up",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, il regarde son temps d'écran. Quatre heures par jour. C'est pas petit dêh.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Quatre heures"
+     ]
+    },
+    {
+     "text": "Il repense à ce qu'elle disait. Elle dormait mal. Elle parlait d'un poste à Lyon.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a tout entendu. Il n'a rien écouté.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "rien écouté"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone screen showing a screen time bar chart, blurred numbers, in the dark, blue light, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp, sitting alone on the edge of a bed at night, the phone face down beside him, seen from behind",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il l'appelle : « On peut se voir ce soir ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Au café, il éteint son téléphone. « Je t'écoute. Raconte-moi depuis le début. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Je t'écoute"
+     ]
+    },
+    {
+     "text": "Elle parle de Lyon. Rien n'est réglé.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Mais pour la première fois depuis des mois, ils en parlent à deux.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hand putting a switched-off phone into a backpack, close-up, warm evening light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp, sitting across from a woman at a cafe table, leaning in and listening, both seen from the side, faces never sharp, evening light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une serviette en papier lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a folded paper napkin on a cafe table in the wind, close-up, soft light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Hier, quand elle te parlait… tu la regardais, ou ton écran ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone lighting up face up on a sofa cushion, nobody touching it, dim room",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à une chose qu'elle t'a dite cette semaine, et que tu as laissée passer.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a Paris window at night, rooftops outside, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… quand tu es avec elle, sois avec elle. Le téléphone loin de toi.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sois avec elle"
+     ]
+    },
+    {
+     "text": "Quand elle dit « ça va » avec une petite voix, faut pas laisser ça.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Tu dis : « Ça a l'air lourd. Qu'est-ce qui t'a fait ressentir ça ? » Et tu écoutes, sans solution.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Ce soir, au repas, pose ton téléphone loin de la table.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre trois du Prince : quand on est sur place, on voit naître les désordres et on peut y remédier… quand on n'y est pas, on ne les découvre que lorsqu'il n'y a plus de remède.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "plus de remède"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a phone lying face down on a shelf in a hallway, far from a dinner table in the background, warm light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : une femme ne part pas en un jour. Elle part un peu chaque soir où tu n'es pas là.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors lève les yeux. Et sois vraiment là !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "vraiment là"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hand placing a phone face down and pushing it away on a wooden table, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas de trouver une chaise vide en face de toi.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 33-year-old Ivorian man living in Paris, dark skin, short hair, light beard, wearing a grey hoodie, seen from behind or in profile, face never sharp, walking along the Canal Saint-Martin at dawn, hands free, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Téléphone posé",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Téléphone posé ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Téléphone posé"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui dit toujours « deux secondes ».",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, on se parle d'homme à homme.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "two coffee cups side by side on a cafe table, no phone, morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Celui qui est là voit la fissure. Celui qui regarde ailleurs découvre la ruine.",
+  "author": "Mr Zika"
+ }
+}

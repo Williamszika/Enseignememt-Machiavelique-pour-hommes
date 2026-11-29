@@ -1,0 +1,239 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-39",
+ "title": "Elle a des enfants ? Décide en homme, pas en comptable",
+ "format": "court (45 à 60 s)",
+ "output": "zm_39_elle_a_des_enfants_court.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Dakar (Colobane mechanic garage, sandy street, family courtyard), warm golden light and workshop lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 139,
+ "character": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE A DES ENFANTS ? DÉCIDE EN HOMME, PAS EN COMPTABLE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE A DEUX ENFANTS. ET TOI, TU SORS TA CALCULATRICE.",
+   "segments": [
+    {
+     "text": "Mon frère… elle a deux enfants. Et toi, tu sors ta calculatrice.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "calculatrice"
+     ]
+    },
+    {
+     "text": "Reste avec moi.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old calculator and a greasy notebook on a mechanic's workbench, close-up, warm lamp light",
+     "motion": "push_in",
+     "foley": {
+      "text": "wrench set down on metal",
+      "vol": 0.14,
+      "q": "wrench"
+     }
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "J'ai un ami, Barthélemy, mécanicien à Dakar. Mbayang, sa compagne, a deux enfants.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Lui note tout dans son carnet, et répond toujours « on verra ».",
+     "pause_after": 0.8,
+     "emphasis": [
+      "on verra"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, working under the open hood of an old car in a Colobane garage, golden light",
+     "motion": "push_in",
+     "foley": {
+      "text": "engine and tools clinking in a garage",
+      "vol": 0.12,
+      "q": "garage tools"
+     }
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Au baptême d'une cousine, il rit : « Deux enfants pas à moi… je calcule encore. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "je calcule encore"
+     ]
+    },
+    {
+     "text": "Un soir, elle glisse une feuille sous sa clé à molette : « Je ne suis pas un devis. Tu veux quoi ? »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "un devis"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a festive family courtyard in Dakar during a naming ceremony, colorful boubous seen from behind, adults only, faces out of frame",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a woman's hand sliding a sheet of paper under an adjustable wrench on a workbench, close-up, evening lamp light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "La nuit, six mois de chiffres. Pas une ligne sur ce qu'il veut.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "ce qu'il veut"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb flipping the pages of a greasy notebook full of numbers under a single bulb, close-up, night",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain : « Je veux une vie avec toi. Si ce n'est pas ce que tu veux, je partirai sans te juger. »",
+     "pause_after": 1.0,
+     "emphasis": [
+      "sans te juger"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, standing at a courtyard gate in morning light, seen from behind, speaking to a woman whose face is out of frame",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Dans une famille qui existe déjà, on entre avec respect.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "respect"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, walking down a sandy Dakar street at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je décide en homme",
+   "segments": [
+    {
+     "text": "Écris « Je décide en homme ». Abonne-toi, suis la page et active la cloche.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "Je décide en homme"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an adjustable wrench resting on a closed notebook on a wooden workbench in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Une famille ne se calcule pas : on la respecte, ou on s'en va.",
+  "author": "Mr Zika"
+ }
+}

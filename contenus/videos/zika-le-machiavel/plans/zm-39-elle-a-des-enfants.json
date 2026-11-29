@@ -1,0 +1,484 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-39",
+ "title": "Elle a des enfants ? Décide en homme, pas en comptable",
+ "output": "zm_39_elle_a_des_enfants.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Dakar (Colobane mechanic garage, sandy street, family courtyard), warm golden light and workshop lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 139,
+ "character": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "ELLE A DES ENFANTS ? DÉCIDE EN HOMME, PAS EN COMPTABLE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "ELLE A DEUX ENFANTS. ET TOI, TU SORS TA CALCULATRICE.",
+   "segments": [
+    {
+     "text": "Mon frère… elle a deux enfants. Et toi, tu sors ta calculatrice.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "calculatrice"
+     ]
+    },
+    {
+     "text": "Si elle te demande « on va où ? »… tu dis encore « on verra » ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "on verra"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Barthélemy peut t'apprendre à décider.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old calculator and a greasy notebook on a mechanic's workbench, close-up, warm lamp light",
+     "motion": "push_in",
+     "foley": {
+      "text": "wrench set down on metal",
+      "vol": 0.14,
+      "q": "wrench"
+     }
+    },
+    {
+     "prompt": "a man's oil-stained hand hovering over a calculator, extreme close-up, chiaroscuro",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "busy Dakar street with car horns and engines",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city street"
+     }
+    },
+    {
+     "text": "J'ai un ami, Barthélemy. Il est mécanicien à Dakar, à Colobane.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il est avec Mbayang depuis six mois. Elle a deux enfants.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Dans son carnet de garage, il note tout ce qu'il dépense pour elle.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "il note tout"
+     ]
+    },
+    {
+     "text": "Quand elle demande où ils vont : « On verra. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "On verra"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, working under the open hood of an old car in a Colobane garage, golden light",
+     "motion": "push_in",
+     "foley": {
+      "text": "engine and tools clinking in a garage",
+      "vol": 0.12,
+      "q": "garage tools"
+     }
+    },
+    {
+     "prompt": "a greasy notebook open on a workbench, columns of numbers, blurred, a pencil, close-up",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Au baptême d'une cousine, une tante lui lance : « On dit quoi ? C'est pour quand ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il rit : « Deux enfants qui ne sont pas les miens… je calcule encore. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "je calcule encore"
+     ]
+    },
+    {
+     "text": "La cour se tait. Mbayang pose son assiette et s'en va.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Barthélemy a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un soir, au garage, elle pose sur l'établi le calendrier de l'école et des week-ends chez leur père.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "« Mes enfants passent en premier. Ils ont un père. Toi, tu veux quoi ? Je ne suis pas un devis. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "un devis"
+     ]
+    },
+    {
+     "text": "Elle glisse la feuille sous la clé à molette et repart à pied.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Silence.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a festive family courtyard in Dakar during a naming ceremony, colorful boubous seen from behind, plates and chairs, warm afternoon light, adults only, faces out of frame",
+     "motion": "push_in",
+     "foley": {
+      "text": "courtyard chatter going quiet",
+      "vol": 0.14,
+      "q": "crowd murmur"
+     }
+    },
+    {
+     "prompt": "a woman's hand setting down a plate on a plastic table, close-up, faces out of frame",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a woman's hand sliding a sheet of paper under an adjustable wrench on a workbench, close-up, evening lamp light",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a woman in a long dress seen from behind walking away down a sandy Dakar street at dusk",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, standing still beside an open car hood, black greasy hands, seen from behind, dim garage light",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "La nuit, sous la lampe du garage, il relit tout.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Six mois de chiffres. Pas une ligne sur ce qu'il veut.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ce qu'il veut"
+     ]
+    },
+    {
+     "text": "Il comptait pour ne pas avoir à choisir.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "choisir"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb flipping the pages of a greasy notebook full of numbers under a single bulb, close-up, night",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a sheet of paper still under an adjustable wrench on an empty workbench at night, chiaroscuro",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui dit : « Pardon. Je veux une vie avec toi, et un jour un enfant à nous. Si ce n'est pas ce que tu veux, je partirai sans te juger. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sans te juger"
+     ]
+    },
+    {
+     "text": "Dix jours plus tard, elle l'invite le dimanche.",
+     "pause_after": 0.7
+    },
+    {
+     "text": "Le petit lui montre son vélo crevé. Il le répare, après avoir demandé à la mère.",
+     "pause_after": 1.0,
+     "emphasis": [
+      "demandé à la mère"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, standing at a courtyard gate in morning light, seen from behind, speaking to a woman whose face is out of frame",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a family lunch table in a Dakar courtyard, plates of thieboudienne, only adult hands visible, warm daylight",
+     "motion": "slow_zoom",
+     "foley": {
+      "text": "courtyard lunch ambience",
+      "vol": 0.1,
+      "q": "courtyard"
+     }
+    },
+    {
+     "prompt": "close-up of a man's greasy hands patching a small bicycle inner tube, no child visible, soft daylight",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Une feuille sous une clé à molette lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette in the doorway of a garage at dawn, Dakar street behind",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Tu restes par choix… ou parce que ton calcul n'est pas fini ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a closed notebook and a pencil on a wooden table, nobody touching them, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à la question qu'elle t'a posée.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on the edge of a bed in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… une femme avec des enfants, ce n'est pas un calcul. C'est une femme.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "pas un calcul"
+     ]
+    },
+    {
+     "text": "Ses enfants passent en premier, faut pas fâcher. Et leur père, tu n'en parles jamais mal.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "jamais"
+     ]
+    },
+    {
+     "text": "Tu veux tes propres enfants ? Tu le dis tôt. Ce n'est pas pour toi ? Tu pars, sans la juger.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sans la juger"
+     ]
+    },
+    {
+     "text": "Ce soir, réponds à sa question : « Voilà ce que je veux. »",
+     "pause_after": 0.8
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre six du Prince : il n'y a rien de plus difficile à entreprendre… que d'introduire un ordre nouveau.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "ordre nouveau"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, carefully tightening a bolt on an engine, profile, golden light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "an open courtyard gate in Dakar in soft daylight, nobody in the frame",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : dans une famille qui existe déjà, on entre avec respect. On ne la commande pas.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "respect"
+     ]
+    },
+    {
+     "text": "Alors ferme ton carnet. Et décide en homme, pas en comptable !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "en homme"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hand firmly closing a greasy notebook on a workbench, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'elle reparte à pied, fatiguée de ton « on verra ».",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 36-year-old Senegalese man, dark skin, short beard, wearing oil-stained blue mechanic overalls, seen from behind or in profile, face never sharp, walking down a sandy Dakar street at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Je décide en homme",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Je décide en homme ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Je décide en homme"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui fait encore ses comptes.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme, avec respect.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an adjustable wrench resting on a closed notebook on a wooden workbench in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Une famille ne se calcule pas : on la respecte, ou on s'en va.",
+  "author": "Mr Zika"
+ }
+}

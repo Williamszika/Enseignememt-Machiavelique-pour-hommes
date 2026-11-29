@@ -1,0 +1,487 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-40",
+ "title": "Tu n'as pas besoin de la rabaisser pour lui plaire",
+ "output": "zm_40_tu_n_as_pas_besoin_de_la_rabaisser.mp4",
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Lyon (office afterwork bar, pastry competition hall, Saône quays at night), cool evening light with warm accents, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 140,
+ "character": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp",
+ "intro": {
+  "title_card": false
+ },
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TU N'AS PAS BESOIN DE LA RABAISSER POUR LUI PLAIRE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "POUR LUI PLAIRE, TU LA RABAISSES.",
+   "segments": [
+    {
+     "text": "Mon frère… pour lui plaire, tu la rabaisses. Et tu appelles ça du caractère.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "rabaisses",
+      "caractère"
+     ]
+    },
+    {
+     "text": "Si demain elle te montre sa fierté… tu vas encore chercher le défaut ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "le défaut"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Célestin peut t'éviter la même perte.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an elegant pastry on a plate with a small crack in its glaze, close-up, cool evening light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a man's finger pointing at a detail on a pastry, extreme close-up, chiaroscuro",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Lyon city evening with tram bell and distant traffic",
+      "at": "start",
+      "vol": 0.2,
+      "q": "city tram"
+     }
+    },
+    {
+     "text": "J'ai un ami, Célestin. Parti d'Abidjan, il est commercial à Lyon.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il voit Héloïse depuis trois mois. Elle est pâtissière.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a lu quelque part qu'il faut la faire douter pour lui plaire.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "la faire douter"
+     ]
+    },
+    {
+     "text": "Alors chaque compliment arrive avec un « mais ».",
+     "pause_after": 0.6,
+     "emphasis": [
+      "mais"
+     ]
+    },
+    {
+     "text": "Elle se justifie. Lui croit qu'il gagne.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "se justifie"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp, walking along the Saône quays in Lyon at dusk, phone in hand, seen from behind",
+     "motion": "push_in",
+     "foley": {
+      "text": "footsteps on stone quay",
+      "vol": 0.1,
+      "q": "footsteps"
+     }
+    },
+    {
+     "prompt": "a woman's floured hands piping cream on a cake in a small pastry kitchen, close-up, warm light, face out of frame",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "À un afterwork avec ses collègues, Héloïse parle de son concours.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Célestin coupe : « Elle fait des gâteaux. Ce n'est pas de la chirurgie. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "chirurgie"
+     ]
+    },
+    {
+     "text": "Deux collègues rient, gênés. Sa cheffe pose son verre : « Ce n'était pas drôle. »",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Célestin a honte. Mais il ne change pas.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Le mois suivant, Héloïse gagne le prix régional. Devant le jury, il glisse : « Pas mal, pour une débutante. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "débutante"
+     ]
+    },
+    {
+     "text": "Elle retire son badge de lauréate et le range dans son sac.",
+     "pause_after": 0.8
+    },
+    {
+     "text": "« Avec toi, je me fais toujours plus petite. Bonne soirée. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "plus petite"
+     ]
+    },
+    {
+     "text": "Il reste seul, une part de gâteau dans une serviette.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an office afterwork in a Lyon bar, glasses on a high table, colleagues seen from behind, warm bokeh lights, faces out of frame",
+     "motion": "push_in",
+     "foley": {
+      "text": "bar chatter and glasses clinking",
+      "vol": 0.14,
+      "q": "bar crowd"
+     }
+    },
+    {
+     "prompt": "a woman's hand setting down a wine glass firmly on a bar table, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a pastry competition hall with display cakes and a jury table, seen from a distance, soft light, faces out of frame",
+     "motion": "slow_zoom",
+     "foley": {
+      "text": "polite applause in a hall",
+      "vol": 0.12,
+      "q": "applause"
+     }
+    },
+    {
+     "prompt": "a woman's hand unclipping a ribbon badge and slipping it into a handbag, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp, standing alone in an emptying hall, holding a slice of cake in a napkin, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "La nuit, il relit leurs messages.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Chaque « bravo » suivi d'un « mais ». Chaque fois qu'elle brillait, il appuyait.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "il appuyait"
+     ]
+    },
+    {
+     "text": "Il avait peur qu'elle soit au-dessus de lui. C'est pas pour rien.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "peur"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a thumb scrolling up a long chat conversation on a phone at night, blurred text, close-up, blue light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a slice of cake on a napkin on a dark kitchen counter, single lamp, chiaroscuro",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il lui écrit : « Je t'ai rabaissée pour me sentir grand. Ton prix, tu l'as mérité. Je ne te demande rien. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "mérité"
+     ]
+    },
+    {
+     "text": "Deux jours plus tard : « Merci. » Il n'insiste pas.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man typing a long message on a phone by a window in the morning, close-up on hands, soft light",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a phone on a desk showing a one-word reply, blurred, close-up, daylight",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un badge rangé dans un sac lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's silhouette at a window at dawn, Lyon rooftops and Fourvière hill in the distance",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Ta dernière pique… c'était de l'humour, ou de la peur ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone face down on a café table, nobody touching it, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense à ta dernière pique, juste après un compliment.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on the edge of a bed in the dark, head lowered, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que tu es méchant. Je dis : celui qui rabaisse pour plaire joue. Et il perd.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "il perd"
+     ]
+    },
+    {
+     "text": "Une femme qui se justifie sans arrêt ne t'aime pas plus. Elle se protège. Ça, c'est pas petit dêh.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Elle se protège"
+     ]
+    },
+    {
+     "text": "Pose une vraie question : « Comment tu as eu cette idée ? » Écoute jusqu'au bout.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "vraie question"
+     ]
+    },
+    {
+     "text": "Pas d'accord ? Ton vrai avis : « Je comprends. Moi, je le vois autrement. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce soir, fais-lui un compliment précis. Sans « mais ».",
+     "pause_after": 0.8,
+     "emphasis": [
+      "Sans « mais »"
+     ]
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit dans ses Discours, livre deux, chapitre vingt-six : le mépris et l'injure engendrent la haine… sans aucun profit.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sans aucun profit"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, an old Italian volume, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "two coffee cups on a café table in Lyon, a man's hand resting calmly, the other person's face out of frame, daylight",
+     "motion": "push_in",
+     "foley": {
+      "text": "quiet café ambience",
+      "vol": 0.1,
+      "q": "cafe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : la faire petite ne te rend pas grand.",
+     "pause_after": 0.6,
+     "emphasis": [
+      "grand"
+     ]
+    },
+    {
+     "text": "Alors applaudis ce qu'elle réussit. Et marche fier à côté d'une femme qui brille !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "une femme qui brille"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's hands clapping slowly in a softly lit hall, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'elle range son badge pour ne plus briller devant toi.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 34-year-old Ivorian man living in France, dark skin, short hair, wearing a navy blazer over a white shirt, a lanyard badge, seen from behind or in profile, face never sharp, walking along the Saône quays in Lyon at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Sans mais",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Sans mais ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Sans mais"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui croit qu'une pique, c'est du charme.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, un conseil d'homme à homme.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a ribbon badge resting on a small pastry box on a wooden table in morning light, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Un homme grand n'a pas besoin de baisser une femme pour se mesurer.",
+  "author": "Mr Zika"
+ }
+}

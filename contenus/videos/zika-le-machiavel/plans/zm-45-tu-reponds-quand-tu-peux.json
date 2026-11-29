@@ -1,0 +1,481 @@
+{
+ "rubrique": "Zika le Machiavel",
+ "episode": "ZM-45",
+ "title": "Tu réponds quand tu peux, pas pour la faire attendre",
+ "output": "zm_45_tu_reponds_quand_tu_peux.mp4",
+ "intro": {
+  "title_card": false
+ },
+ "voice": {
+  "model": "eleven_multilingual_v2",
+  "voice_id": "5l4ttmr4SKNgi0HnOelT",
+  "settings": {
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "use_speaker_boost": true,
+   "speed": 1.03
+  }
+ },
+ "image_provider": null,
+ "style": "cinematic vertical photo, Abidjan (Cocody streets, Riviera crossroads, delivery depot), hot midday sun and warm dusk light, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+ "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+ "seed": 145,
+ "character": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp",
+ "music": {
+  "generate": false
+ },
+ "room_tone": 0.02,
+ "sons": {
+  "source": "reel"
+ },
+ "cover": {
+  "text": "TU RÉPONDS QUAND TU PEUX, PAS POUR LA FAIRE ATTENDRE",
+  "shot": 0
+ },
+ "blocks": [
+  {
+   "id": "hook",
+   "register": "ferme",
+   "look": "sombre",
+   "hook_text": "CE N'EST PLUS UN MESSAGE. C'EST UN CHRONO.",
+   "segments": [
+    {
+     "text": "Mon frère… tu comptes les minutes avant de lui répondre. Ce n'est plus un message. C'est un chrono.",
+     "pause_after": 0.7,
+     "emphasis": [
+      "chrono"
+     ]
+    },
+    {
+     "text": "Si on te dit « fais-la attendre deux heures »… tu vas jouer à ça ?",
+     "pause_after": 0.6,
+     "emphasis": [
+      "jouer"
+     ]
+    },
+    {
+     "text": "Reste avec moi. Ce qui est arrivé à mon ami Josué peut t'éviter un accident.",
+     "pause_after": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone on a motorbike handlebar mount lighting up with a message, blurred street behind, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "phone notification ping",
+      "vol": 0.16,
+      "q": "notification"
+     }
+    },
+    {
+     "prompt": "a stopwatch on a phone screen counting, extreme close-up, cold light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "histoire",
+   "register": "conteur",
+   "look": "souvenir",
+   "segments": [
+    {
+     "text": "Je vais te raconter une histoire.",
+     "pause_after": 0.6,
+     "sfx": {
+      "text": "Abidjan traffic with motorbikes and horns",
+      "at": "start",
+      "vol": 0.2,
+      "q": "traffic horns"
+     }
+    },
+    {
+     "text": "J'ai un ami, Josué. Il est livreur à moto, à Cocody.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Il a une copine : Flavienne.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "S'il ne répond pas en cinq minutes : « Tu m'ignores ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors il répond partout, une main sur le guidon.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "une main"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, riding a small motorbike through a Cocody street lined with trees, midday sun",
+     "motion": "push_in",
+     "foley": {
+      "text": "motorbike engine passing",
+      "vol": 0.15,
+      "q": "motorbike"
+     }
+    },
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, stopped at a red light, one hand on the handlebar, the other holding a phone, seen from behind",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "register": "conteur",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un midi, à la Riviera, il tape un message. Un taxi freine derrière lui.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Le sac tombe. Les plats s'écrasent.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "s'écrasent"
+     ]
+    },
+    {
+     "text": "Au dépôt, le chef crie devant tous : « Encore une fois, et tu poses ton sac. »",
+     "pause_after": 0.8
+    },
+    {
+     "text": "Un collègue rigole : « On dit quoi ? Fais-la attendre deux heures, mon frère. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Josué : « Non. Moi je joue pas avec ça. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "je joue pas"
+     ]
+    },
+    {
+     "text": "Un dimanche, il écrit à Flavienne : « On se voit ? »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Message vu à quatorze heures. Réponse à seize heures pile. Le lendemain, pareil.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "pile"
+     ]
+    },
+    {
+     "text": "Le soir, elle rit : « Ma copine m'a dit de te faire attendre. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Silence.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a busy crossroads in Riviera, Abidjan, a taxi braking hard behind a delivery motorbike, motion blur, midday",
+     "motion": "push_in",
+     "foley": {
+      "text": "car brakes screeching",
+      "vol": 0.18,
+      "q": "brake screech"
+     }
+    },
+    {
+     "prompt": "takeaway food containers spilled on hot asphalt next to a fallen insulated delivery bag, close-up",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a delivery depot yard in Abidjan with parked motorbikes and riders in red jackets standing in a group, seen from behind, no faces",
+     "motion": "push_in",
+     "foley": {
+      "text": "idle motorbikes and voices",
+      "vol": 0.12,
+      "q": "motorbikes idle"
+     }
+    },
+    {
+     "prompt": "a phone screen showing a sent message with two read ticks, blurred text, and a wall clock behind, close-up",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "declic",
+   "register": "intime",
+   "look": "sombre",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Cette nuit-là, Josué comprend.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Lui risque sa vie pour répondre vite. Elle compte deux heures pour répondre tard.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "sa vie"
+     ]
+    },
+    {
+     "text": "Les deux courent après une horloge. Personne ne se parle.",
+     "pause_after": 1.2,
+     "emphasis": [
+      "Personne"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, sitting on his parked motorbike at night under a street lamp, looking at his phone, seen in profile, face never sharp",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a cheap wall clock ticking in a dark small room, close-up",
+     "motion": "push_in",
+     "foley": {
+      "text": "clock ticking",
+      "vol": 0.1,
+      "q": "clock tick"
+     }
+    }
+   ]
+  },
+  {
+   "id": "transformation",
+   "register": "conteur",
+   "look": "souvenir",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Le lendemain, il l'appelle.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "« Je ne réponds plus sur la moto. Je t'écris à ma pause et le soir.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Et si tu veux me faire attendre exprès, dis-le. Moi, je ne cours pas après un chrono. »",
+     "pause_after": 0.8,
+     "emphasis": [
+      "chrono"
+     ]
+    },
+    {
+     "text": "Elle répond : « D'accord. Je n'aimais pas ce jeu non plus. »",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Certains jours, elle boude encore. Mais le téléphone reste dans le coffre. Et Josué rentre entier.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, standing by his motorbike making a phone call, phone at his ear, morning light, seen from behind",
+     "motion": "push_in"
+    },
+    {
+     "prompt": "a hand placing a phone inside the storage box of a motorbike and closing the lid, close-up, morning sun",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "register": "intime",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Un plat écrasé lui a ouvert les yeux. Toi… il t'en faudra combien ?",
+     "pause_after": 1.0,
+     "emphasis": [
+      "combien"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a crushed takeaway box on the edge of a road, soft late light",
+     "motion": "slow_zoom"
+    }
+   ]
+  },
+  {
+   "id": "miroir",
+   "register": "intime",
+   "look": "net",
+   "transition_in": "cut",
+   "segments": [
+    {
+     "text": "Et toi, mon frère ? Tu réponds parce que tu as le temps… ou parce que tu as peur ?",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a phone ringing face up on a wooden table, nobody touching it, close-up",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "temps_pour_toi",
+   "register": "intime",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Pense au dernier message qu'on t'a fait attendre exprès.",
+     "pause_after": 2.0
+    },
+    {
+     "text": "Tu l'as ? Garde ça.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man sitting on a low wall at dusk, helmet on his knees, seen from behind",
+     "motion": "static"
+    }
+   ]
+  },
+  {
+   "id": "conseils",
+   "register": "ferme",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Tu sais… je ne dis pas que toutes les femmes font ça. Je dis : celle qui te fait attendre exprès, elle joue avec ton temps.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "joue avec ton temps"
+     ]
+    },
+    {
+     "text": "Tu réponds quand tu peux. Pas en roulant. Pas plus tard pour la tester : le retard calculé, c'est un jeu, pas un lien.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "pas un lien"
+     ]
+    },
+    {
+     "text": "Si elle joue à la montre, faut pas fâcher : tu le dis calmement, et tu n'entres pas dans la course.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Ce soir, mets ton téléphone en silencieux quand tu roules.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre dix-neuf du Prince : on méprise celui qui paraît changeant et léger.",
+     "pause_after": 0.8,
+     "emphasis": [
+      "changeant",
+      "léger"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+     "motion": "slow_zoom"
+    },
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, riding steadily through a Cocody street at golden hour, both hands on the handlebar, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "register": "montee",
+   "look": "net",
+   "relance": true,
+   "segments": [
+    {
+     "text": "Et écoute-moi bien : un homme fiable n'a pas besoin qu'on le devine.",
+     "pause_after": 0.6
+    },
+    {
+     "text": "Alors range le chrono. Et redeviens un homme de parole !",
+     "pause_after": 1.0,
+     "emphasis": [
+      "parole"
+     ],
+     "color": "rouge"
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a man's thumb stopping a stopwatch on a phone and locking the screen, close-up, dramatic light",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "appel",
+   "register": "solennel",
+   "look": "net",
+   "segments": [
+    {
+     "text": "Change maintenant. N'attends pas qu'un taxi freine trop tard.",
+     "pause_after": 1.5,
+     "emphasis": [
+      "maintenant"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "a 26-year-old Ivorian man, dark skin, short hair, wearing a plain red delivery jacket and an open-face helmet, a square insulated delivery bag on his back, seen from behind or in profile, face never sharp, riding away down an Abidjan avenue at sunrise, seen from behind",
+     "motion": "push_in"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "register": "intime",
+   "look": "net",
+   "on_screen": "ABONNE-TOI · 🔔",
+   "comment_word": "Sans calcul",
+   "segments": [
+    {
+     "text": "Écris en commentaire « Sans calcul ».",
+     "pause_after": 0.5,
+     "emphasis": [
+      "Sans calcul"
+     ]
+    },
+    {
+     "text": "Envoie cette vidéo à l'ami qui compte les minutes.",
+     "pause_after": 0.5
+    },
+    {
+     "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme, sans détour.",
+     "pause_after": 1.0
+    }
+   ],
+   "shots": [
+    {
+     "prompt": "an open-face helmet resting on a motorbike seat at sunset, nobody visible",
+     "motion": "static"
+    }
+   ]
+  }
+ ],
+ "quote": {
+  "text": "Réponds avec ton temps, jamais avec un chrono. Un lien n'est pas une course.",
+  "author": "Mr Zika"
+ }
+}
