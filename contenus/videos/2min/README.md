@@ -1,5 +1,7 @@
 # Scripts vidéo (format court : 60 à 75 secondes depuis le 26 octobre 2026)
 
+> **Règle de Mr Zika (29 novembre 2026) : les thèmes stoïciens et de motivation parlent de la vie en général** (travail, famille, discipline, émotions, épreuves). Les histoires de couple homme-femme vont dans « Zika le Machiavel ».
+
 **Depuis le 18 octobre 2026**, il n'y a plus de texte du jour, de visuel, de prompt d'image ni de workflow JSON. Chaque jour, un thème de la [file](file-des-themes.md) reçoit **un seul livrable** : un script vidéo, **de 60 à 75 secondes depuis le 26 octobre 2026** (1 min 20 à 3 minutes avant), dans ce dossier : `source-NN-theme.md`. Depuis le 24 octobre, le modèle est [« Face à toi »](modele-face-a-toi.md).
 
 ## Le rôle de ce dépôt (décision de Mr Zika, 29 octobre 2026)
