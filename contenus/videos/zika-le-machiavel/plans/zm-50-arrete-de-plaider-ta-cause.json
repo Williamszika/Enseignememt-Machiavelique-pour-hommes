@@ -1,0 +1,490 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-50",
+  "title": "Arrête de plaider ta cause",
+  "output": "zm_50_arrete_de_plaider_ta_cause.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Niamey (rooftop terrace dinner at night, IT office, courtyard family celebration), warm evening lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 150,
+  "character": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "ARRÊTE DE PLAIDER TA CAUSE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "ELLE TE POSE UNE QUESTION. TU RÉCITES TON CV ?",
+      "segments": [
+        {
+          "text": "Mon frère… elle te pose une question, et toi tu récites ton CV ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "ton CV"
+          ]
+        },
+        {
+          "text": "Si tu passes la soirée à plaider ta cause… qui écoute la sienne ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "la sienne"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire de mon ami Ousséni peut changer ton prochain dîner.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a business card lying next to a plate on a dinner table at night, close-up, string lights blurred",
+          "motion": "push_in",
+          "foley": {
+            "text": "dinner party chatter",
+            "vol": 0.12,
+            "q": "dinner party"
+          }
+        },
+        {
+          "prompt": "a business card half hidden under a folded paper napkin, single lamp, chiaroscuro",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "rooftop dinner party at night with friends talking",
+            "at": "start",
+            "vol": 0.18,
+            "q": "dinner party"
+          }
+        },
+        {
+          "text": "J'ai un ami, Ousséni. Il est informaticien à Niamey.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "À l'anniversaire d'une amie, sur une terrasse, il est assis à côté d'Hortense.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle lui demande : « Tu fais quoi, toi ? »",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Et Ousséni plaide. Son poste. Ses certificats. Sa salle de sport. Son voyage à Dubaï.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "plaide"
+          ]
+        },
+        {
+          "text": "Il sort sa carte de visite. Il pense : « Je marque des points. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "des points"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp, working at a computer in a small IT office in Niamey, seen from behind, screens blurred",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a rooftop terrace in Niamey at night with string lights and a long table of friends, all seen from behind, no faces",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp, talking with big hand gestures at a dinner table, seen in profile, face never sharp",
+          "motion": "push_in",
+          "foley": {
+            "text": "lively dinner conversation",
+            "vol": 0.12,
+            "q": "dinner party"
+          }
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Hortense sourit poliment. Elle tourne son verre.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "En face, son ami Habibou ne dit presque rien.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il demande juste à Hortense : « Et toi, qu'est-ce qui t'a fait choisir ton métier ? »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "Et toi"
+          ]
+        },
+        {
+          "text": "Elle se tourne vers lui. Elle parle de sa grand-mère, sage-femme à Zinder.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Habibou écoute. Il pose une deuxième question.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Ousséni essaie de revenir : « Moi aussi, ma grand-mère… »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Personne ne se retourne.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "À la fin, sa carte de visite est restée près de l'assiette. Sous une serviette.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Sous une serviette"
+          ]
+        },
+        {
+          "text": "En partant, Hortense dit à Habibou : « Merci pour la conversation. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a young Nigerien woman in an orange dress, seen from behind, face never sharp, turning her glass on a dinner table",
+          "motion": "push_in",
+          "foley": {
+            "text": "dinner party chatter",
+            "vol": 0.12,
+            "q": "dinner party"
+          }
+        },
+        {
+          "prompt": "a man across a dinner table leaning in to listen, seen from behind, faces never visible",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a business card under a folded paper napkin next to an empty plate, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "guests leaving a rooftop terrace at night, all seen from behind",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il compte : une heure à parler. Il ne connaît même pas le métier d'Hortense.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "même pas"
+          ]
+        },
+        {
+          "text": "Il a plaidé sa cause. Personne ne l'accusait.",
+          "pause_after": 1.2
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a business card held between two fingers in a dark room, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp, sitting alone at a desk at night, seen in profile",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une semaine plus tard, au baptême d'un cousin, il est assis à côté de Rachida.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Tu fais quoi ? » Une phrase. Puis : « Et toi, qu'est-ce qui te plaît dans ton travail ? »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Et toi"
+          ]
+        },
+        {
+          "text": "Elle parle vingt minutes. Il écoute. Il pose une autre question.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "À la fin, c'est elle qui demande : « Et toi, au fait, c'est quoi ton histoire ? »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "ton histoire"
+          ]
+        },
+        {
+          "text": "Peut-être qu'il ne la reverra pas. Mais ce jour-là, il a vraiment rencontré quelqu'un.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a sunny courtyard family celebration with plastic chairs and colourful fabric awnings, a man and a woman talking, both seen from the side, faces never sharp",
+          "motion": "push_in",
+          "foley": {
+            "text": "family celebration ambience, distant music",
+            "vol": 0.12,
+            "q": "celebration"
+          }
+        },
+        {
+          "prompt": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp, listening attentively in a courtyard, seen in profile, soft daylight",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une carte de visite sous une serviette lui a ouvert les yeux. Toi… tu en as distribué combien ?",
+          "pause_after": 1.0,
+          "emphasis": [
+            "combien"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty dinner table on a rooftop at dawn, a forgotten napkin",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? À ton dernier rendez-vous… tu as posé combien de questions ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face up on a bed with a conversation, blurred text, dim light, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à la dernière fois que tu as parlé de toi sans t'arrêter.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde ça.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man sitting alone on a rooftop in Niamey at night, the river in the distance, seen from behind",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… jouer le mystérieux ou te vendre, c'est du théâtre.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "du théâtre"
+          ]
+        },
+        {
+          "text": "Tu n'es pas au tribunal. Personne ne t'accuse. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ça, c'est pas petit"
+          ]
+        },
+        {
+          "text": "Tu réponds simplement, en une ou deux phrases. Puis tu demandes : « Et toi ? »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Et toi"
+          ]
+        },
+        {
+          "text": "Et quand elle répond, tu écoutes vraiment. Pas pour placer ta prochaine phrase.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Ce que tu vaux, elle le verra dans ta façon d'écouter.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre vingt-trois du Prince : il faut être grand demandeur, puis patient écouteur.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "patient écouteur"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "two cups of tea on a low table, one person's hand open in a listening gesture, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : celui qui plaide sans arrêt n'entend plus personne.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Alors range ta carte. Et intéresse-toi enfin à elle !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "à elle"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's hand putting a business card back into a wallet, close-up, dramatic light",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas de retrouver ta carte sous une serviette.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 29-year-old Nigerien man, dark skin, short hair, wearing a pale blue boubou-style shirt, seen from behind or in profile, face never sharp, walking along the Niger river at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Et toi ?",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Et toi ? ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Et toi ?"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui récite son CV au premier rendez-vous.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs turned toward each other in a courtyard in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Tu n'as pas à plaider ta cause. Intéresse-toi à la sienne.",
+    "author": "Mr Zika"
+  }
+}

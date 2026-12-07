@@ -1,0 +1,490 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-48",
+  "title": "Ton indifférence n'est pas une forteresse",
+  "output": "zm_48_ton_indifference_n_est_pas_une_forteresse.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Douala (accounting office, apartment in Bonapriso, evening street), soft daylight and warm evening lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 148,
+  "character": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "TON INDIFFÉRENCE N'EST PAS UNE FORTERESSE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "ELLE T'ANNONCE UNE BONNE NOUVELLE. TU RÉPONDS « OK » ?",
+      "segments": [
+        {
+          "text": "Mon frère… elle t'annonce une bonne nouvelle, et toi tu réponds « ok » pour paraître détaché ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "ok"
+          ]
+        },
+        {
+          "text": "Si une vidéo te dit « l'indifférence, c'est le pouvoir »… regarde bien qui finit seul derrière un mur.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "un mur"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire de mon ami Achille peut t'éviter de perdre quelqu'un de bien.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone on an office desk showing a photo message, blurred screen, a short reply being typed, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "phone notification sound",
+            "vol": 0.12,
+            "q": "notification"
+          }
+        },
+        {
+          "prompt": "a phone lying face down next to a calculator and ledgers, single lamp, chiaroscuro",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "busy evening street in an African port city, cars and horns",
+            "at": "start",
+            "vol": 0.18,
+            "q": "city traffic"
+          }
+        },
+        {
+          "text": "J'ai un ami, Achille. Il est comptable à Douala.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Depuis deux mois, il voit Ornella. Elle rit fort, elle l'appelle « mon calme ».",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Un soir, il tombe sur une vidéo : « Les lois de l'indifférence. Deviens le trophée. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "le trophée"
+          ]
+        },
+        {
+          "text": "Il note : répondre court, ne jamais montrer qu'elle compte.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il se dit : « Une forteresse, ça ne tombe pas. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "forteresse"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, walking out of an office building in Douala at dusk, seen from behind",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a young Cameroonian woman in a red dress, seen from behind, face never sharp, laughing on a balcony in Douala",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, sitting on a sofa at night watching a video on his phone, seen in profile, blue screen light",
+          "motion": "push_in",
+          "foley": {
+            "text": "muffled voice from a phone video",
+            "vol": 0.12,
+            "q": "phone speaker voice"
+          }
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Vendredi, Ornella lui envoie une photo : son permis de conduire.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Je l'ai eu ! Au troisième essai ! »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il voit le message. Il attend deux heures. Il répond : « ok. bien. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "ok. bien."
+          ]
+        },
+        {
+          "text": "Le samedi, elle propose un tour en voiture. Il dit : « On verra. »",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Dimanche, elle raconte sa peur. Il regarde le match.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Lundi soir, elle sonne chez lui, un porte-clés à la main : une petite voiture rouge.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Je l'avais acheté pour toi. Pour notre premier tour. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle le pose sur la table. « Je ne sors pas avec un mur, Achille. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "un mur"
+          ]
+        },
+        {
+          "text": "Elle part.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a young woman holding up a driving licence card in a sunny street, seen from behind, card blurred, face never visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "street ambience, cars passing",
+            "vol": 0.12,
+            "q": "street"
+          }
+        },
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, on a sofa watching a football match on TV, seen from behind, a woman sitting at the far end of the sofa",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a small red toy-car keyring placed on a wooden table, close-up, warm lamp light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "an apartment door closing in a dim corridor, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il regarde la petite voiture. Il a joué le froid pour être choisi. Il a obtenu le contraire.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "le contraire"
+          ]
+        },
+        {
+          "text": "Elle ne voulait pas un trophée. Elle voulait quelqu'un à côté d'elle.",
+          "pause_after": 1.2
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a small red toy-car keyring in a man's open palm, close-up, dark room",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, sitting at a table at night, a small red keyring in front of him, seen in profile",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain, il l'appelle. Pas de jeu.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« J'ai suivi des conseils idiots. J'étais fier de toi et je ne l'ai pas dit. Je suis fier de toi. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Je suis fier de toi"
+          ]
+        },
+        {
+          "text": "« Merci. Il me faut du temps. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "du temps"
+          ]
+        },
+        {
+          "text": "« D'accord. » Il ne la presse pas.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Peut-être qu'elle ne reviendra pas. Mais lui ne jouera plus jamais au mur.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, on a phone call on a balcony in morning light, seen from behind",
+          "motion": "push_in",
+          "foley": {
+            "text": "distant city morning ambience",
+            "vol": 0.12,
+            "q": "city morning"
+          }
+        },
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, putting a red toy-car keyring on his own key ring, close-up on the hands",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une petite voiture rouge lui a ouvert les yeux. Toi… il te faudra quoi ?",
+          "pause_after": 1.0,
+          "emphasis": [
+            "quoi"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty passenger seat of a small car parked in the shade",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Sa dernière bonne nouvelle… tu l'as fêtée, ou tu as répondu « ok » ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face up on a bed with a short unanswered message, blurred text, dim light, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à une fois où tu as fait le froid exprès.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde ça.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man standing alone by the Wouri river at night, the bridge lights in the distance, seen from behind",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… ces vidéos confondent le calme et le froid.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "le froid"
+          ]
+        },
+        {
+          "text": "Le calme, c'est ne pas paniquer. Le froid, c'est ne plus être là. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ça, c'est pas petit"
+          ]
+        },
+        {
+          "text": "Sa joie, tu la fêtes. Sa peur, tu l'écoutes. Tes limites, tu les dis avec des mots.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "avec des mots"
+          ]
+        },
+        {
+          "text": "Personne n'est le trophée de l'autre. On se choisit à deux, ou pas du tout.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Et ce soir, supprime cette vidéo.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "J'aimerais que tu gardes une phrase. Machiavel l'écrit au chapitre vingt du Prince : la meilleure forteresse, c'est de ne pas être haï des siens.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "haï"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "old fortress walls at dusk, a lowered drawbridge, wide shot",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : les murs n'ont jamais protégé celui qui s'est coupé des siens.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Alors baisse le pont-levis. Et sois enfin là pour elle !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "là pour elle"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a heavy wooden gate slowly opening onto a sunny courtyard, dramatic light",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas qu'on te rende un porte-clés.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, walking along a Douala street at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Calme, pas froid",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Calme, pas froid ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Calme, pas froid"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui répond « ok » à tout.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups of coffee on a balcony table in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Le froid ne fait pas de toi un roi. Il fait de toi une île.",
+    "author": "Mr Zika"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-47",
+  "title": "Garde ton histoire pour le face-à-face",
+  "format": "court (45 à 60 s)",
+  "output": "zm_47_garde_ton_histoire_pour_le_face_a_face_court.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Lomé (maquis with plastic chairs, small air-conditioning repair workshop, evening street with moto-taxis), warm evening lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 147,
+  "character": "a 30-year-old Togolese man, dark skin, short beard, wearing a blue work shirt with rolled sleeves, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "GARDE TON HISTOIRE POUR LE FACE-À-FACE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "TRENTE VOCAUX AVANT LE DEUXIÈME RENDEZ-VOUS ?",
+      "segments": [
+        {
+          "text": "Mon frère… tu lui as déjà raconté toute ta vie en vocal, avant même le deuxième rendez-vous ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "toute ta vie"
+          ]
+        },
+        {
+          "text": "Si une vidéo te dit « joue le mystérieux »… elle se trompe. Mais tout déverser d'un coup, ce n'est pas mieux.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Reste avec moi.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone on a table showing a long list of voice messages, blurred screen, close-up, night",
+          "motion": "push_in",
+          "foley": {
+            "text": "voice message playback sound",
+            "vol": 0.12,
+            "q": "phone voice note"
+          }
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Romaric, à Lomé, envoie trente vocaux à Laurette avant leur deuxième rendez-vous.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "trente vocaux"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 30-year-old Togolese man, dark skin, short beard, wearing a blue work shirt with rolled sleeves, seen from behind or in profile, face never sharp, dancing at an outdoor wedding party in Lomé under string lights, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Au maquis, elle finit ses phrases à sa place : « Tu me l'as dit mardi. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Sur le trottoir : « J'avais l'impression de réécouter un podcast. »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "podcast"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a maquis terrace at night in Lomé, plastic chairs, a man and a woman facing each other at a small table, both seen from the side, faces never sharp",
+          "motion": "push_in",
+          "foley": {
+            "text": "maquis chatter and distant music",
+            "vol": 0.12,
+            "q": "restaurant ambience"
+          }
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il comprend : elle savait tout de lui, il ne savait rien d'elle.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "rien d'elle"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a thumb scrolling through dozens of voice messages on a phone in a dark room, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain : « Je te dois un rendez-vous où c'est toi que j'écoute. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« D'accord. Mais pas de vocal d'ici là. »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "pas de vocal"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone screen with a single short message being typed, blurred text, morning light, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "soft keyboard taps",
+            "vol": 0.12,
+            "q": "typing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Garde ton histoire pour le face-à-face. Ta vie se raconte à table, pas en vocal.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "à table"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 30-year-old Togolese man, dark skin, short beard, wearing a blue work shirt with rolled sleeves, seen from behind or in profile, face never sharp, walking along the beach road in Lomé at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "En face",
+      "segments": [
+        {
+          "text": "Écris « En face » en commentaire. Abonne-toi, suis la page et active la cloche.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "En face"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two empty chairs facing each other at a maquis table in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Ta vie n'est pas un vocal. C'est une rencontre.",
+    "author": "Mr Zika"
+  }
+}

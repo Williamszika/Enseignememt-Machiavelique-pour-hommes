@@ -1,0 +1,490 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-49",
+  "title": "Raconte ton erreur, pas ses défauts",
+  "output": "zm_49_raconte_ton_erreur_pas_ses_defauts.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Brazzaville (bus depot, restaurant terrace on the banks of the Congo river, small apartment), soft daylight and warm evening lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 149,
+  "character": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "RACONTE TON ERREUR, PAS SES DÉFAUTS",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "« ELLE ÉTAIT FOLLE » ? ET TOI, TU ÉTAIS OÙ ?",
+      "segments": [
+        {
+          "text": "Mon frère… quand elle te demande pourquoi ton histoire s'est finie, tu réponds « elle était folle » ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "folle"
+          ]
+        },
+        {
+          "text": "Si toutes tes ex étaient le problème… qui était là à chaque fois ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "à chaque fois"
+          ]
+        },
+        {
+          "text": "Reste avec moi. Ce qui est arrivé à mon ami Fulbert peut te faire gagner sa confiance.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a restaurant table by a wide river at dusk, a fork put down on a plate of grilled fish, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "river terrace chatter",
+            "vol": 0.12,
+            "q": "restaurant ambience"
+          }
+        },
+        {
+          "prompt": "a phone calendar on a table, blurred entries, single lamp, chiaroscuro",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "river bank terrace with distant music and water",
+            "at": "start",
+            "vol": 0.18,
+            "q": "riverside ambience"
+          }
+        },
+        {
+          "text": "J'ai un ami, Fulbert. Il conduit un bus à Brazzaville.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il a rencontré Flavie, pharmacienne. Une femme qui ne parle pas pour rien dire.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Deuxième rendez-vous, au bord du fleuve. Le poisson braisé arrive.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Elle demande simplement : « Et ta dernière histoire, pourquoi ça s'est fini ? »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "pourquoi"
+          ]
+        },
+        {
+          "text": "Fulbert soupire. Il connaît la réponse par cœur.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, driving a city bus through Brazzaville in the morning, seen from behind the driver's seat",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a young Congolese woman in a white pharmacist's coat, seen from behind, face never sharp, arranging boxes on pharmacy shelves",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a terrace on the banks of the Congo river at dusk, a man and a woman at a table, both seen from the side, faces never sharp",
+          "motion": "push_in",
+          "foley": {
+            "text": "river water and distant music",
+            "vol": 0.12,
+            "q": "riverside"
+          }
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "« Elle était compliquée. Jalouse. Toujours à se plaindre. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Elle disait que je n'étais jamais là. N'importe quoi. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "jamais là"
+          ]
+        },
+        {
+          "text": "Il rit. Flavie ne rit pas.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle pose sa fourchette.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "« Et toi, dans cette histoire, tu étais où ? »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "tu étais où"
+          ]
+        },
+        {
+          "text": "Il ouvre la bouche. Rien ne sort.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Le dimanche, c'est le foot. C'est sacré », dit-il enfin.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Flavie hoche la tête. « Je vois. » Elle demande l'addition.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "l'addition"
+          ]
+        },
+        {
+          "text": "Elle rentre en taxi, poliment.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, laughing at a riverside table, seen in profile, warm lamp light",
+          "motion": "push_in",
+          "foley": {
+            "text": "restaurant chatter",
+            "vol": 0.12,
+            "q": "restaurant"
+          }
+        },
+        {
+          "prompt": "a woman's hand placing a fork on a plate of grilled fish, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a small bill placed on a restaurant table by the river at night, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a taxi driving away on a riverside road at night, red tail lights",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il ouvre l'agenda de son téléphone. Un an d'histoire. Chaque dimanche : « annulé ».",
+          "pause_after": 0.8,
+          "emphasis": [
+            "annulé"
+          ]
+        },
+        {
+          "text": "Elle ne se plaignait pas pour rien. Elle l'attendait.",
+          "pause_after": 1.2
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone screen showing a calendar with many entries crossed out, blurred text, dark room, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, sitting on his bed at night, phone in hand, seen in profile",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain, il écrit à Flavie.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Hier, j'ai mal répondu. La vérité : je n'étais jamais là. J'ai perdu quelqu'un à cause de ça. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "je n'étais jamais là"
+          ]
+        },
+        {
+          "text": "« Maintenant, je tiens ce que je promets. Ça, je peux te le montrer. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ça, je peux te le montrer"
+          ]
+        },
+        {
+          "text": "« Ça, c'est une réponse. Samedi, on verra. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Peut-être que ça ne marchera pas. Mais il ne racontera plus une histoire où il n'est pas dedans.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone screen with a message being typed, blurred text, morning light, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "soft keyboard taps",
+            "vol": 0.12,
+            "q": "typing"
+          }
+        },
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, parking a city bus at a depot at the end of the day, seen from behind, golden light",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Un agenda plein d'« annulé » lui a ouvert les yeux. Toi… il te faudra combien de dimanches ?",
+          "pause_after": 1.0,
+          "emphasis": [
+            "combien"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty riverside table with two chairs at dusk",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Ta dernière histoire… tu la racontes avec ta part dedans, ou seulement la sienne ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face up on a bed with an old conversation, blurred text, dim light, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à la dernière fois que tu as dit « c'est elle ».",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde ça.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man sitting alone on the river bank at night, the lights of a city across the water, seen from behind",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… salir ton ex ne te rend pas propre. Ça montre seulement ce que tu diras d'elle demain.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "demain"
+          ]
+        },
+        {
+          "text": "Raconte ton erreur, pas ses défauts. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ça, c'est pas petit"
+          ]
+        },
+        {
+          "text": "Deux phrases suffisent : « Voilà ce que j'ai mal fait. Voilà ce que j'ai changé. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ce que j'ai changé"
+          ]
+        },
+        {
+          "text": "Pas pour paraître sensible. Parce que c'est vrai, et seulement si c'est vrai.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Le reste, tu le gardes pour toi.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "J'aimerais que tu gardes une idée. D'après Machiavel, au chapitre vingt-cinq du Prince, celui qui s'appuie tout entier sur la fortune tombe quand elle tourne.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "tombe"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a hand writing two short lines in a notebook, close-up, warm lamp light, no readable text",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : accuser l'autre, c'est te condamner à refaire la même histoire.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Alors regarde ta part. Et deviens enfin l'homme qui a appris !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "appris"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's hand closing a notebook firmly on a table, close-up, dramatic light",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas qu'une femme pose sa fourchette.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, walking along the Congo river corniche at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Ma part",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Ma part ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Ma part"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami dont toutes les ex étaient « folles ».",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi, suis la page et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a football and a wristwatch on a wooden table in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Celui qui accuse toujours l'autre recommence toujours la même histoire.",
+    "author": "Mr Zika"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-48",
+  "title": "Ton indifférence n'est pas une forteresse",
+  "format": "court (45 à 60 s)",
+  "output": "zm_48_ton_indifference_n_est_pas_une_forteresse_court.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Douala (accounting office, apartment in Bonapriso, evening street), soft daylight and warm evening lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 148,
+  "character": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "TON INDIFFÉRENCE N'EST PAS UNE FORTERESSE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "ELLE T'ANNONCE UNE BONNE NOUVELLE. TU RÉPONDS « OK » ?",
+      "segments": [
+        {
+          "text": "Mon frère… elle t'annonce une bonne nouvelle, et toi tu réponds « ok » pour paraître détaché ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "ok"
+          ]
+        },
+        {
+          "text": "Une vidéo te dit « l'indifférence, c'est le pouvoir » ? Regarde qui finit seul derrière un mur.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Reste avec moi.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone on an office desk showing a photo message, blurred screen, a short reply being typed, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "phone notification sound",
+            "vol": 0.12,
+            "q": "notification"
+          }
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Achille, comptable à Douala, suit une vidéo : « Deviens le trophée. Sois indifférent. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "le trophée"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, walking out of an office building in Douala at dusk, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Ornella a eu son permis. Il attend deux heures : « ok. bien. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Lundi, elle pose un porte-clés sur la table : « Je ne sors pas avec un mur. »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "un mur"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a young woman holding up a driving licence card in a sunny street, seen from behind, card blurred, face never visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "street ambience, cars passing",
+            "vol": 0.12,
+            "q": "street"
+          }
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il comprend : elle voulait quelqu'un à côté d'elle.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "quelqu'un à côté d'elle"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a small red toy-car keyring in a man's open palm, close-up, dark room",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain : « J'aurais dû le dire : je suis fier de toi. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Merci. Il me faut du temps. » « D'accord. »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "du temps"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, on a phone call on a balcony in morning light, seen from behind",
+          "motion": "push_in",
+          "foley": {
+            "text": "distant city morning ambience",
+            "vol": 0.12,
+            "q": "city morning"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Calme, ce n'est pas froid. Sa joie, tu la fêtes. Tes limites, tu les dis avec des mots.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "avec des mots"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 31-year-old Cameroonian man, dark skin, close-cropped hair, wearing a light grey shirt and dark trousers, seen from behind or in profile, face never sharp, walking along a Douala street at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Calme, pas froid",
+      "segments": [
+        {
+          "text": "Écris « Calme, pas froid » en commentaire. Abonne-toi, suis la page et active la cloche.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "Calme, pas froid"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups of coffee on a balcony table in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Le froid ne fait pas de toi un roi. Il fait de toi une île.",
+    "author": "Mr Zika"
+  }
+}

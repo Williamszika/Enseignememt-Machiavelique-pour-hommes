@@ -1,0 +1,241 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-49",
+  "title": "Raconte ton erreur, pas ses défauts",
+  "format": "court (45 à 60 s)",
+  "output": "zm_49_raconte_ton_erreur_pas_ses_defauts_court.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Brazzaville (bus depot, restaurant terrace on the banks of the Congo river, small apartment), soft daylight and warm evening lamps, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 149,
+  "character": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "RACONTE TON ERREUR, PAS SES DÉFAUTS",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "« ELLE ÉTAIT FOLLE » ? ET TOI, TU ÉTAIS OÙ ?",
+      "segments": [
+        {
+          "text": "Mon frère… quand elle te demande pourquoi ton histoire s'est finie, tu réponds « elle était folle » ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "folle"
+          ]
+        },
+        {
+          "text": "Si toutes tes ex étaient le problème… qui était là à chaque fois ?",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Reste avec moi.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a restaurant table by a wide river at dusk, a fork put down on a plate of grilled fish, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "river terrace chatter",
+            "vol": 0.12,
+            "q": "restaurant ambience"
+          }
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "J'ai un ami, Fulbert, à Brazzaville. Au deuxième rendez-vous, Flavie lui demande pourquoi sa dernière histoire s'est finie.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "pourquoi"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, driving a city bus through Brazzaville in the morning, seen from behind the driver's seat",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il répond : « Elle était compliquée. Elle disait que je n'étais jamais là. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Flavie pose sa fourchette : « Et toi, dans cette histoire, tu étais où ? »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "tu étais où"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, laughing at a riverside table, seen in profile, warm lamp light",
+          "motion": "push_in",
+          "foley": {
+            "text": "restaurant chatter",
+            "vol": 0.12,
+            "q": "restaurant"
+          }
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Cette nuit-là, il ouvre son agenda. Chaque dimanche : « annulé ».",
+          "pause_after": 1.0,
+          "emphasis": [
+            "annulé"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone screen showing a calendar with many entries crossed out, blurred text, dark room, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain : « La vérité : je n'étais jamais là. Maintenant, je tiens ce que je promets. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Ça, c'est une réponse. »",
+          "pause_after": 1.0,
+          "emphasis": [
+            "une réponse"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone screen with a message being typed, blurred text, morning light, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "soft keyboard taps",
+            "vol": 0.12,
+            "q": "typing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Raconte ton erreur, pas ses défauts. Deux phrases : ce que tu as mal fait, ce que tu as changé.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ce que tu as changé"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an old open book on a desk, candlelight, the title page of The Prince, no readable text",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a 34-year-old Congolese man, dark skin, short hair, wearing a navy blue driver's uniform shirt, seen from behind or in profile, face never sharp, walking along the Congo river corniche at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Ma part",
+      "segments": [
+        {
+          "text": "Écris « Ma part » en commentaire. Abonne-toi, suis la page et active la cloche.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "Ma part"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a football and a wristwatch on a wooden table in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Celui qui accuse toujours l'autre recommence toujours la même histoire.",
+    "author": "Mr Zika"
+  }
+}
