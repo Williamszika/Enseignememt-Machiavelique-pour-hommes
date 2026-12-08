@@ -43,3 +43,7 @@ Règle de Mr Zika du 22 novembre : **aucun thème n'est refusé**. Les sujets de
 - **Fausses études** : « 32 % de dopamine », « Harvard 2022 », « Madrid 2024 » : jamais reprises.
 
 **Thèmes proposés (à valider par Mr Zika)** : ZM-35 à ZM-44 (voir la file). Lignes rouges ajoutées au README.
+
+## Reçu à nouveau le 8 décembre 2026
+
+Mr Zika a renvoyé cinq vidéos : « comment elle te trompe » (affection soudaine, « c'est comme mon frère », la routine qui sert de couverture, l'accusation retournée), « conquérir sans argent » (Miguel), « devenir le prix » (Raoul et Patricia), « casser le personnage » et « les 5 tests » (Roberto). Toutes étaient déjà analysées (sources 42, 48 et 50) et leur envers existe déjà : ZM-01, ZM-02, ZM-04, ZM-06, ZM-15, ZM-26, ZM-30, ZM-42 et ZM-43. Aucun thème nouveau.
