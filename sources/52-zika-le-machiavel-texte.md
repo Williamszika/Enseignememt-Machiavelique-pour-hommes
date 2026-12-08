@@ -32,3 +32,7 @@ Presque tout le reste est déjà couvert par ZM-19 (elle annule), ZM-23 (constru
 |---|---|---|---|
 | ZM-47 | GARDE TON HISTOIRE POUR LE FACE-À-FACE | *Le Prince*, ch. XVIII (savoir taire ce qu'on n'a pas besoin de montrer), dit « d'après » | Il raconte toute sa vie par messages avant le deuxième rendez-vous ; en face, il n'a plus rien à dire. Le mystère n'est pas mentir : c'est laisser la relation se découvrir en vrai. Jamais de faux, jamais de secret qui trompe. |
 | ZM-48 | TON INDIFFÉRENCE N'EST PAS UNE FORTERESSE | *Le Prince*, ch. XX (la meilleure forteresse, c'est de ne pas être haï des siens ; les murs n'ont jamais protégé celui qui s'est coupé des siens) | Il a appris « les lois de l'indifférence » : il joue le froid pour être « le trophée ». Elle part, fatiguée de deviner. Il comprend : être calme n'est pas être froid ; on se choisit à deux, personne n'est la proie. |
+
+## Reçu à nouveau le 8 décembre 2026
+
+Mr Zika a renvoyé le même collage : « les 20 lois de l'indifférence », « les gens achètent avec l'émotion » (3 vérités, 5 étapes), « les 7 sales vérités », « les 8 erreurs » et « deviens le trophée ». Tout est déjà analysé (sources 28, 50 et 52) et traité dans ZM-19, ZM-23, ZM-28, ZM-35, ZM-36, ZM-45, ZM-46, ZM-47 et ZM-48. Aucun thème nouveau.
