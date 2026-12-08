@@ -36,3 +36,7 @@ Règles de Mr Zika : **aucun thème n'est refusé** (22 nov.), les sujets de man
 |---|---|---|---|
 | ZM-49 | RACONTE TON ERREUR, PAS SES DÉFAUTS | *Le Prince*, ch. XXV (virtù contre fortune : ne rejette pas tout sur ce que tu ne contrôles pas), dit « d'après » | Au deuxième rendez-vous, elle demande pourquoi sa dernière histoire s'est finie. Il est tenté de dire « elle était folle ». Il dit sa part, en deux phrases, et ce qu'il a changé. Pas une technique : la vérité, courte. |
 | ZM-50 | ARRÊTE DE PLAIDER TA CAUSE | *Le Prince*, ch. XXIII (« grand demandeur » puis « patient écouteur ») | À un dîner entre amis, il récite son poste, sa salle de sport, ses voyages. Elle se tourne vers celui qui pose des questions et écoute. Il comprend : tu n'as pas à te vendre, ni à jouer le mystérieux ; tu t'intéresses vraiment. (Proche de ZM-08, qui parle de l'interrogatoire ; ici, c'est le monologue.) |
+
+## Reçu à nouveau le 8 décembre 2026
+
+Mr Zika a renvoyé le même collage (« les 10 premières minutes », « convaincant contre détonateur », « avant de dormir », « les 7 règles immorales », « les mères célibataires »). Déjà traité : ZM-49 et ZM-50 écrits le 7 déc., le reste dans ZM-27, ZM-39, ZM-45 et ZM-46. Aucun thème nouveau.
