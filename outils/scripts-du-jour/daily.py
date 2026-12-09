@@ -2,8 +2,9 @@
 """Générateur des fichiers du script du jour (modèle du 17 novembre 2026).
 
 Usage : python3 daily.py config.json   (chemins relatifs au dossier de config)
-Écrit : contenus/videos/2min/<slug>.md, elevenlabs/<slug>.txt et -court.txt,
-<slug>-plan.json et <slug>-plan-court.json (dans le dossier de config),
+Écrit : contenus/videos/2min/<slug>.md, elevenlabs/<slug>.txt et <slug>-plan.json
+(dans le dossier de config). Depuis le 9 décembre 2026 (décision de Mr Zika) :
+version longue seulement ; la clé "court" est facultative et n'est plus utilisée.
 la ligne du registre et le statut dans la file des thèmes.
 """
 import json, os, re, sys
@@ -79,22 +80,25 @@ def main(cfgpath):
     base = os.path.dirname(os.path.abspath(cfgpath))
     c = json.load(open(cfgpath))
     rd = lambda f: open(os.path.join(base, f)).read().strip().split('\n')
-    L, S = rd(c["long"]), rd(c["court"])
+    L = rd(c["long"])
+    S = rd(c["court"]) if c.get("court") else None  # décision de Mr Zika du 9 déc. 2026 : plus de version courte
     ldef, sdef = c.get("long_def", LONG_DEF), c.get("short_def", SHORT_DEF)
-    nl, nc = words("\n".join(L)), words("\n".join(S))
+    nl = words("\n".join(L))
+    nc = words("\n".join(S)) if S else 0
     print(nl, nc)
-    assert nl <= 400 and 110 <= nc <= 150, (nl, nc)
+    assert nl <= 400 and (S is None or 110 <= nc <= 150), (nl, nc)
     slug = c["slug"]
-    vl, vc = v4(L, c["tags_long"], c["quote"]), v4(S, c["tags_court"], c["quote"])
+    vl = v4(L, c["tags_long"], c["quote"])
+    vc = v4(S, c["tags_court"], c["quote"]) if S else ""
     # same words check
-    for txt, src in ((vl, L), (vc, S)):
+    for txt, src in ((vl, L), (vc, S)) if S else ((vl, L),):
         a = re.sub(r'\[[^\]]*\]', '', txt).replace('«', '').replace('»', '')
         b = "\n".join(src).replace('— Mr Zika', '').replace('«', '').replace('»', '')
         assert words(a) == words(b), (words(a), words(b))
     md = open(os.path.join(base, c["md_template"])).read()
     blk = {bid: "\n".join("> " + L[i] for i in idx) for bid, idx in ldef}
     rep = dict(blk)
-    rep.update({"nl": str(nl), "nc": str(nc), "quote": c["quote"], "court": "\n".join(S), "prompteur": "\n".join(L),
+    rep.update({"nl": str(nl), "nc": str(nc), "quote": c["quote"], "court": "\n".join(S) if S else "", "prompteur": "\n".join(L),
                 "vl": vl.strip(), "vc": vc.strip(), "character": c["character"], "neg": NEG, "hook_text": c["hook_text"]})
     for k, v in rep.items():
         md = md.replace("{{" + k + "}}", v)
@@ -102,8 +106,9 @@ def main(cfgpath):
     open(os.path.join(D2, slug + ".md"), "w").write(md)
     os.makedirs(os.path.join(D2, "elevenlabs"), exist_ok=True)
     open(os.path.join(D2, "elevenlabs", slug + ".txt"), "w").write(vl)
-    open(os.path.join(D2, "elevenlabs", slug + "-court.txt"), "w").write(vc)
-    for court, lines, defs in ((False, L, ldef), (True, S, sdef)):
+    if S:
+        open(os.path.join(D2, "elevenlabs", slug + "-court.txt"), "w").write(vc)
+    for court, lines, defs in ((False, L, ldef), (True, S, sdef)) if S else ((False, L, ldef),):
         p = plan(c, lines, defs, court)
         json.dump(p, open(os.path.join(base, slug + ("-plan-court" if court else "-plan") + ".json"), "w"),
                   ensure_ascii=False, indent=1)

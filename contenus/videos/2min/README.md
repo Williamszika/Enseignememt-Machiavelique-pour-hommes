@@ -8,6 +8,10 @@
 
 Ici, on fait **seulement** ceci : Mr Zika envoie un texte → on en tire les thèmes (workflow `texte-vers-scripts`) → chaque jour, un script de motivation écrit avec le skill `script-motivation-realisation` → il est poussé ici et dans le dépôt des vidéos du jour (`reseau-sociaux-bots-`). **Plus de films ni de séries ici** : tout ce qui les concerne (série « Awa », Awa la couturière, leur workflow) est dans le dépôt `Williamszika/Film-series-AI`.
 
+## ⭐⭐ Plus de version courte : que des versions longues (décision de Mr Zika, 9 décembre 2026)
+
+« J'aimerais que tu laisses tout ce qui est version courte, que des versions longues. » À partir du 10 décembre 2026, chaque script de motivation n'a **qu'une version longue** (3 minutes au maximum, 400 mots au plus, CTA compris), sur le modèle du 17 novembre. Plus de section « Version courte », plus de `-court.txt`, plus de `plan-court.json`. Les sections plus bas sur la version courte (23 novembre) et le format court (26 octobre) ne s'appliquent plus. Les versions courtes déjà écrites restent dans les fichiers, mais ne sont plus utilisées. « Le pardon : la suite », qui n'existait qu'en format court, a été réécrit en version longue le 9 décembre.
+
 ## ⭐ Le mercredi est réservé à « Zika le Machiavel » (règle de Mr Zika, 17 novembre 2026)
 
 Les scripts de motivation (pensées stoïciennes et autres thèmes de cette file) continuent leur routine **du jeudi au mardi**. **Le mercredi, aucun script de motivation n'est écrit et aucune vidéo de motivation n'est publiée** : le mercredi à 10 h (heure de Berlin), seul l'épisode [Zika le Machiavel](../zika-le-machiavel/README.md) sort.
