@@ -1,0 +1,491 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-53",
+  "title": "Tu l'aimes, elle, ou l'image que tu t'en fais ?",
+  "output": "zm_53_tu_l_aimes_elle_ou_l_image.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Lubumbashi (small apartment at night, school staff room, outdoor basketball court at dusk), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 153,
+  "character": "a 33-year-old Congolese man, dark skin, short hair, glasses, wearing a light grey shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "TU L'AIMES, OU L'IMAGE ?",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "ELLE A DIT NON. TU REGARDES ENCORE SON PROFIL ?",
+      "segments": [
+        {
+          "text": "Mon frère… elle t'a dit non il y a trois mois, et tu regardes encore son profil ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "son profil"
+          ]
+        },
+        {
+          "text": "Et si tu pleurais quelqu'un qui n'a jamais existé ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "jamais existé"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire de Gédéon peut te rendre tes soirées.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone glowing in a man's hand in a dark bedroom, close-up, screen not readable",
+          "motion": "push_in",
+          "foley": {
+            "text": "quiet room at night, distant traffic",
+            "vol": 0.1,
+            "q": "night room"
+          }
+        },
+        {
+          "prompt": "a half-filled notebook page under a lamp, close-up, handwriting not readable",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "phone screen tap in a quiet room at night",
+            "at": "start",
+            "vol": 0.15,
+            "q": "phone tap"
+          }
+        },
+        {
+          "text": "J'ai un ami, Gédéon. Il est professeur de maths à Lubumbashi.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Pendant un an, il admire Mujinga, une collègue.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Ils se sont parlé deux fois.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Un jour, il se déclare. Elle répond, gentiment : « Je ne ressens pas la même chose. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Trois mois après, chaque soir, il ouvre son profil. Il dort mal.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a teacher's desk with stacks of math exam papers in a classroom, soft daylight, nobody visible",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a man in a grey shirt walking across a school courtyard, seen from behind",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a phone on a nightstand at night, screen glowing, room dark",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Un dimanche, son ami Ilunga le trouve, téléphone à la main.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il tend un cahier : « Écris ce que tu sais vraiment d'elle. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "vraiment"
+          ]
+        },
+        {
+          "text": "Son métier. Sa ville. Elle aime le thé. Elle rit fort.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Puis il cherche. Plus rien.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Une demi-page.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "Une demi-page"
+          ]
+        },
+        {
+          "text": "Le reste, il l'avait imaginé.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "imaginé"
+          ]
+        },
+        {
+          "text": "La femme qu'il pleurait, il l'avait écrite tout seul.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "écrite tout seul"
+          ]
+        },
+        {
+          "text": "Ilunga dit : « Ce qui était vrai, c'est ton envie d'aimer. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "envie d'aimer"
+          ]
+        },
+        {
+          "text": "Il regarde la page.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two men sitting at a small table at night, seen from behind, one holding a phone",
+          "motion": "push_in",
+          "foley": {
+            "text": "pages turning, pen writing on paper",
+            "vol": 0.12,
+            "q": "writing paper"
+          }
+        },
+        {
+          "prompt": "a hand writing in a school notebook, close-up, words not readable",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a notebook page only half filled, lamp light, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a man looking down at a notebook in silence, profile in shadow",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il comprend : elle n'a pas rejeté sa valeur. Elle a dit non à une rencontre.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "non à une rencontre"
+          ]
+        },
+        {
+          "text": "Lui s'était attaché à une image.",
+          "pause_after": 1.2,
+          "emphasis": [
+            "une image"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette by a window at night, still, chiaroscuro",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a phone placed face down on a notebook, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Ce soir-là, il retire l'application.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Les premiers soirs, sa main la cherche encore.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Il reprend le basket du samedi.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Quand la tristesse pèse, il en parle. À Ilunga. À son grand frère.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "il en parle"
+          ]
+        },
+        {
+          "text": "Un jour, il aimera de nouveau. Une femme réelle.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "Une femme réelle"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an outdoor basketball court at dusk in Lubumbashi, players' silhouettes, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "basketball bouncing on an outdoor court at dusk",
+            "vol": 0.12,
+            "q": "basketball court"
+          }
+        },
+        {
+          "prompt": "two brothers talking on a bench at dusk, seen from behind",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une demi-page lui a ouvert les yeux. Toi… elle tiendrait sur combien de lignes ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a notebook page half filled, single warm lamp, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tu aimes une personne, ou l'idée que tu t'en fais ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à la personne qui occupe tes pensées depuis trop longtemps.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-la.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face down on a table, a hand resting next to it, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… faire semblant de ne rien ressentir, c'est du théâtre.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Ta peine est vraie. Mais arrête de la nourrir.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ta peine est vraie"
+          ]
+        },
+        {
+          "text": "Écris ce que tu sais vraiment. Le reste, laisse-le.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Parles-en à quelqu'un de confiance. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "quelqu'un de confiance"
+          ]
+        },
+        {
+          "text": "Si tu ne dors plus depuis des semaines, va voir un médecin.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "un médecin"
+          ]
+        },
+        {
+          "text": "D'après Machiavel, chapitre quinze du Prince : regarde la vérité des choses, pas l'idée qu'on s'en fait.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "la vérité des choses"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups of tea on a table, one empty chair, morning light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a door half open onto a bright street, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : on ne guérit pas d'une image en la regardant.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "en la regardant"
+          ]
+        },
+        {
+          "text": "Alors ferme ce profil. Et reviens à ta vie !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "reviens à ta vie"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking alone on a wide road at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas un an de soirées perdues.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over Lubumbashi rooftops, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Une demi-page",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Une demi-page ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Une demi-page"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui regarde encore son profil.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a balcony in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Aime une personne, pas l'histoire que tu t'es racontée.",
+    "author": "Mr Zika"
+  }
+}

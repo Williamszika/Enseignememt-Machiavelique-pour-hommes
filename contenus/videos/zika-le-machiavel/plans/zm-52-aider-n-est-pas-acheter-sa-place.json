@@ -1,0 +1,488 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-52",
+  "title": "Aider n'est pas acheter sa place",
+  "output": "zm_52_aider_n_est_pas_acheter_sa_place.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Ouagadougou (courtyard house at night, dusty street with motorbikes, neighbourhood football pitch at dusk), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 152,
+  "character": "a 30-year-old Burkinabe man, dark skin, short hair, wearing a work shirt with rolled sleeves, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "AIDER N'EST PAS ACHETER SA PLACE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "TU RÉPARES TOUT. ELLE TE PARLE D'UN AUTRE ?",
+      "segments": [
+        {
+          "text": "Mon frère… tu répares tout chez elle, et elle te parle d'un autre ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "d'un autre"
+          ]
+        },
+        {
+          "text": "Si tu aides pour être choisi… c'est un marché, pas de l'aide.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "un marché"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire d'Abdoulaye peut t'épargner des mois.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a worn metal toolbox in a man's hand on a dark street at night, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "crickets and distant motorbikes at night",
+            "vol": 0.1,
+            "q": "night street"
+          }
+        },
+        {
+          "prompt": "a ceiling fan turning slowly in a dim room, single lamp",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "metal toolbox latch opening",
+            "at": "start",
+            "vol": 0.18,
+            "q": "toolbox"
+          }
+        },
+        {
+          "text": "J'ai un ami, Abdoulaye. Il est électricien à Ouagadougou.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il aime bien Kadidia, sa voisine.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle dit : « Mon ventilateur fait du bruit. » Le soir même, il arrive avec sa caisse à outils.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Sa moto cale ? Il l'emmène au garage. Un concours ? Il l'aide à réviser.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle n'a rien demandé. Il se dit : « Un jour, elle verra. »",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an electrician's hands working on a wall socket, close-up, warm work lamp",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a man pushing a stalled motorbike on a dusty street at dusk, seen from behind",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a notebook and pencils on a table under a lamp at night, nobody visible",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Un jeudi, elle appelle : « Ma prise ne marche plus. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il laisse son match, prend sa caisse.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Pendant qu'il répare, elle sourit : « J'ai rencontré quelqu'un. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "J'ai rencontré quelqu'un"
+          ]
+        },
+        {
+          "text": "Elle parle une heure. Il visse.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "En partant : « Toi, t'es vraiment un frère. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "un frère"
+          ]
+        },
+        {
+          "text": "Sur la moto, sa caisse pèse lourd.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Cette nuit-là, il compte : six mois de services.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "six mois"
+          ]
+        },
+        {
+          "text": "Elle ne lui a jamais rien promis.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "C'est lui qui faisait les comptes.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man repairing a wall socket in a courtyard house at night, seen from behind, a woman's silhouette sitting blurred in the background",
+          "motion": "push_in",
+          "foley": {
+            "text": "quiet courtyard at night, ceiling fan",
+            "vol": 0.1,
+            "q": "ceiling fan"
+          }
+        },
+        {
+          "prompt": "a screwdriver turning in a man's hand, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a man riding a motorbike alone at night, toolbox strapped behind, seen from behind",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a toolbox on the floor next to a bed at night, phone screen glowing",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il comprend : il n'aidait pas seulement par bonté. Il achetait une place.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Il achetait une place"
+          ]
+        },
+        {
+          "text": "Un marché qu'elle n'a jamais signé.",
+          "pause_after": 1.2,
+          "emphasis": [
+            "jamais signé"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette by a window at night, still, chiaroscuro",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a closed toolbox on a table, single lamp",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Samedi, elle écrit : « Tu peux venir ? » Il a son match : « Je ne vais pas pouvoir. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "Je ne vais pas pouvoir"
+          ]
+        },
+        {
+          "text": "Puis il l'appelle : « Je t'aidais parce que je ressentais quelque chose. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "je ressentais quelque chose"
+          ]
+        },
+        {
+          "text": "Elle dit : « Je te vois comme un ami. » Il répond : « D'accord. Je prends du recul. »",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Sans colère. Il aide encore ses voisins, quand ça croise sa route.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il garde sa bonté. Il perd son marché.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "sa bonté"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "friends playing football on a dusty neighbourhood pitch at dusk, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "neighbourhood football game at dusk, distant shouts",
+            "vol": 0.12,
+            "q": "football pitch"
+          }
+        },
+        {
+          "prompt": "a man fixing a neighbour's door hinge in daylight, seen from behind",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une caisse à outils lui a ouvert les yeux. Toi… tu la portes pour qui ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an open toolbox in warm light, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tu aides par envie, ou pour être choisi ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense au dernier service rendu en espérant autre chose.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-le.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face down on a table, a hand resting next to it, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… tout donner pour être aimé, c'est du théâtre.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Tu aides quand tu veux. Sans facture cachée.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Sans facture cachée"
+          ]
+        },
+        {
+          "text": "Tu dis non simplement. Une phrase suffit.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Une phrase suffit"
+          ]
+        },
+        {
+          "text": "Ce que tu ressens, tu le dis en face. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "en face"
+          ]
+        },
+        {
+          "text": "Puis tu respectes sa réponse.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "D'après Machiavel, chapitre seize du Prince : la générosité faite pour paraître consume tout.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "consume tout"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups of tea on a table, one empty chair, morning light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a door half open onto a bright street, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : un service n'est pas un ticket pour son cœur.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "pas un ticket"
+          ]
+        },
+        {
+          "text": "Alors donne librement. Et parle franchement !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "parle franchement"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking alone on a wide road at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas six mois pour dire la vérité.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over Ouagadougou rooftops, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Sans facture",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Sans facture ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Sans facture"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui répare tout chez elle.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a balcony in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Donne parce que tu veux, pas pour être choisi.",
+    "author": "Mr Zika"
+  }
+}
