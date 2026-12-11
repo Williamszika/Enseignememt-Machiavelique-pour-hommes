@@ -1,0 +1,493 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-51",
+  "title": "Elle te cache ? Demande une fois, puis décide",
+  "output": "zm_51_elle_te_cache_demande_une_fois.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Lomé (small apartment at night, open-air market on a Saturday, neighbourhood football pitch at dusk), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 151,
+  "character": "a 31-year-old Togolese man, dark skin, short beard, wearing a white shirt with rolled sleeves, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "ELLE TE CACHE ?",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "QUATRE MOIS. ET TU ES « UN AMI » ?",
+      "segments": [
+        {
+          "text": "Mon frère… quatre mois avec elle, et devant sa collègue, tu es « un ami » ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "un ami"
+          ]
+        },
+        {
+          "text": "Si tu n'existes que quand personne ne regarde… tu es quoi pour elle ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "personne ne regarde"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire d'Edem peut t'éviter un an d'attente.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man standing in a busy market, a woman's hand slipping away from his hand, close-up on the hands, motion blur",
+          "motion": "push_in",
+          "foley": {
+            "text": "busy open-air market crowd",
+            "vol": 0.12,
+            "q": "market crowd"
+          }
+        },
+        {
+          "prompt": "a small jewellery box held in a man's hand at night, single lamp, chiaroscuro",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "phone vibrating on a wooden table at night",
+            "at": "start",
+            "vol": 0.18,
+            "q": "phone vibrate"
+          }
+        },
+        {
+          "text": "J'ai un ami, Edem. Il est comptable à Lomé.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Depuis quatre mois, il voit Dzifa. Le soir, au téléphone. Le dimanche, chez lui.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Jamais au maquis. Jamais avec ses amies.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Elle dit : « Je suis discrète. » Il répond : « D'accord. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Dans sa poche, une petite boîte : un bracelet pour la sœur de Dzifa. L'invitation ne vient pas.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man in a white shirt at an accountant's desk in Lomé, ledgers and calculator, seen from behind, soft daylight",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a phone on a bed at night lit by a video call, the caller not visible, warm lamp",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a small closed jewellery box on a shelf next to keys, close-up",
+          "motion": "push_in",
+          "foley": {
+            "text": "quiet room at night, distant traffic",
+            "vol": 0.1,
+            "q": "night room"
+          }
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Un samedi, au marché, ils croisent une collègue de Dzifa.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Dzifa lâche sa main.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "lâche sa main"
+          ]
+        },
+        {
+          "text": "« Je te présente Edem… un ami. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "un ami"
+          ]
+        },
+        {
+          "text": "Edem sourit. Il dit bonjour.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Le soir, il pourrait fouiller ses réseaux.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Ou ne plus répondre trois jours, pour voir.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il ne fait ni l'un ni l'autre.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Dimanche, la boîte sur la table, il demande calmement : « On est quoi, nous deux ? »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "On est quoi"
+          ]
+        },
+        {
+          "text": "Dzifa rit un peu : « On est bien comme ça. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "bien comme ça"
+          ]
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "Saturday open-air market in Lomé, colourful fabrics and fruit stalls, a couple seen from behind walking",
+          "motion": "push_in",
+          "foley": {
+            "text": "busy open-air market crowd",
+            "vol": 0.12,
+            "q": "market crowd"
+          }
+        },
+        {
+          "prompt": "two hands separating in the crowd, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a man alone at a table at night holding a phone without unlocking it, profile in shadow",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a jewellery box placed on a wooden table between two cups of tea, morning light",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Edem comprend : elle a choisi. Lui, pas encore.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "elle a choisi"
+          ]
+        },
+        {
+          "text": "Il dit : « Moi, je veux une femme qui me présente. Pas une cachette. »",
+          "pause_after": 1.2,
+          "emphasis": [
+            "Pas une cachette"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette by a window at night, still, chiaroscuro",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "the jewellery box taken back by a man's hand, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il ne crie pas. Il ne supplie pas.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il reprend la boîte, lui souhaite du bien, et il part.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "il part"
+          ]
+        },
+        {
+          "text": "Les premières semaines sont lourdes.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Mais il revoit ses amis. Il reprend le foot du jeudi.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il ne vit plus caché.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "caché"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking out of an apartment building at dusk, seen from behind",
+          "motion": "push_in",
+          "foley": {
+            "text": "neighbourhood football game at dusk, distant shouts",
+            "vol": 0.12,
+            "q": "football pitch"
+          }
+        },
+        {
+          "prompt": "friends playing football on a sandy neighbourhood pitch at dusk, Lomé, faces not visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une boîte dans une poche… Toi, qu'est-ce que tu gardes dans la tienne ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "the small jewellery box in an open palm, single warm lamp, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tu es présenté, ou tu es caché ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à la question que tu n'oses pas lui poser.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-la.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a phone face down on a table, a hand resting next to it, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Tu sais… fouiller ou jouer le froid, c'est du théâtre.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Tu demandes une fois. Calmement. Sans menace.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "une fois"
+          ]
+        },
+        {
+          "text": "Tu écoutes sa réponse. Elle a le droit d'avoir la sienne.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Puis tu dis ce que tu veux. Ça, c'est pas petit, mon frère.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "ce que tu veux"
+          ]
+        },
+        {
+          "text": "Et tu décides : rester par choix, ou partir sans haine.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "sans haine"
+          ]
+        },
+        {
+          "text": "D'après Machiavel, chapitre vingt et un du Prince : on estime celui qui se déclare franchement.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "se déclare franchement"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups of tea on a table, one empty chair, morning light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a door half open onto a bright street, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : celui qui ne demande jamais attend toute sa vie.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "attend toute sa vie"
+          ]
+        },
+        {
+          "text": "Alors pose ta question. Et respecte la réponse !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "respecte la réponse"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking toward the sea at Lomé beach at sunrise, seen from behind, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Change maintenant. N'attends pas un an, une boîte dans la poche.",
+          "pause_after": 1.5,
+          "emphasis": [
+            "maintenant"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over the sea in Lomé, palm trees, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Je demande",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Je demande ».",
+          "pause_after": 0.5,
+          "emphasis": [
+            "Je demande"
+          ]
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qu'on présente toujours comme « un ami ».",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a balcony in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Tu mérites une place, pas une cachette.",
+    "author": "Mr Zika"
+  }
+}
