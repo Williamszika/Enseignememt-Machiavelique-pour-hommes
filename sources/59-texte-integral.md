@@ -1,0 +1,1770 @@
+# Source 59 — texte intégral (envoyé par Mr Zika le 21 décembre 2026)
+
+Collage de cinq transcriptions de vidéos en français (chaîne « séduction / Machiavel »), nettoyées des marques [musique] et découpées en phrases numérotées. Tout le collage parle d'un homme et d'une femme : il relève de **Zika le Machiavel**, jamais des scripts de motivation.
+
+- **Vidéo A** : « Arrête de la poursuivre » (neuf stratégies : polarité, ta mission d'abord, preuve sociale, calme émotionnel, mystère, piédestal…).
+- **Vidéo B** : « Les trois vérités » (émotion puis logique, absence, la faire s'expliquer en cinq étapes).
+- **Vidéo C** : « Les huit touchers ».
+- **Vidéo D** : « Dix secrets de conversation » (coupée au secret 10).
+- **Vidéo E** : « Ce qu'une jeune femme cherche chez un homme plus âgé ».
+
+⚠️ **À ne jamais reprendre.** Le texte enseigne des techniques de manipulation : « validation intermittente » comparée aux machines à sous, la faire « s'expliquer » par des piques et des étiquettes, « désintérêt calibré », ne pas répondre exprès pour qu'elle s'inquiète, « cold reading » pour lui « planter des idées ». Il décrit des touchers « sans demander la permission » et fait des généralisations sur « les femmes ». Il contient aussi « addiction », « soumis » et des statistiques inventées (« 97 % »). Les citations attribuées à Machiavel sont inventées : on ne les cite pas, on prend seulement le glossaire.
+
+## Vidéo A
+
+- **A-001** — Sais-tu quelle est la raison numéro une pour laquelle tu perds les femmes qui te plaisent le plus ?
+- **A-002** — Ce n'est pas parce que tu es laid.
+- **A-003** — Ce n'est pas parce que tu n'as pas d'argent.
+- **A-004** — C'est parce que tu les poursuis comme un chien désespéré qui supplie pour un os.
+- **A-005** — Et le pire de tout, c'est qu'on t'a enseigné que c'était la bonne chose à faire.
+- **A-006** — On t'a dit que si tu lui démontres de l'intérêt, si tu es attentionné, si tu lui écris tous les jours, finalement, elle va correspondre.
+- **A-007** — Mensonge.
+- **A-008** — Chaque message que tu lui envoies en lui disant bonjour ma belle, c'est comme si tu lui injectais un poison qui tue son attraction envers toi.
+- **A-009** — C'est comme si tu avais un bouton d'autodestruction sur lequel tu appuies chaque fois que tu essaies de lui démontrer combien elle t'importe.
+- **A-010** — 97 % des hommes jouent à ce jeu complètement à l'envers.
+- **A-011** — Ils poursuivent, ils supplient, ils négocient, ils expliquent, ils se justifient.
+- **A-012** — Et ensuite, ils se demandent pourquoi ils finissent dans la friendzone ou en étant ignorés.
+- **A-013** — Aujourd'hui, je vais te révéler exactement pourquoi poursuivre une femme est la façon la plus rapide de détruire toute possibilité d'attraction.
+- **A-014** — Mais plus important encore, je vais te donner les stratégies exactes qui font que ce soit elles qui te poursuivent sans que tu aies à supplier pour quoi que ce soit.
+- **A-015** — Et à la fin de cette vidéo, je vais te partager la technique la plus puissante qui existe, celle qui change complètement la dynamique de pouvoir et la transforme en ta poursuivante obsessionnelle.
+- **A-016** — Mais si tu ne domines pas les premières techniques, cette dernière ne te servira à rien.
+- **A-017** — Alors, reste collé à l'écran.
+- **A-018** — Si tu es nouveau ici, abonne-toi maintenant parce que ce contenu, tu ne le trouveras nulle part ailleurs.
+- **A-019** — Et crois-moi, chaque minute de cette vidéo vaut plus que des années d'échec avec les femmes.
+- **A-020** — Laisse-moi commencer par une histoire brutale qui m'est arrivée il y a quelques années.
+- **A-021** — J'ai rencontré une femme incroyable dans une fête.
+- **A-022** — Conversation fluide, rire, alchimie instantanée.
+- **A-023** — Nous avons échangé nos numéros et je pensais que j'avais tout sous contrôle.
+- **A-024** — Le lendemain, je lui ai écrit.
+- **A-025** — Bonjour.
+- **A-026** — Comment as-tu dormi?
+- **A-027** — Puis l'après-midi.
+- **A-028** — Comment s'est passée ta journée?
+- **A-029** — Le soir.
+- **A-030** — Tu as déjà dîné?
+- **A-031** — Je lui envoyais des mèmes.
+- **A-032** — Je lui demandais sur son travail.
+- **A-033** — Basiquement, je suis devenu sa meilleure ami avec des testicules.
+- **A-034** — Sais-tu ce qui s'est passé?
+- **A-035** — En moins de 2 semaines, ses réponses sont passées de paragraphes complets à des monosyllabes de hahaha, je t'adore.
+- **A-036** — Ah, ok.
+- **A-037** — Avec un point.
+- **A-038** — Et un jour, elle m'a simplement laissé en vue et n'a plus jamais répondu.
+- **A-039** — Elle m'a ghosté complètement, mon ami.
+- **A-040** — Je me suis senti comme une ordure.
+- **A-041** — Je ne comprenais pas ce que j'avais fait de mal, bordel, si j'étais seulement attentionné, intéressé, disponible.
+- **A-042** — J'étais l'homme que la société m'a dit que je devais être.
+- **A-043** — Des années plus tard, j'ai compris.
+- **A-044** — Et quand j'ai compris, ma vie avec les femmes a changé pour toujours.
+- **A-045** — Mon erreur avait un nom.
+- **A-046** — Ça s'appelle la poursuite active.
+- **A-047** — Et c'est le tueur silencieux de l'attraction féminine.
+- **A-048** — C'est la raison pour laquelle tu perds les femmes que tu veux réellement et pour laquelle tu finis par te contenter de celles qui ne t'importent pas tant que ça.
+- **A-049** — Écoute-moi bien parce que ça va te faire mal.
+- **A-050** — Mais c'est la vérité la plus brutale que tu vas entendre aujourd'hui.
+- **A-051** — Quand tu poursuis une femme, tu es en train de lui communiquer quelque chose au niveau subconscient qui détruit instantanément toute attraction qu'elle a envers toi.
+- **A-052** — Tu es en train de lui dire sans mots qu'elle a plus de valeur que toi.
+- **A-053** — Que ton temps ne vaut rien.
+- **A-054** — Que tu n'as pas d'option.
+- **A-055** — Que tu es un homme de basse valeur qui a besoin mendier l'attention féminine pour se sentir validé.
+- **A-056** — Les femmes ont un radar biologique pour détecter ça.
+- **A-057** — Ce n'est pas quelque chose de conscient, c'est instinctif.
+- **A-058** — C'est programmé dans leur cerveau reptilien depuis des milliers d'années.
+- **A-059** — Quand un homme la poursuit avec désespoir, son cerveau interprète ça comme un signal de danger.
+- **A-060** — Elle pense si cet homme n'a pas d'option, si aucune autre femme ne le veut, il doit y avoir quelque chose de mal avec lui.
+- **A-061** — Ça doit être un homme de bas statut dans la tribu et son attraction s'éteint comme un interrupteur.
+- **A-062** — Mais voici la partie que personne ne te dit, celle que la plupart des coachs évitent de mentionner parce que ça sonne trop dur.
+- **A-063** — Les femmes ne tombent pas amoureuses d'hommes qu'elles comprennent.
+- **A-064** — Les femmes tombent amoureuses d'hommes qu'elles ressentent.
+- **A-065** — Elles ne prennent pas de décisions d'attraction avec la logique, elles les prennent avec les émotions.
+- **A-066** — Et quand toi tu poursuis, quand tu supplies, quand tu implores, la seule chose que tu génères en elle, c'est de la pitié, de l'inconfort ou du dégoût, jamais d'attraction.
+- **A-067** — Maintenant, laisse-moi t'expliquer la première stratégie qui change tout ce jeu.
+- **A-068** — Elle s'appelle la polarité masculine.
+- **A-069** — Et si tu ne la domines pas, tout le reste que tu feras échouera.
+- **A-070** — La polarité est la différence énergétique entre le masculin et le féminin.
+- **A-071** — C'est le contraste qui crée l'étincelle d'attraction.
+- **A-072** — Pense à un aimant.
+- **A-073** — Deux pôles égaux se repoussent.
+- **A-074** — Deux pôles opposés s'attirent avec une force magnétique.
+- **A-075** — La même chose se passe avec l'attraction entre homme et femme.
+- **A-076** — Imagine une femme à un rendez-vous avec deux hommes différents.
+- **A-077** — L'homme A lui demande constamment ce qu'elle veut faire, où elle veut aller, ce qu'elle veut manger.
+- **A-078** — Il est d'accord avec tout ce qu'elle dit.
+- **A-079** — Il sourit trop.
+- **A-080** — Il essaie d'être sympathique et agréable tout le temps.
+- **A-081** — Il remplit les silences avec une conversation nerveuse parce qu'il a peur qu'elle s'ennuie.
+- **A-082** — L'homme B arrive et décide où ils vont.
+- **A-083** — Il commande avec confiance.
+- **A-084** — Il dirige la conversation vers des sujets profonds.
+- **A-085** — Il reste détendu et calme.
+- **A-086** — Il n'a pas peur du silence.
+- **A-087** — De fait, il l'utilise stratégiquement pour créer de la tension.
+- **A-088** — Son énergie est stable, ferme, inébranlable.
+- **A-089** — Devine pour lequel des deux elle ressent de l'attraction.
+- **A-090** — Pour l'homme B.
+- **A-091** — Toujours.
+- **A-092** — Sans exception.
+- **A-093** — Pourquoi ?
+- **A-094** — Parce que l'homme B crée de la polarité.
+- **A-095** — Son énergie masculine directionnelle contraste avec l'énergie féminine émotionnelle d'elle.
+- **A-096** — Et ce contraste génère de l'attraction, comme de l'électricité.
+- **A-097** — L'homme A essaie d'être son égal émotionnel, son ami, son compagnon de conversation.
+- **A-098** — Mais les femmes ne se sentent pas attirées vers des hommes qui se sentent comme leurs egos émotionnels.
+- **A-099** — Elles veulent se sentir féminines et ne peuvent se sentir profondément féminines que quand elles sont avec un homme profondément masculin.
+- **A-100** — Voici le problème que la plupart des hommes ne comprennent pas.
+- **A-101** — Être aimable n'est pas attirant.
+- **A-102** — Être agréable n'est pas attirant.
+- **A-103** — Ce qui est attirant, c'est la sécurité, c'est la direction, c'est la capacité de te maintenir ferme quand tout autour de toi est un chaos émotionnel.
+- **A-104** — Les femmes ne choisissent pas le confort.
+- **A-105** — Elles choisissent la charge électrique.
+- **A-106** — Elles choisissent cette étincelle qui les fait se sentir complètement vivant et féminine à côté de ton énergie masculine.
+- **A-107** — Je vais te donner un exemple pratique de comment appliquer ça.
+- **A-108** — La prochaine fois que tu sors avec une femme, ne lui demande pas ce qu'elle veut faire.
+- **A-109** — Dis-lui exactement ce que vous allez faire.
+- **A-110** — Ne dis pas où veux-tu aller dîner ?
+- **A-111** — Dis on va aller à ce restaurant italien que je connais.
+- **A-112** — Ça va te plaire.
+- **A-113** — Ils ont le meilleur vin de la ville.
+- **A-114** — On se voit là-bas à 8h.
+- **A-115** — Habille-toi élégamment.
+- **A-116** — Tu vois la différence ?
+- **A-117** — L'un est un homme qui demande la permission.
+- **A-118** — L'autre est un homme qui prend l'initiative et dirige.
+- **A-119** — L'un génère respect et attraction, l'autre génère indifférence et ennui.
+- **A-120** — Et le plus intéressant, c'est que quand tu diriges avec cette confiance, même si elle n'est pas 100 % d'accord avec ta décision, elle va respecter ta capacité à prendre des décisions.
+- **A-121** — Elle va se sentir féminine parce que toi tu es masculin.
+- **A-122** — Mais attention, c'est ici que beaucoup d'hommes gâchent tout.
+- **A-123** — Être masculin ne signifie pas être un mufle.
+- **A-124** — Ça ne signifie pas ignorer ses besoins ou la traiter comme une ordure.
+- **A-125** — Ça signifie avoir une direction claire et maintenir ton cadre tout en considérant son bien.
+- **A-126** — Être, c'est un équilibre entre force et soins, entre décision et considération.
+- **A-127** — Comme le comprenait le grand stratège florentin Machiavel, le véritable pouvoir n'est pas dans la force brute, mais dans la capacité de maintenir le contrôle pendant que d'autres perdent le leur.
+- **A-128** — Un homme qui maintient sa polarité masculine même quand elle est émotionnellement débordée, cet homme devient irrésistible pour elle.
+- **A-129** — Maintenant, si tu es arrivé jusqu'ici, c'est parce que tu veux réellement changer ta vie avec les femmes.
+- **A-130** — Et ça me dit que tu es différent du reste.
+- **A-131** — La plupart cherchent des solutions rapides et après se demandent pourquoi ils continuent d'échouer.
+- **A-132** — Mais toi, tu es disposé à comprendre la vérité complète.
+- **A-133** — C'est pour ça que je te demande de mettre un like à cette vidéo et de t'abonner à la chaîne, parce que ce qui vient maintenant est encore plus puissant.
+- **A-134** — Et je veux seulement le partager avec des hommes qui sont véritablement engagés dans leur transformation.
+- **A-135** — Mais dominer la polarité n'est que le premier pas, parce que tu peux avoir toute l'énergie masculine du monde et quand même faire fuir les femmes si tu commets la deuxième plus grande erreur que commettent les hommes.
+- **A-136** — Et cette erreur est encore plus létale parce que tu ne te rends même pas compte que tu es en train de la commettre jusqu'à ce qu'il soit trop tard.
+- **A-137** — Cette erreur s'appelle la transformer en le centre de ton univers.
+- **A-138** — Et mon ami, ça détruit plus de relations potentielles que n'importe quelle autre chose.
+- **A-139** — Écoute-moi avec attention.
+- **A-140** — Les femmes ne se sentent pas attirées vers des hommes qui les mettent au centre de leur monde.
+- **A-141** — Les femmes poursuivent des hommes qui sont déjà en mouvement, des hommes qui ont leur propre mission, leur propre but, leur propre direction, des hommes dont la vie continue d'avancer avec ou sans elle.
+- **A-142** — Chaque femme a vécu ça.
+- **A-143** — Elle rencontre un type qui lui plaît.
+- **A-144** — Lui aussi est intéressé par elle.
+- **A-145** — Tout va bien.
+- **A-146** — Mais alors, il commet l'erreur fatale.
+- **A-147** — Il laisse tout pour elle.
+- **A-148** — Il annule ses plans avec ses amis pour la voir.
+- **A-149** — Il arrête d'aller à la salle de sport parce qu'il préfère passer du temps avec elle.
+- **A-150** — Il abandonne ses projets, ses hobbies, ses objectifs.
+- **A-151** — Maintenant, son seul objectif dans la vie est d'être avec elle 24 heures sur 24 et 7 jours sur 7.
+- **A-152** — Et sais-tu ce qui se passe ?
+- **A-153** — Instantanément, elle perd l'attraction.
+- **A-154** — Ce n'est pas parce qu'elle est une mauvaise personne, ce n'est pas parce qu'elle ne valorise pas l'effort.
+- **A-155** — C'est parce que quand tu la transformes en ta mission, tu ceases d'être l'homme pour lequel elle s'est sentie attirée en premier lieu.
+- **A-156** — Elle s'est sentie attirée vers l'homme qui avait sa propre vie, ses propres ambitions, son propre but, pas vers un chien de compagnie qui tourne autour d'elle en attendant des miettes d'affection.
+- **A-157** — Les femmes ne tombent pas pour des hommes qui orbitent autour d'elles.
+- **A-158** — Les femmes tombent pour des hommes qui ont leur propre gravité, leur propre pôle magnétique, et elles ressentent une attraction irrésistible pour entrer dans cette orbite, pour faire partie de la vie d'un homme qui est en train de construire quelque chose de plus grand qu'une simple relation.
+- **A-159** — Je vais te raconter à propos d'un ami à moi, Javiera.
+- **A-160** — Il a rencontré une femme qui lui faisait tourner la tête.
+- **A-161** — Magnifique, intelligente, tout ce qu'il voulait.
+- **A-162** — Les premiers mois, Javiera a maintenu sa vie intacte.
+- **A-163** — Il allait à la salle de sport religieusement.
+- **A-164** — Il travaillait dans son business.
+- **A-165** — Il sortait avec ses amis les vendredis et elle était fascinée par lui.
+- **A-166** — Elle le cherchait constamment.
+- **A-167** — Elle voulait le voir.
+- **A-168** — Elle voulait faire partie de son monde.
+- **A-169** — Mais après, Javiera a commis l'erreur.
+- **A-170** — Il a commencé à annuler la salle de sport pour la voir.
+- **A-171** — Il a arrêté de sortir avec ses amis.
+- **A-172** — Son business a commencé à être négligé parce qu'il préférait passer du temps avec elle.
+- **A-173** — En 3 mois, elle a terminé la relation.
+- **A-174** — Elle lui a dit qu'elle sentait qu'elle avait perdu l'étincelle, qu'elle ne ressentait plus la même chose.
+- **A-175** — La vérité est que Javiera avait cessé d'être l'homme dont elle était tombée amoureuse.
+- **A-176** — Voici la leçon brutale que tu as besoin de comprendre.
+- **A-177** — Ton but, ta mission, tes objectifs doivent toujours être au-dessus de n'importe quelle femme, toujours.
+- **A-178** — Cela ne signifie pas que tu ne la valorises pas.
+- **A-179** — Cela ne signifie pas qu'elle ne t'importe pas.
+- **A-180** — Cela signifie que tu comprends qu'un homme sans but est un homme sans attraction.
+- **A-181** — Et une femme qui en vaut vraiment la peine va respecter cela.
+- **A-182** — En fait, elle va t'aimer plus pour cela.
+- **A-183** — Quand tu maintiens ta vie intacte, quand tu continues de travailler sur tes objectifs, quand tu priorises ta croissance, tu es en train de lui démontrer quelque chose de puissant.
+- **A-184** — Tu es en train de lui démontrer que tu es un homme de haute valeur, que tu as des options, que ta vie ne dépend pas d'elle.
+- **A-185** — Et cela génère quelque chose dans son esprit qui est addictif.
+- **A-186** — Cela génère la peur de te perdre.
+- **A-187** — Et cette peur de te perdre est ce qui la maintient à investir dans la relation.
+- **A-188** — C'est ce qui la fait s'efforcer pour te maintenir intéressé.
+- **A-189** — C'est ce qui la transforme de poursuivie en poursuivante parce que maintenant, elle se rend compte que si elle ne prend pas soin de toi, si elle ne te valorise pas, elle peut te perdre.
+- **A-190** — Et cette possibilité de perte est le carburant le plus puissant de l'attraction féminine.
+- **A-191** — Mais ne me méprends pas.
+- **A-192** — Je ne suis pas en train de dire que tu l'ignores ou que tu la traites mal.
+- **A-193** — Je suis en train de dire que tu l'inclus dans ta vie sans qu'elle devienne ta vie.
+- **A-194** — Il y a une différence énorme entre ces deux choses.
+- **A-195** — Quand tu as de la clarté sur ton but et qu'elle fait partie de ce but, mais n'est pas le but en soi, c'est là que la relation fleurit.
+- **A-196** — C'est là qu'elle te respecte profondément et te poursuit avec passion.
+- **A-197** — Maintenant, viens quelque chose que très peu d'hommes comprennent.
+- **A-198** — Ces deux premières stratégies, la polarité et maintenir ton but, fonctionnent ensemble comme un combo nucléaire.
+- **A-199** — Parce que quand tu maintiens ton énergie masculine ferme et qu'en plus tu as une vie qui en vaut la peine, tu deviens un aimant irrésistible pour les femmes de qualité.
+- **A-200** — Mais voici le troisième élément qui rend ce combo encore plus puissant.
+- **A-201** — Ça s'appelle la preuve sociale.
+- **A-202** — Et ça fonctionne parce que les femmes ne choisissent pas seulement les hommes en se basant sur comment ils les font se sentir, elles choisissent aussi en se basant sur comment les autres les perçoivent.
+- **A-203** — Le désir féminin est socialement calibré.
+- **A-204** — Son cerveau pose des questions inconscientes.
+- **A-205** — Qui regarde les autres femmes ?
+- **A-206** — Qui respecte les autres hommes ?
+- **A-207** — Qui a une haute valeur dans la tribu ?
+- **A-208** — Penses-y comme ça.
+- **A-209** — Il y a un type qu'elle a ignoré pendant des années.
+- **A-210** — Il ne lui paraissait pas intéressant.
+- **A-211** — Mais soudain, il se transforme.
+- **A-212** — Il se met en forme.
+- **A-213** — Il obtient un meilleur travail.
+- **A-214** — Il développe de nouvelles compétences.
+- **A-215** — Il a un cercle social plus fort.
+- **A-216** — Et maintenant, elle le remarque.
+- **A-217** — Non pas parce qu'il a changé pour elle, mais parce qu'il a augmenté sa valeur perçue.
+- **A-218** — Et maintenant, son instinct le voit complètement différemment.
+- **A-219** — Voici l'astuce que peu d'hommes comprennent.
+- **A-220** — Si d'autres hommes t'admirent, si d'autres hommes te respectent, si d'autres hommes te cherchent pour te demander conseils, les vont désirer être avec toi parce que dans leur esprit inconscient, si les hommes de haute valeur te respectent, cela signifie que toi aussi, tu es de haute valeur.
+- **A-221** — C'est un signe de statut dans la tribu.
+- **A-222** — C'est pour ça qu'il est si important que tu n'abandonnes pas tes amis quand tu rencontres une femme.
+- **A-223** — C'est pour ça qu'il est important que d'autres hommes te voient comme quelqu'un de valeureux.
+- **A-224** — Parce que quand elles voient que d'autres hommes te respectent, son attraction envers toi se multiplie automatiquement.
+- **A-225** — Et voici la 4e stratégie qui fonctionne comme la colle qui maintient tout ça ensemble.
+- **A-226** — Ça s'appelle le contrôle émotionnel et c'est probablement la compétence la plus importante qu'un homme puisse développer dans les relations.
+- **A-227** — Les femmes testent les hommes constamment, pas toujours de façon consciente, mais biologiquement, elles ont besoin de savoir si tu es un homme stable ou si tu es un homme qui va s'effondrer au premier problème.
+- **A-228** — Le système nerveux d'une femme cherche la sécurité et la façon dont elle détermine si tu es sûr, c'est en voyant comment tu réagis quand elle est émotionnellement débordée.
+- **A-229** — Si tes émotions réagissent aux siennes, si tu te laisses contaminer par son chaos, elle se sent instable.
+- **A-230** — Mais si tu maintiens ton cadre, si tu restes ferme comme un rocher pendant qu'elle a une tempête émotionnelle, elle se sent en sécurité.
+- **A-231** — Elle se sent protégée.
+- **A-232** — Imagine cette situation.
+- **A-233** — Elle arrive fâchée, stressée, frustrée.
+- **A-234** — Elle arrive en prend Elle arrive fâchée.
+- **A-235** — Elle arrive fâchée, stressée, frustrée.
+- **A-236** — Elle commence à décharger toute son anxiété sur toi.
+- **A-237** — Les hommes faibles font l'une de deux choses.
+- **A-238** — Soit ils se mettent sur la défensive et commencent à discuter, soit ils deviennent suppliants et commencent à s'excuser pour des choses qu'ils n'ont même pas faites.
+- **A-239** — Les deux réactions tuent l'attraction parce qu'elles lui démontrent que tu n'es pas un homme émotionnellement stable.
+- **A-240** — L'homme fort fait quelque chose de complètement différent.
+- **A-241** — Il ne réagit pas.
+- **A-242** — Il reste calme.
+- **A-243** — Il respire profondément.
+- **A-244** — Il baisse le ton de sa voix.
+- **A-245** — Il parle avec fermeté mais sans agression.
+- **A-246** — Et le plus important, il ne permet pas que ses émotions le secouent de son centre.
+- **A-247** — En quelques minutes, l'énergie d'elle commence à baisser pour coïncider avec la stabilité de lui.
+- **A-248** — Parce qu'inconsciemment, elle cherche à absorber son calme.
+- **A-249** — Les femmes fondent pour des hommes qu'elles ne peuvent pas secouer émotionnellement, pour des hommes qui restent fermes, peu importe la tempête.
+- **A-250** — Parce que ces hommes leur donnent quelque chose que peu de femmes trouvent.
+- **A-251** — Une sécurité émotionnelle réelle.
+- **A-252** — Pas une sécurité financière, pas une sécurité physique, une sécurité émotionnelle.
+- **A-253** — La sensation que quoi qu'il arrive, cet homme va rester ferme.
+- **A-254** — Et voici le secret que Machiavel comprenait parfaitement.
+- **A-255** — Le vrai pouvoir ne se démontre pas dans les moments de paix.
+- **A-256** — Il se démontre dans les moments de chaos.
+- **A-257** — Quand tout le monde autour de toi perd la tête et que tu es le seul qui garde son calme, c'est là que tu démontres ta valeur réelle.
+- **A-258** — C'est là que tu deviens le leader qu'elle cherche inconsciemment.
+- **A-259** — Maintenant viennent les stratégies que la plupart des hommes ne dominent jamais.
+- **A-260** — Elles sont plus subtiles, mais tout aussi puissantes.
+- **A-261** — Et si tu les combines avec les quatre premières, tu deviens le type d'homme que les femmes ne peuvent pas oublier.
+- **A-262** — La 5e stratégie s'appelle la séduction mentale.
+- **A-263** — Et ça fonctionne parce que les femmes tombent amoureuses mentalement avant de tomber amoureuses physiquement.
+- **A-264** — La plupart des hommes essaient de séduire physiquement trop vite.
+- **A-265** — Mais ils oublient que l'organe sexuel le plus puissant d'une femme est son cerveau.
+- **A-266** — Si tu n'allumes pas son esprit d'abord, son corps ne s'allumera jamais complètement.
+- **A-267** — La séduction émotionnelle commence bien avant le contact physique.
+- **A-268** — commence avec l'anticipation, avec la tension, avec le rythme, avec ton ton de voix, un chuchotement près de son cou quand elle s'y attend le moins, un message qui est suggestif, mais pas explicite.
+- **A-269** — Marchez près d'elle lentement et laissez que ta présence l'impacte avant tes mots.
+- **A-270** — Parler plus doucement que tu ne crois nécessaire, faire des pauses stratégiques qui la laisse penser.
+- **A-271** — C'est ça la séduction mentale.
+- **A-272** — Et un homme qui sait comment l'allumer sans même la toucher, cet homme, elle ne l'oublie jamais.
+- **A-273** — La 6e stratégie est de créer du mystère.
+- **A-274** — Mais comprends quelque chose.
+- **A-275** — Le mystère n'est pas être secret.
+- **A-276** — Le mystère n'est pas mentir ou cacher des choses.
+- **A-277** — Le mystère est une révélation intentionnelle.
+- **A-278** — C'est montrer assez pour qu'elle veuille en savoir plus.
+- **A-279** — Tu ne lui racontes pas toute ton histoire de vie au premier rendez-vous.
+- **A-280** — Tu n'expliques pas chaque détail de ta journée.
+- **A-281** — Tu ne deviens pas un livre ouvert qu'elle peut lire en 10 minutes.
+- **A-282** — Tu maintiens une certaine profondeur.
+- **A-283** — Tu maintiens une certaine profondeur.
+- **A-284** — Elle peut sentir que tu penses des choses intéressantes, mais elle ne peut pas prédire ce que tu vas faire ou dire.
+- **A-285** — Les femmes deviennent accro aux hommes qu'elles ne peuvent pas déchiffrer complètement.
+- **A-286** — Les hommes prévisibles sont sûrs mais ennuyeux.
+- **A-287** — Les hommes imprévisibles sont excitants et inoubliables.
+- **A-288** — La clé est d'être imprévisible dans les petites choses, tout en maintenant ta cohérence dans les choses importantes.
+- **A-289** — Maintenant vient la 7e stratégie et c'est celle qui sépare les hommes moyens des hommes de haute valeur.
+- **A-290** — Ça s'appelle l'évaluer.
+- **A-291** — La plupart des hommes passent une audition pour les femmes.
+- **A-292** — Ils essaient de démontrer pourquoi elles devraient les choisir.
+- **A-293** — Mais les hommes puissants inversent complètement ce jeu.
+- **A-294** — Au lieu de demander, je lui plais ?
+- **A-295** — Il demande, est-ce qu'elle remplit mes standards ?
+- **A-296** — Apporte-t-elle la paix ou le chaos dans ma vie ?
+- **A-297** — Est-elle respectueuse ?
+- **A-298** — Est-elle disciplinée ?
+- **A-299** — Est-elle féminine ?
+- **A-300** — Ajoute-elle de la valeur à mon existence ?
+- **A-301** — Quand une femme se rend compte que tu n'es pas en train d'essayer de te qualifier pour elle, mais que tu es en train de l'évaluer elle, quelque chose change dans son cerveau.
+- **A-302** — Maintenant, c'est elle qui a besoin de t'impressionner.
+- **A-303** — Maintenant, c'est elle qui doit démontrer sa valeur.
+- **A-304** — Et c'est là que le désir monte à des niveaux stratosphériques.
+- **A-305** — Attends la 8e, parce que celle-là est dévastatrice.
+- **A-306** — Ne la mets jamais sur un piédestal.
+- **A-307** — Quand tu mets une femme sur un piédestal, tu tues la polarité instantanément.
+- **A-308** — Maintenant, elle est la lune et tu es en train d'orbiter autour d'elle.
+- **A-309** — Mais quand toi tu mets sur un piédestal ta mission, tes valeurs, ton but, elle te respecte.
+- **A-310** — Un homme qui annule sa salle de sport, son business, ses routines pour une femme, l'attraction tombe en piqué.
+- **A-311** — Un homme qui maintient sa vie intacte et la laisse s'y insérer, elle s'incline naturellement vers lui avec plus de force.
+- **A-312** — Dans les commentaires, je veux voir ton opinion là-dessus.
+- **A-313** — Qu'est-ce qui fonctionne le mieux selon ton expérience ?
+- **A-314** — A.
+- **A-315** — Lui démontrer dès le début que tu as des options et qu'elle peut te perdre.
+- **A-316** — B.
+- **A-317** — Être complètement transparent sur tes sentiments dès le jour 1.
+- **A-318** — Écris A ou B et explique rapidement pourquoi.
+- **A-319** — Nous allons voir ce qui gagne dans cette vidéo.
+- **A-320** — Et maintenant, nous arrivons à la 9e et dernière stratégie, la plus puissante de toutes, celle qui peut littéralement changer ta vie pour toujours avec les femmes.
+- **A-321** — Parce que tout ce que je t'ai dit jusqu'à présent te transforme en un homme plus attirant, mais cette dernière stratégie est celle qui te rend inoubliable.
+- **A-322** — Ça s'appelle créer une polarité émotionnelle totale.
+- **A-323** — Pas seulement être masculin, pas seulement avoir un but, mais devenir le type d'homme qui fait qu'une femme se sente profondément féminine en ta présence.
+- **A-324** — Les hommes que les femmes ne surmontent jamais n'étaient pas parfaits, mais ils avaient de la certitude.
+- **A-325** — Ils avaient une direction.
+- **A-326** — Ils savaient comment diriger.
+- **A-327** — Ils savaient comment toucher.
+- **A-328** — Ils savaient comment jouer.
+- **A-329** — Ils savaient comment créer de la tension et la libérer.
+- **A-330** — Ils savaient comment la faire se sentir en sécurité et dangereuse en même temps.
+- **A-331** — Il s'avère comment la faire se sentir comme la femme la plus féminine du monde.
+- **A-332** — Ce type d'homme ruine une femme pour tous les autres hommes parce qu'une fois qu'elle expérimente ce que c'est de se sentir complètement féminine avec un homme complètement masculin, tous les autres hommes lui paraissent être des enfants jouant aux adultes.
+- **A-333** — Et voici la vérité finale.
+- **A-334** — Que comme le comprenait bien Machiavel, celui qui domine l'art du pouvoir émotionnel domine le cœur humain.
+- **A-335** — Il ne s'agit pas de manipuler.
+- **A-336** — Il s'agit de comprendre la nature humaine et de travailler avec elle au lieu de contre elle.
+- **A-337** — Regarde, mon ami.
+- **A-338** — Maintenant, tu as la carte complète.
+- **A-339** — Neuf stratégies qui, si tu les appliques correctement, vont transformer ta vie avec les femmes de forme radicale.
+- **A-340** — Mais j'ai besoin que tu comprennes quelque chose d'important.
+- **A-341** — Cette connaissance est un pouvoir et avec un grand pouvoir vient une grande responsabilité.
+- **A-342** — N'utilise pas ces stratégies pour blesser des femmes.
+- **A-343** — Ne les utilise pas pour jouer avec leurs émotions sans intégrité.
+- **A-344** — Utilise-les pour devenir le type d'homme qui crée des connexions réelles et profondes pour t'élever et l'élever elle dans le processus.
+- **A-345** — Les règles du jeu existent déjà.
+- **A-346** — Je ne les ai pas inventées.
+- **A-347** — Je suis simplement en train de te montrer comment fonctionne le jeu pour de vrai.
+- **A-348** — Maintenant, tu décides si tu veux continuer à jouer comme les 97 % qui perdent constamment ou si tu veux rejoindre les 3 % qui dominent ce jeu et vivent la vie qu'ils veulent réellement avec les femmes désirent réellement.
+- **A-349** — Si cette vidéo t'a ouvert les yeux, si tu as compris quelque chose que tu n'avais jamais compris avant, mets un like abonne-toi à la chaîne parce que la prochaine vidéo va être sur comment maintenir cette dynamique de pouvoir une fois que tu es déjà dans une relation.
+- **A-350** — Parce que la conquérir est une chose, la maintenir obsédée par toi pendant des années en est une autre complètement différente.
+- **A-351** — Partage cette vidéo avec cet ami qui continue de supplier pour de l'attention féminine.
+- **A-352** — Aide-le à se réveiller.
+- **A-353** — On se voit dans la prochaine vidéo.
+
+## Vidéo B
+
+- **B-001** — Dans cette vidéo, je vais te raconter une vérité qui te donne un avantage injuste avec les femmes.
+- **B-002** — C'est simple.
+- **B-003** — Les gens achètent avec l'émotion et justifient avec la logique.
+- **B-004** — Cette même règle qui fait bouger tout le monde du marketing contrôle aussi l'attraction.
+- **B-005** — Les femmes ne tombent pas amoureuses de ce qui a du sens, elles tombent amoureuses de ce qui se sent juste.
+- **B-006** — Et quand l'émotion est assez forte, elles construiront toute la logique dont elles ont besoin pour l'expliquer.
+- **B-007** — C'est pour ça que les hommes qui comprennent l'émotion n'ont jamais à poursuivre.
+- **B-008** — Si tu es nouveau sur la chaîne, abonne-toi et reste jusqu'à la fin de la vidéo.
+- **B-009** — Et au passage, mets un like, partage et profite du contenu.
+- **B-010** — Regarde.
+- **B-011** — Laisse-moi commencer avec quelque chose qui t'est sûrement arrivé.
+- **B-012** — Tu as un pote qui s'est acheté une voiture de l'année, une voiture qu'il peut à peine se payer.
+- **B-013** — Et quand tu lui demandes pourquoi tu l'as achetée, qu'est-ce qu'il te dit?
+- **B-014** — C'est qu'elle est plus fiable.
+- **B-015** — Mon ami, elle ne tombe pas en panne.
+- **B-016** — Elle a un meilleur rendement d'essence.
+- **B-017** — À la longue, elle va me revenir moins cher.
+- **B-018** — Purement songe.
+- **B-019** — Il l'a acheté parce qu'il l'a adoré, parce qu'il s'est senti le roi quand il est monté dedans, parce qu'il a imaginé la nana qui lui plaît le voyant arriver dans cette voiture, point.
+- **B-020** — Tout le reste, c'est du baratin.
+- **B-021** — C'est la façon dont son cerveau justifie une décision qu'il a déjà prise avec de la pure émotion.
+- **B-022** — Et voici le truc dingue.
+- **B-023** — Tout fonctionne comme ça dans la vie.
+- **B-024** — Absolument tout, mais personne ne te le dit aussi clairement.
+- **B-025** — Nous vivons dans ce fantasme que nous sommes des êtres rationnels, que nous pensons aux choses et ensuite décidons.
+- **B-026** — Mensonge.
+- **B-027** — Nous décidons avec l'estomac, avec la poitrine, avec cette sensation que ça te donne quand quelque chose te remue à l'intérieur.
+- **B-028** — Et après, le cerveau fait son boulot de vendeur et te donne toutes les raisons logiques pour que tu te sentes bien avec cette décision.
+- **B-029** — Maintenant, qui crois-tu est le plus grand consommateur au monde ?
+- **B-030** — Qui achète plus que personne ?
+- **B-031** — Les femmes.
+- **B-032** — Et ce n'est pas du machisme ni rien de ça.
+- **B-033** — C'est pure statistique.
+- **B-034** — Pourquoi ?
+- **B-035** — Parce que les femmes sont des êtres plus émotionnels que les hommes.
+- **B-036** — Ce n'est pas mal.
+- **B-037** — Ce n'est pas bien.
+- **B-038** — C'est ainsi.
+- **B-039** — Et quand tu es plus émotionnel, tu es plus vulnérable à acheter avec émotion.
+- **B-040** — Mais voici le détail que personne ne te raconte.
+- **B-041** — Ce même principe qui fait que ta patronne s'achète le sac dont elle n'a pas besoin est le même principe qui contrôle l'attraction.
+- **B-042** — Laisse-moi te donner un exemple réel.
+- **B-043** — J'ai eu un élève dans mon cours en ligne qui m'a écrit détruit.
+- **B-044** — Sa copine l'avait quitté et quand il lui a demandé pourquoi, elle lui a dit c'est que tu ne me comprends pas.
+- **B-045** — Tu ne connectes pas avec moi émotionnellement.
+- **B-046** — Tu ne ressens pas ce que je ressens.
+- **B-047** — Et cet idiot, cet idiot a fait tout ce qu'on lui a dit qu'il devait faire.
+- **B-048** — Il lui demandait comment elle se sentait.
+- **B-049** — Il lui envoyait des petits messages de bonjour.
+- **B-050** — Il l'écoutait quand elle lui racontait sa journée.
+- **B-051** — Il faisait tout pour connecter émotionnellement avec elle.
+- **B-052** — Et Et quoi ?
+- **B-053** — C'est exactement ce qui l'a éloigné parce qu'il essayait d'appliquer la logique à quelque chose qui est purement émotionnel.
+- **B-054** — Il a pensé si je fais A, B et C, alors elle sentira que je connecte avec elle.
+- **B-055** — Erreur.
+- **B-056** — Ce n'est pas de la connexion émotionnelle, c'est suivre un manuel d'instruction.
+- **B-057** — La vérité brutale est celle-ci.
+- **B-058** — Elle ne l'a pas quitté parce qu'il ne la comprenait pas.
+- **B-059** — Ça, c'est l'excuse logique.
+- **B-060** — Elle l'a quitté parce que l'attraction est morte, point.
+- **B-061** — Et quand l'attraction meurt, son cerveau à elle commence à chercher des raisons logiques pour justifier pourquoi elle ne le veut plus.
+- **B-062** — Et si tu ne me crois pas, jette un œil aux statistiques de divorce.
+- **B-063** — Quand la femme demande le divorce, quelle raison donne-t-elle ?
+- **B-064** — Pour l'argent.
+- **B-065** — Parce qu'il ne me traitait plus bien.
+- **B-066** — Parce qu'il a changé.
+- **B-067** — Pures excuses.
+- **B-068** — Si c'était pour l'argent, elle ne se serait pas mariée avec lui dès le début.
+- **B-069** — La plupart du temps, le mec s'est même amélioré économiquement avec les années.
+- **B-070** — Alors, de quoi diable parle-t-elle ?
+- **B-071** — La vérité, c'est que l'attraction est morte et tout le reste, ce sont des justifications que son cerveau construit pour que ça ait du sens de quitter la relation.
+- **B-072** — Machiavel, cet idiot italien qui a écrit sur le pouvoir il y a environ 500 ans, a compris quelque chose de fondamental.
+- **B-073** — Les gens agissent par passion, pas par raison.
+- **B-074** — Et ceux qui comprennent ça contrôlent le jeu.
+- **B-075** — Pas avec de la manipulation bon marché, mais en comprenant comment fonctionne réellement l'être humain.
+- **B-076** — Écoute-moi bien.
+- **B-077** — Quand l'attraction est haute, elle ne voit que le bon.
+- **B-078** — Quand elle est basse, elle ne voit que le mauvais.
+- **B-079** — La relation est la même.
+- **B-080** — Les problèmes ont toujours été là, mais la façon dont elle les voit dépend complètement de combien d'attraction elle ressent.
+- **B-081** — Il y a des nanas qui sont restées avec des mecs infidèles, avec des alcooliques, avec des connards qui les ont maltraités.
+- **B-082** — Pourquoi ?
+- **B-083** — Parce que l'attraction était si forte que leur cerveau trouvait des moyens de justifier de rester.
+- **B-084** — C'est qu'au fond, c'est une bonne personne.
+- **B-085** — C'est qu'il traverse un moment difficile.
+- **B-086** — C'est que quand on est bien Personne ne me fait sentir comme lui.
+- **B-087** — Tu vois le modèle ?
+- **B-088** — D'abord vient l'émotion, après vient la logique qui la justifie.
+- **B-089** — Alors, si tu comprends ça, si tu le comprends réellement, ça change tout le jeu.
+- **B-090** — Parce que tu arrêtes d'essayer de convaincre une femme que tu es une bonne option avec des arguments logiques.
+- **B-091** — Tu arrêtes de lui dire j'ai un bon travail, je suis responsable, je vais bien te traiter.
+- **B-092** — Ça ne génère pas d'attraction.
+- **B-093** — Ça génère un c'est bien, mais je ne ressens rien.
+- **B-094** — Et si jusqu'ici quelque chose de tout ça fait sens pour toi, si ça te tombe dessus comme un seau d'eau froide, mais qu'en même temps tu penses merde, c'est vrai.
+- **B-095** — Alors, suis-moi ici sur la chaîne parce que ce qui vient après est encore plus fort.
+- **B-096** — Et crois-moi, tu vas avoir besoin d'être prêt pour la suite.
+- **B-097** — Parce que maintenant que tu sais que tout commence avec l'émotion, la question est comment génères-tu cette émotion ?
+- **B-098** — Et plus important encore, comment fais-tu pour qu'elle dure ?
+- **B-099** — C'est là qu'entre la deuxième vérité.
+- **B-100** — Et ici vient quelque chose qui va sonner contradictoire, mais c'est de l'or pur.
+- **B-101** — Les femmes tombent amoureuses quand tu n'es pas présent.
+- **B-102** — Je sais que ça sonne à l'envers de tout ce qu'on t'a dit.
+- **B-103** — Je sais que ça va contre ton instinct.
+- **B-104** — Mais reste avec moi parce que c'est ce qui sépare les hommes qui poursuivent des hommes qui sont poursuivis.
+- **B-105** — Laisse-moi te demander quelque chose.
+- **B-106** — Quand tu commences à ressentir quelque chose pour une nana, qu'est-ce qui se passe dans ta tête ?
+- **B-107** — La peur te prend, pas vrai ?
+- **B-108** — Et si je la perds ?
+- **B-109** — Et si un autre mec lui parle ?
+- **B-110** — Mieux vaut que je lui envoie un message.
+- **B-111** — Mieux vaut que je l'invite à sortir une autre fois rapidement pour qu'elle ne m'oublie pas.
+- **B-112** — là, c'est là que tu gâches tout.
+- **B-113** — 99 % des hommes font exactement ça.
+- **B-114** — Ils deviennent une présence constante.
+- **B-115** — Bonjour.
+- **B-116** — Bonne après-midi.
+- **B-117** — Bonne nuit.
+- **B-118** — Comment s'est passée ta journée ?
+- **B-119** — Je t'ai vu dans mon esprit.
+- **B-120** — Tu me manques.
+- **B-121** — Et la nana, la nana commence à sentir qu'elle t'a déjà, que tu es déjà à elle, qu'il n'y a pas de mystère, qu'il n'y a rien à découvrir.
+- **B-122** — Et quand ça arrive, mon ami, l'attraction se dégonfle comme un ballon percé.
+- **B-123** — Maintenant, écoute bien ça.
+- **B-124** — Le moment où tu lui manques le plus, ce n'est pas quand vous êtes ensemble, c'est quand elle rentre chez elle, se couche dans son lit et commence à penser à toi.
+- **B-125** — Là, dans ce silence, dans cette absence, c'est là que son cerveau commence à travailler en ta faveur.
+- **B-126** — Pourquoi ?
+- **B-127** — Parce que le cerveau humain déteste les histoires incomplètes.
+- **B-128** — Il est conçu pour chercher la clôture.
+- **B-129** — Si toi, tu lui donnes une expérience émotionnelle forte et qu'ensuite tu disparais sans fermer le cercle, son esprit va continuer de tourner.
+- **B-130** — Elle va répéter ce que tu lui as dit.
+- **B-131** — Elle va se demander pourquoi elle a ressenti ce qu'elle a ressenti.
+- **B-132** — Elle va se questionner pourquoi tu ne lui as pas envoyé de message.
+- **B-133** — Et cette répétition mentale, cette obsession interne, c'est ça qui crée l'attachement.
+- **B-134** — Imagine ça.
+- **B-135** — Tu sors avec une nana.
+- **B-136** — Tu passes un moment incroyable.
+- **B-137** — Il y a des rires.
+- **B-138** — Il y a de la tension.
+- **B-139** — Il y a ce moment où vous vous regardez et ressentez quelque chose.
+- **B-140** — Et quand vous vous dites au revoir, toi, tu ne lui envoies pas de message ce soir-là, ni le jour suivant.
+- **B-141** — Rien.
+- **B-142** — Qu'est-ce que tu crois qui se passe dans sa tête ?
+- **B-143** — Pourquoi il ne m'a pas écrit ?
+- **B-144** — J'ai dit quelque chose de mal ?
+- **B-145** — Il en aime une autre.
+- **B-146** — Mais on a passé un si bon moment.
+- **B-147** — Ou c'est juste moi qui ai ressenti ça.
+- **B-148** — Bilante, Kuja, tu vois ce qui vient de se passer ?
+- **B-149** — Elle investit mentalement en toi.
+- **B-150** — Elle pense à toi plus que toi tu ne penses à elle.
+- **B-151** — Et plus elle pense, plus tu deviens important dans son monde.
+- **B-152** — Et voici la partie tordue.
+- **B-153** — Son imagination va faire plus pour toi que ce que tu pourrais jamais faire, parce que la mémoire est dite.
+- **B-154** — Elle filtre.
+- **B-155** — Les détails inconfortables disparaissent.
+- **B-156** — Ce qui reste, c'est ton sourire, la tension dans ta voix, cette sensation dans son estomac quand elle t'a vu.
+- **B-157** — Elle ne tombe pas amoureuse du toi réel.
+- **B-158** — Elle tombe amoureuse de la version de toi qu'elle construit en ton absence.
+- **B-159** — Machiavel comprenait quelque chose de brutal sur le pouvoir.
+- **B-160** — Celui qui est toujours disponible perd sa valeur.
+- **B-161** — La rareté crée le désir.
+- **B-162** — Ce n'est pas de la manipulation, c'est la nature humaine.
+- **B-163** — C'est pour ça que les rois ne marchaient pas dans la rue toute la journée à saluer les gens.
+- **B-164** — Leur absence les rendait plus importants.
+- **B-165** — Et regarde, voici le plus grand piège.
+- **B-166** — Disons que tu as tout bien fait.
+- **B-167** — Tu es sorti avec elle une paire de fois.
+- **B-168** — Tu as appliqué ce que je suis en train de te dire.
+- **B-169** — Et tu commences à remarquer qu'elle te cherche déjà plus.
+- **B-170** — Elle t'appelle souvent.
+- **B-171** — Elle veut te voir tout le temps.
+- **B-172** — C'est le moment où 99 % des hommes se détendent et disent, je l'ai.
+- **B-173** — Et ils commencent à répondre à tout, à être disponible 24 heures sur 24 et 7 jours sur 7, à dire oui à tout.
+- **B-174** — Erreur fatale, parce que sans s'en rendre compte, elle est en train d'essayer de tuer cet état émotionnel où tu es rare.
+- **B-175** — Elle veut te transformer en quelque chose de sûr, prévisible, constant.
+- **B-176** — Et si toi tu lui donnes ça, si tu lui enlèves le mystère, l'attraction commence à mourir.
+- **B-177** — Alors, que fais-tu?
+- **B-178** — Tu maintiens l'équilibre.
+- **B-179** — Elle t'appelle.
+- **B-180** — Tu ne réponds pas toujours.
+- **B-181** — Parfois oui, parfois non.
+- **B-182** — Je suis occupé là, tout de suite.
+- **B-183** — On se parle plus tard.
+- **B-184** — Je suis sorti avec un pote.
+- **B-185** — Je t'appelle demain.
+- **B-186** — Et ce n'est pas être un Ce n'est pas jouer avec ses sentiments.
+- **B-187** — C'est maintenir cette tension émotionnelle qui fait qu'elle continue de penser à toi.
+- **B-188** — Parce que rappelle-toi, une femme tombe amoureuse quand tu n'es pas avec elle, quand elle est seule, quand tu lui manques, quand elle se demande où tu es et avec qui.
+- **B-189** — C'est là que son cerveau travaille en ta faveur sans que tu ne fasses rien.
+- **B-190** — Mais cela t'amène à une question tordue.
+- **B-191** — Qu'est-ce que tu vas faire pour qu'elle pense à toi quand tu n'es pas là?
+- **B-192** — Qu'est-ce que tu vas lui laisser dans la tête qui la fera revenir pour plus?
+- **B-193** — C'est là qu'entre la troisième vérité.
+- **B-194** — Et c'est la plus puissante de toutes.
+- **B-195** — Mais avant de continuer, laisse-moi te demander quelque chose.
+- **B-196** — Si jusqu'ici tu as déjà identifié une erreur que tu as commise avec une nana, écris-le dans les commentaires.
+- **B-197** — Pas pour t'afficher, mais parce que ton expérience peut aider un autre idiot qui traverse la même chose.
+- **B-198** — Partage ce conseil qui t'aurait sauvé.
+- **B-199** — Et crois-moi, en l'écrivant, toi aussi tu vas mieux l'internaliser.
+- **B-200** — Maintenant, oui, allons à la troisième vérité.
+- **B-201** — Maintenant vient la vérité que j'aime le plus, parce que c'est celle que le moins de gens comprennent.
+- **B-202** — Plus elle s'explique avec toi, plus elle s'accroche.
+- **B-203** — Et je sais que ça sonne bizarre.
+- **B-204** — Laisse-moi t'expliquer pourquoi c'est si puissant.
+- **B-205** — Quand une femme commence à s'expliquer, à se justifier, à éclaircir ce qu'elle a voulu dire, non seulement elle parle, elle investit.
+- **B-206** — Et son cerveau le sait.
+- **B-207** — Son cerveau enregistre.
+- **B-208** — Si je mets tant d'effort pour que ce mec me comprenne, alors son opinion est importante pour moi.
+- **B-209** — Et là, charnel, c'est là que tu commences à importer pour de vrai.
+- **B-210** — parce qu'elle n'explique pas des choses à quelqu'un qui ne lui importe pas.
+- **B-211** — Elle ne se justifie pas avec quelqu'un dont l'opinion ne vaut rien pour elle.
+- **B-212** — Quand elle commence à s'assurer que tu ne la comprennes pas mal, c'est parce qu'émotionnellement, elle est déjà en train de bouger vers toi.
+- **B-213** — C'est de la psychologie de base.
+- **B-214** — Plus nous mettons d'efforts dans quelque chose, plus nous lui donnons de valeur.
+- **B-215** — Si elle investit du temps à s'expliquer, se défendre, s'éclaircir avec toi, son cerveau te rend automatiquement plus important.
+- **B-216** — Machiavel savait que le pouvoir n'est pas chez celui qui parle le plus, mais chez celui qui se justifie le moins.
+- **B-217** — Ceux qui s'expliquent cherchent l'approbation.
+- **B-218** — Ceux qui restent tranquilles et laissent les autres s'expliquer, ceux-là sont ceux qui contrôlent la conversation.
+- **B-219** — Et dans l'attraction, c'est de l'or pur.
+- **B-220** — Mais voici le problème.
+- **B-221** — La plupart des hommes font le contraire.
+- **B-222** — Ils sont si désespérés de lui plaire qu'ils s'expliquent eux.
+- **B-223** — Non, attends.
+- **B-224** — Ce que je voulais dire, c'est c'est que je suis comme ça parce que Laisse-moi t'éclaircir.
+- **B-225** — Et quand tu fais ça, tu perds.
+- **B-226** — Parce que maintenant, c'est toi qui cherches son approbation.
+- **B-227** — Alors, comment retournes-tu ça?
+- **B-228** — Comment fais-tu pour que ce soit elle qui s'explique?
+- **B-229** — Laisse-moi te donner cinq étapes.
+- **B-230** — Et ce sont des étapes que j'ai utilisées, que j'ai vu fonctionner encore et encore et encore.
+- **B-231** — Étape 1.
+- **B-232** — Maintiens un cadre tranquille.
+- **B-233** — La clé est de ne jamais chercher la clarté.
+- **B-234** — Laisse-la sentir une légère tension ou un malentendu sans te précipiter pour l'arranger.
+- **B-235** — Si elle dit quelque chose de vague ou avec une attitude, ne te précipite pas pour la valider.
+- **B-236** — Fais juste une pause.
+- **B-237** — Lève un sourcil, peut-être un demi-sourire.
+- **B-238** — Ton silence la force à éclaircir.
+- **B-239** — Et c'est son premier investissement.
+- **B-240** — Par exemple, elle dit, je ne suis pas comme les autres.
+- **B-241** — Toi, tu souris juste et dis, c'est ce qu'elles disent toutes.
+- **B-242** — Boum.
+- **B-243** — Maintenant, elle doit démontrer qu'elle est différente.
+- **B-244** — Elle est déjà en train de s'expliquer.
+- **B-245** — Tu tu as déjà gagné.
+- **B-246** — Étape 2.
+- **B-247** — Interprète mal de façon joueuse.
+- **B-248** — Tords un peu ce qu'elle dit d'une façon amusante mais suffisamment défiante pour qu'elle doive défendre son identité.
+- **B-249** — Attention, n'insulte pas.
+- **B-250** — Interprète mal seulement avec charme.
+- **B-251** — Exemple Elle, je ne sors pas si souvent.
+- **B-252** — Toi, ah.
+- **B-253** — Alors, tu es de celles qui brisent les cœurs et c'est déjà ennuyé du jeu.
+- **B-254** — Elle, non, juste que je n'ai pas trouvé quelqu'un qui en vaille la peine, tu vois.
+- **B-255** — Maintenant, elle est en train de se justifier émotionnellement, travaillant pour changer comment tu la vois.
+- **B-256** — Et ici, laisse-moi te poser une question parce que c'est important.
+- **B-257** — À ton avis, qu'est-ce qui fonctionne le mieux pour commencer une conversation avec une nana ?
+- **B-258** — A, un compliment inattendu qui la fasse réfléchir.
+- **B-259** — B, une question ouverte sur quelque chose qui l'intéresse.
+- **B-260** — Écris A ou B dans les commentaires et explique-moi pourquoi tu as choisi celle-là.
+- **B-261** — Je veux voir quelle approche gagne dans cette vidéo.
+- **B-262** — Et crois-moi, les réponses que tu laisseras ici vont t'aider d'autres charnels à améliorer leur jeu.
+- **B-263** — Maintenant, oui, allons à l'étape 3.
+- **B-264** — Étape 3.
+- **B-265** — Étiquette son comportement avec un jugement joueur.
+- **B-266** — Utilise des accusations sûres avec ironie.
+- **B-267** — Ces étiquettes lui restent dans la tête et la force à corriger le récit.
+- **B-268** — Tu as l'air de quelqu'un qui cause des problèmes.
+- **B-269** — Définitivement, tu mens aux mecs quand tu t'ennuies.
+- **B-270** — Tu es du genre qui brise les cœurs juste pour s'amuser.
+- **B-271** — Elle va automatiquement vouloir dire ce n'est pas vrai ou je ne suis pas comme ça.
+- **B-272** — Et c'est là, elle s'explique, se défend.
+- **B-273** — Investis.
+- **B-274** — Cette technique du jugement joueur est super importante parce qu'elle rend les conversations beaucoup plus faciles et attirantes dès le premier rendez-vous.
+- **B-275** — Tu lui donnes quelque chose contre quoi pousser et ça crée de la tension.
+- **B-276** — La bonne tension.
+- **B-277** — Étape 4.
+- **B-278** — Défie son unicité.
+- **B-279** — Quand elle s'ouvre émotionnellement ou révèle quelque chose de personnel, agis comme si c'était intéressant, mais pas rare.
+- **B-280** — Par exemple, ah, tu médites ?
+- **B-281** — C'est cool.
+- **B-282** — La plupart des nanas passent par cette phase finalement.
+- **B-283** — Ou tu as lu ce livre ?
+- **B-284** — J'ai connu genre trois filles obsédées par lui.
+- **B-285** — Maintenant, elle sent le besoin de se démarquer et va expliquer pourquoi elle est différente.
+- **B-286** — Elle est en train d'investir sans s'en rendre compte.
+- **B-287** — Étape 5.
+- **B-288** — Récompense seulement quand elle s'explique.
+- **B-289** — Tu ne la récompenses pas pour être jolie ou sympathique.
+- **B-290** — Tu la récompenses pour s'ouvrir émotionnellement, pour se justifier, pour chercher ton approbation.
+- **B-291** — Par exemple, après qu'elle défend ses décisions, OK, je te l'accorde.
+- **B-292** — Honnêtement, tu m'as surpris.
+- **B-293** — Maintenant, ta validation se sent gagnée.
+- **B-294** — Et ça, c'est addictif.
+- **B-295** — En résumé, elle se sent incomprise, puis comprise, puis en veux plus.
+- **B-296** — Tu la fais travailler pour la validation émotionnelle et son cerveau justifie l'effort en se disant à lui-même que tu es important.
+- **B-297** — Une fois qu'elle commence à se définir elle-même en se basant sur ta perception d'elle, non seulement elle veut ton attention, elle en a besoin.
+- **B-298** — Et quand tu arrives à ce point, mon ami, le jeu a changé complètement.
+- **B-299** — Mais maintenant vient la question à un million.
+- **B-300** — Comment fais-tu pour que tout ça reste gravé ?
+- **B-301** — Comment le transformes-tu en quelque chose de naturel au lieu d'être en train de penser étape 1, étape 2, étape 3 ?
+- **B-302** — C'est là qu'entre le 4e chapitre.
+- **B-303** — Et c'est là que nous le rendons personnel.
+- **B-304** — Et maintenant, maintenant vient la partie qui va faire un peu mal parce que tout ce que je t'ai dit jusqu'ici ne vaut rien si tu ne le fais pas tiens, si tu ne l'internalises pas, si tu ne le sens pas dans les tripes comme quelque chose de réel, pas comme des trucs que tu as appris dans une vidéo.
+- **B-305** — Alors, je vais te demander quelque chose et j'ai besoin que tu le fasses pour de vrai.
+- **B-306** — Je veux que tu penses à une nana spécifique, celle avec qui les choses n'ont pas marché, cette relation qui s'est terminée et t'a laissé avec cette sensation de qu'est-ce qui s'est passé ?
+- **B-307** — Ça peut être ton ex, ça peut être cette nana qui t'a ghosté, ça peut être celle qui t'a dit qu'elle voulait seulement être amie.
+- **B-308** — Tu l'as en tête, pas vrai?
+- **B-309** — Bien.
+- **B-310** — Maintenant, je veux que tu retournes mentalement à cette relation et je veux que tu te poses ces questions avec une honnêteté brutale.
+- **B-311** — Lui donnais-tu trop de disponibilité ?
+- **B-312** — Répondais-tu à ses messages à l'instant ?
+- **B-313** — La cherchais-tu plus qu'elle ne te cherchait ?
+- **B-314** — T'expliquais-tu trop ?
+- **B-315** — Te justifiais-tu quand elle questionnait quelque chose ?
+- **B-316** — Essayais-tu de la convaincre que tu étais une bonne option au lieu de laisser qu'elle arrive seule à cette conclusion ?
+- **B-317** — As-tu tué le mystère ?
+- **B-318** — Es-tu devenu prévisible ?
+- **B-319** — As-tu cessé d'être ce mec qui la faisait penser à toi quand tu n'étais pas là ?
+- **B-320** — Je sais que ça fait mal.
+- **B-321** — Crois-moi, je le sais, parce que j'ai aussi été là.
+- **B-322** — Nous avons tous commis ces erreurs, moi inclus.
+- **B-323** — Mais voici la différence entre ceux qui apprennent et ceux qui continuent de répéter le même modèle.
+- **B-324** — Ceux qui apprennent ont la capacité de se regarder dans le miroir et d'accepter qu'ils ont merdé, non pas parce qu'ils sont de mauvais hommes, non pas parce qu'ils n'en valent pas la peine, mais parce que personne ne leur a enseigné comment fonctionne réellement l'attraction.
+- **B-325** — Machiavel disait que l'homme sage apprend plus de ses défaites que de ses victoires.
+- **B-326** — Parce que dans la victoire, tu te sens invincible.
+- **B-327** — Dans la défaite, tu te vois obligé de disséquer chaque mouvement, chaque erreur, chaque moment où tu aurais pu jouer différemment.
+- **B-328** — Et c'est ce que je veux que tu fasses maintenant.
+- **B-329** — Pense à cette conversation où tu as été trop disponible, ce moment où tu t'es expliqué quand tu aurais dû rester silencieux, cette fois où tu l'as supplié quand tu aurais dû t'éloigner.
+- **B-330** — Maintenant, imagine comment cela aurait été différent si tu avais appliqué les trois vérités.
+- **B-331** — Si au lieu de poursuivre son approbation avec logique, tu l'avais ému émotionnellement.
+- **B-332** — Si au lieu d'être toujours présent, tu avais laissé qu'elle te manque en ton absence.
+- **B-333** — Si au lieu de t'expliquer toi, tu l'avais faite s'expliquer elle.
+- **B-334** — Tu vois la différence ?
+- **B-335** — Ce n'est pas que tu doives te transformer en une autre personne.
+- **B-336** — Il ne s'agit pas de feindre ou de manipuler.
+- **B-337** — Il s'agit de comprendre les règles du jeu pour arrêter de jouer contre toi.
+- **B-338** — Parce que la réalité est celle-ci.
+- **B-339** — Elle ne t'a pas quitté parce qu'un autre mec était meilleur.
+- **B-340** — Elle t'a quitté parce qu'avec lui, elle ressentait quelque chose qu'avec toi elle ne ressentait plus.
+- **B-341** — Et le plus tordu, c'est que probablement tu étais objectivement une meilleure option, une meilleure personne, plus stable, plus attentif.
+- **B-342** — Mais ça n'importe pas quand l'émotion n'est pas là.
+- **B-343** — Et ici vient quelque chose que peu ont le courage d'admettre.
+- **B-344** — Peut-être qu'elle t'aimait bien.
+- **B-345** — Peut-être que tu lui importais.
+- **B-346** — Mais l'amour sans attraction n'est que de l'amitié avec une histoire partagée.
+- **B-347** — Et aucune femme ne reste dans une relation pour une pure histoire.
+- **B-348** — Alors, que fais-tu avec tout ça ?
+- **B-349** — Premièrement, te pardonner sérieusement.
+- **B-350** — Lâche cette culpabilité.
+- **B-351** — Lâche ce ressentiment envers elle ou envers toi-même.
+- **B-352** — Tu as fait du mieux que tu pouvais avec l'information que tu avais à ce moment-là.
+- **B-353** — Deuxièmement, intègre ces leçons.
+- **B-354** — Ne les apprends pas seulement, vise-les.
+- **B-355** — La prochaine fois que tu sentiras cette urgence de lui envoyer un message, arrête-toi, respire.
+- **B-356** — Rappelle-toi, elle tombe amoureuse quand tu n'es pas là.
+- **B-357** — La prochaine fois que tu voudras t'expliquer ou te justifier, mords-toi la langue.
+- **B-358** — Laisse que ce soit elle qui s'explique.
+- **B-359** — Laisse qu'elle investisse.
+- **B-360** — La prochaine fois que tu sentiras que tu as besoin de la convaincre de quelque chose avec la logique, reviens à la vérité numéro 1.
+- **B-361** — Les gens décident avec l'émotion et justifient avec la logique.
+- **B-362** — S'il n'y a pas d'émotion, il n'y a rien à justifier.
+- **B-363** — Et regarde, je sais que ce n'est pas facile.
+- **B-364** — Je sais que ça va contre tout ce qu'on t'a enseigné sur le fait d'être un bon copain ou de bien traiter une femme.
+- **B-365** — Et je ne dis pas que tu ne le la traites pas bien, je dis que tu comprennes la différence entre respect et disponibilité désespérée, entre être attentif et être prévisible, entre prendre soin de quelqu'un et perdre ta propre valeur dans le processus.
+- **B-366** — Parce qu'à la fin de la journée, ce dont nous parlons ici n'est pas de la manipulation, c'est de la survie émotionnelle.
+- **B-367** — C'est arrêter de t'autosaboter avec les meilleures intentions.
+- **B-368** — Maintenant, si tu veux vraiment que ça te reste gravé, écris ton histoire dans les commentaires.
+- **B-369** — Raconte-nous ce que tu as mal fait, ce que tu ferais différemment maintenant.
+- **B-370** — Pas pour t'exhiber, mais parce qu'en le mettant en mots, ton cerveau le traite différemment.
+- **B-371** — Il le rend réel, il le rend tien.
+- **B-372** — Et crois-moi, ton histoire peut être exactement ce qu'un autre idiot a besoin de lire aujourd'hui pour ne pas commettre la même erreur.
+- **B-373** — Parce que ça ne concerne pas toi contre elle, ça concerne toi contre la version de toi qui ne savait pas comment fonctionne le jeu.
+- **B-374** — Et maintenant que tu le sais, maintenant que tu as les trois vérités, qu'est-ce que tu vas faire différemment ?
+- **B-375** — Regarde.
+- **B-376** — Ce que tu viens de voir, je ne l'ai sorti d'aucun livre de développement personnel bon marché.
+- **B-377** — Ça m'a coûté des années pour le comprendre.
+- **B-378** — Des années d'erreurs, de la voir partir quand je pensais que je faisais tout bien.
+- **B-379** — Et maintenant, toi, tu l'as.
+- **B-380** — Les trois vérités qui changent le jeu complet.
+- **B-381** — Mais avant de partir, laisse-moi un conseil dans les commentaires.
+- **B-382** — Un qui aurait servi à ton toi du passé.
+- **B-383** — Quelque chose que tu as appris à la dure et qui peut sauver la peau d'un autre idiot qui traverse la même chose.
+- **B-384** — Et si tu es arrivé jusqu'ici, mon ami, merci vraiment.
+- **B-385** — On se voit dans la prochaine vidéo.
+
+## Vidéo C
+
+- **C-001** — Sais-tu pourquoi les femmes fondent avec certains touchers physiques mais qu'elles ne te diront jamais lesquels ?
+- **C-002** — Parce que l'admettre serait révéler leur faiblesse.
+- **C-003** — Ce serait te livrer le contrôle total sur leur système nerveux.
+- **C-004** — Et les femmes ne livrent pas ce pouvoir consciemment.
+- **C-005** — Mais aujourd'hui, mon ami, je vais te révéler exactement les huit touchers physiques qui piratent leur cerveau féminin et la font se perdre complètement en toi.
+- **C-006** — Et le dernier toucher que je vais te partager est si dévastateur qu'il peut littéralement te transformer en son obsession pendant des semaines.
+- **C-007** — Mais si tu les appliques mal ou au mauvais moment, tu peux tout ruiner en quelques secondes.
+- **C-008** — Alors, prête beaucoup d'attention parce que chaque mot de cette vidéo peut changer ta vie avec les femmes pour toujours.
+- **C-009** — Si tu es nouveau sur la chaîne, abonne-toi maintenant parce que ce contenu, tu ne le trouveras nulle part ailleurs.
+- **C-010** — Et ce que tu vas apprendre aujourd'hui, ce sont des secrets que les femmes gardent même entre elles.
+- **C-011** — Laisse-moi commencer en te racontant quelque chose qui m'a explosé l'esprit quand je l'ai découvert.
+- **C-012** — Il y a des années, j'étais avec une femme incroyable.
+- **C-013** — Tout allait bien.
+- **C-014** — Conversation géniale, alchimie, rire.
+- **C-015** — Mais il manquait quelque chose.
+- **C-016** — Je ne comprenais pas quoi.
+- **C-017** — Un jour, nous étions en train de regarder un film dans mon appartement et sans trop réfléchir, je l'ai tiré vers moi et je l'ai serré dans mes bras par derrière, ma poitrine contre son dos, mes bras autour de sa taille.
+- **C-018** — Instantanément, j'ai senti comment son corps fondait contre le mien.
+- **C-019** — Sa respiration a changé.
+- **C-020** — Elle est restée complètement immobile pendant quelques secondes.
+- **C-021** — Ensuite, elle s'est retournée pour me voir avec un regard que je n'avais jamais vu avant.
+- **C-022** — Et elle m'a dit quelque chose que je n'oublierai jamais.
+- **C-023** — Elle m'a dit Pourquoi tu n'avais pas fait ça avant ?
+- **C-024** — Ce simple câlin a changé toute la dynamique entre nous.
+- **C-025** — Et là, j'ai compris quelque chose de brutal.
+- **C-026** — Les bons touchers au bon moment valent plus que mille jolis mots, plus que 100 conversations profondes, plus que tous les messages romantiques du monde.
+- **C-027** — Le premier toucher que tu dois maîtriser s'appelle l'étreinte par derrière.
+- **C-028** — Et mon ami, ce n'est pas n'importe quelle étreinte, c'est sa kryptonite émotionnelle.
+- **C-029** — Ça fonctionne parce que ça active quelque chose de profond dans son cerveau reptilien.
+- **C-030** — Quand tu l'étreins par derrière, tu es en train de communiquer des choses que les mots ne pourraient jamais exprimer.
+- **C-031** — Tu es en train de lui dire Tu es en sécurité ici.
+- **C-032** — Je te tiens.
+- **C-033** — Je te protège.
+- **C-034** — Et je fais tout ça sans te demander la permission.
+- **C-035** — Ce dernier point est crucial.
+- **C-036** — Quand tu le fais simplement sans douter, sans demander, sans hésiter, tu lui démontres que tu es un homme qui prend ce qu'il veut.
+- **C-037** — Et ça l'excite à un niveau qu'elle-même ne comprend pas complètement.
+- **C-038** — Imagine cette scène.
+- **C-039** — Elle est dans la cuisine en train de préparer quelque chose, peut-être distraite avec son téléphone ou en train de fredonner une chanson.
+- **C-040** — Soudain, elle sent tes bras autour de sa taille, ta poitrine contre son dos, ta respiration près de son cou.
+- **C-041** — Elle va agir décontractée.
+- **C-042** — Peut-être qu'elle dira quelque chose comme qu'est-ce que tu fais idiot ou elle va te poser une question normale, mais à l'intérieur, son système nerveux vient d'exploser.
+- **C-043** — Parce que cette étreinte mélange deux choses dont les femmes ont désespérément besoin, mais reçoivent rarement, sécurité et désir.
+- **C-044** — La plupart des hommes ne donnent que l'un ou l'autre.
+- **C-045** — Les hommes bons donnent la sécurité, mais sans désir.
+- **C-046** — Les bad boys donnent le désir, mais sans sécurité.
+- **C-047** — Mais quand toi, tu lui donnes les deux en même temps avec cette étreinte, tu deviens quelque chose qu'elle ne peut trouver nulle part ailleurs.
+- **C-048** — Voici l'astuce que peu comprennent.
+- **C-049** — Il ne s'agit pas seulement de l'étreinte physique, il s'agit du message non verbal que tu es en train d'envoyer.
+- **C-050** — Tu es en train de lui démontrer que tu n'as pas peur de la réclamer, que tu n'as pas besoin de sa permission pour la toucher, que tu as la confiance d'un homme qui sait ce qu'il veut.
+- **C-051** — Et cette confiance est plus attirante que n'importe quelle chose que tu pourrais dire.
+- **C-052** — Je vais te donner un bonus type qui multiplie l'effet.
+- **C-053** — Quand tu l'as ainsi serré par derrière, approche-toi de son oreille et chuchote quelque chose de doux.
+- **C-054** — Pas quelque chose de cucul, pas quelque chose de romantique de film, quelque chose de simple comme tu sens bon ou tu es chaude.
+- **C-055** — Quelque chose qui soit honnête et présent.
+- **C-056** — Ce chuchotement va parcourir toute sa colonne vertébrale.
+- **C-057** — Il va faire que sa peau se hérisse et il va rester gravé dans sa mémoire pendant des jours.
+- **C-058** — Maintenant, vient le deuxième toucher et celui-ci est dangereux dans le meilleur sens possible.
+- **C-059** — Ça s'appelle la main sur la taille, spécialement en public.
+- **C-060** — Mon ami, quand tu glisses ta main autour de sa taille pendant que vous marchez ou êtes debout ensemble, tu es en train de faire quelque chose qu'elle n'admettra jamais qu'elle adore.
+- **C-061** — Tu es en train de dire au monde cette femme est avec moi et j'en suis fier.
+- **C-062** — Ce geste si simple lui donne deux choses en même temps, sécurité et statut.
+- **C-063** — Sécurité parce qu'elle sent ta présence physique la protégeant.
+- **C-064** — Statut parce que tous ceux qui vous voient savent qu'elle est ta femme.
+- **C-065** — Et bien que les femmes modernes disent qu'elles ne se soucient pas de ce que pensent les autres, biologiquement, elles sont programmées pour valoriser le statut social.
+- **C-066** — Quand d'autres voient qu'un homme sûr et confiant la réclame publiquement, sa valeur perçue monte.
+- **C-067** — Comme le comprenait parfaitement Machiavel, les apparences sont aussi importantes que la réalité.
+- **C-068** — Et quand toi tu la réclames publiquement avec ce geste, tu lui donnes quelque chose que tous les autres hommes promettent seulement mais ne livrent pas.
+- **C-069** — Une présence réelle.
+- **C-070** — Elle peut agir comme si elle ne le remarquait pas.
+- **C-071** — Elle peut continuer de parler normalement, mais à l'intérieur, elle est complètement consciente de ta main sur sa taille, de ton énergie près d'elle, de ce message silencieux qui lui dit toi et moi sommes un en ce moment.
+- **C-072** — Et voici le secret que la plupart ne comprennent pas.
+- **C-073** — Ce simple geste crée plus de connexion émotionnelle que la plupart des longues conversations.
+- **C-074** — Parce que ce ne sont pas tes mots qui la rendent amoureuse, c'est ton énergie, c'est ta présence physique.
+- **C-075** — C'est cette sensation que tu es là complètement avec elle sans besoin d'être en train de parler constamment pour remplir le silence.
+- **C-076** — La prochaine fois que vous sortez ensemble, que ce soit dans un restaurant, en marchant dans la rue ou à une fête, mets ton bras autour de sa taille naturellement.
+- **C-077** — Pas comme si tu étais en train de marquer ton territoire agressivement, mais comme quelque chose qui est normal pour toi, comme si c'était la chose la plus naturelle du monde de l'avoir près de toi.
+- **C-078** — Ce naturel est ce qui fait que ça fonctionne.
+- **C-079** — Mais attention, mon ami, ce toucher ne fonctionne que s'il y a déjà une attraction établie.
+- **C-080** — Si tu la connais à peine et que tu es déjà train d'essayer de mettre ta main sur sa taille, tu vas paraître désespéré en envahissant son espace.
+- **C-081** — Tout a son moment et savoir le moment correct est ce qui sépare les hommes que les femmes poursuivent des hommes qui les effraient.
+- **C-082** — Maintenant vient le troisième toucher et celui-ci semble simple, mais il est absolument dévastateur quand il est bien fait.
+- **C-083** — Ça s'appelle jouer avec ses cheveux ou les remettre derrière l'oreille.
+- **C-084** — Peut-être que tu penses que c'est quelque chose de petit, quelque chose d'insignifiant, mais pour elle, c'est intime d'une façon que peu de choses le sont.
+- **C-085** — Parce que quand toi tu lui remets gentiment les cheveux derrière l'oreille, tu n'es pas seulement en train de toucher ses cheveux, tu es en train de démontrer quelque chose de beaucoup plus profond.
+- **C-086** — Tu es en train de lui dire je te remarque, je vois les petits détails sur toi.
+- **C-087** — Les choses que d'autres ne perçoivent même pas m'importent.
+- **C-088** — Les femmes sont désespérées de se sentir observées, pas de façon obsessionnelle ou effrayante, mais de cette façon où quelqu'un te voit réellement, te prête réellement attention, remarque réellement les petites choses qui font que tu es unique.
+- **C-089** — Et quand toi tu fais ce geste, spécialement pendant que tu la regardes dans les yeux, tu crées une tension instantanée parce que c'est l'un de ces moments de cinéma qui mélange soin avec curiosité.
+- **C-090** — Elle va sentir son cœur battre plus lentement, sa garde va baisser et une petite partie d'elle va penser est-ce que c'est vraiment en train de se passer ?
+- **C-091** — Crois-moi mon ami, elle ne l'admettra jamais, mais elle va se souvenir exactement de comment elle a ressenti ce moment.
+- **C-092** — Elle va le rejouer dans son esprit cette nuit-là avant de dormir.
+- **C-093** — Elle va penser à ce toucher des jours plus tard parce que c'était personnel, c'était intime et c'était chargé d'une énergie qu'elle ne peut pas définir, mais qu'elle a définitivement senti.
+- **C-094** — Mais laisse-moi être clair, pas n'importe quel homme peut faire ce toucher.
+- **C-095** — elle ne te fait pas confiance, n'essaie même pas.
+- **C-096** — Si tu la connais à peine, ça va se sentir envahissant.
+- **C-097** — Ce toucher requiert que tu aies déjà établi un certain niveau de confort et d'attraction.
+- **C-098** — Quand ce niveau existe, ce geste simple la fait fondre complètement.
+- **C-099** — Maintenant, si tu es arrivé jusqu'ici, c'est parce que tu veux réellement dominer le langage du toucher physique avec les femmes, et ça me dit que tu es différent.
+- **C-100** — C'est pour ça que je te demande de mettre un like à cette vidéo et de t'abonner à la chaîne, parce que ce qui vient maintenant, ce sont les touchers qui séparent les hommes moyens des hommes que les femmes n'oublient jamais.
+- **C-101** — Le quatrième toucher s'appelle le baiser sur le front.
+- **C-102** — Et mon ami, si l'étreinte par derrière est sa faiblesse, le baiser sur le front est sa perte émotionnelle.
+- **C-103** — Ce toucher n'est pas à propos de la passion, c'est à propos de la paix.
+- **C-104** — Quand toi, tu embrasses le front d'une femme, tu es en train de lui dire quelque chose qui va au-delà du désir physique.
+- **C-105** — Tu es en train de lui dire tu es en sécurité avec moi.
+- **C-106** — Je te valorise au-delà de ton corps.
+- **C-107** — Je te respecte profondément.
+- **C-108** — Ce baiser unique parle des volumes.
+- **C-109** — Respect, affection, chaleur, sécurité.
+- **C-110** — Elle peut être stressée, fatiguée, même de mauvaise humeur, mais ce baiser sur le front adoucit instantanément son cœur.
+- **C-111** — Il lui dit qu'elle n'est pas seulement désirée physiquement, elle est valorisée émotionnellement.
+- **C-112** — Et les femmes aspirent à cela désespérément.
+- **C-113** — Elles aspirent à des touchers qui ne demandent rien, des touchers qui donnent seulement, des touchers qui les font se sentir protégées sans condition.
+- **C-114** — Alors, si un jour tu veux la faire fondre sans même essayer, ne vise pas d'abord ses lèvres, vise son front, parce que c'est là que vit la confiance.
+- **C-115** — Et la confiance est la base de tout le reste.
+- **C-116** — Comme Machiavel le comprenait brillamment, la confiance est le fondement sur lequel se construit tout pouvoir durable.
+- **C-117** — Et quand une femme te fait confiance à ce niveau profond, elle te donnerait n'importe quoi parce qu'elle sait que tu es là non seulement pour prendre, mais aussi pour protéger.
+- **C-118** — Maintenant, viens le cinquième toucher et nous entrons dans un territoire plus joueur.
+- **C-119** — Ça s'appelle la main sur la cuisse.
+- **C-120** — Quand c'est subtil, pas possessif, celui-ci peut paraître un mouvement audacieux, mais quand il est fait correctement, il est très puissant.
+- **C-121** — Quand tu mets ta main sur sa cuisse, gentiment, sans pression, sans attente, tu es en train de lui dire je suis connecté avec toi, je suis là, je suis présent.
+- **C-122** — Spécialement quand ça arrive dans des moments calmes et tranquilles comme pendant que tu conduis ou que vous êtes assis ensemble à regarder quelque chose.
+- **C-123** — C'est le langage non parlé qui dit je suis avec toi complètement.
+- **C-124** — Et les femmes aspirent à ce toucher qui se sent fondé et sûr, pas pressé ni exigeant.
+- **C-125** — Il ne s'agit pas de la cuisse en soi, il s'agit de la signification derrière le geste, cette sensation de sécurité mélangée à de l'électricité.
+- **C-126** — Et voici le pro-type, mon ami.
+- **C-127** — Plus le mouvement est lent et calme, plus il se sent magnétique.
+- **C-128** — Ce n'est pas une saisie, c'est un geste.
+- **C-129** — Et c'est ce qui le rend inoubliable.
+- **C-130** — C'est la différence entre un homme qui prend ce qu'il veut agressivement et un homme qui réclame ce qui est à lui avec une confiance tranquille.
+- **C-131** — Le sixième toucher est un qui fait qu'elle perd complètement le focus.
+- **C-132** — Ça s'appelle le tirage vers toi.
+- **C-133** — Tu connais déjà ce mouvement quand vous parlez, riez, et soudain, tu la tires vers toi par la taille ou par la nuque.
+- **C-134** — C'est celui qui fait que son cerveau s'éteint pendant quelques secondes.
+- **C-135** — C'est spontané mais confiant.
+- **C-136** — Et les femmes aiment ça parce que ça dit je te veux maintenant, tout de suite, et je n'ai pas peur de le montrer.
+- **C-137** — Ce tirage lui donne une décharge d'adrénaline.
+- **C-138** — Son corps ne sait pas s'il doit rougir, sourire ou fondre.
+- **C-139** — Et c'est pour ça que c'est si addictif.
+- **C-140** — Quand c'est bien fait, ce n'est pas agressif.
+- **C-141** — C'est comme la gravité entre deux personnes qui ne peuvent pas éviter d'entrer en collision.
+- **C-142** — Et après que ça se passe, elle va agir comme si de rien n'était.
+- **C-143** — Mais tu vas la remarquer plus silencieuse, plus douce.
+- **C-144** — C'est elle qui essaie de traiter ce qu'elle vient de ressentir.
+- **C-145** — Parce que ce toucher reste dans son système nerveux beaucoup plus longtemps qu'elle ne l'admettra.
+- **C-146** — Elle va le rejouer dans son esprit cette nuit-là.
+- **C-147** — Elle va se souvenir exactement de comment s'est senti ta main sur sa taille ou sur sa nuque.
+- **C-148** — Elle va se souvenir de cette fraction de seconde où elle a perdu le contrôle.
+- **C-149** — Et elle va vouloir le ressentir de nouveau.
+- **C-150** — Dans les commentaires, je veux voir ton opinion sur quelque chose de crucial.
+- **C-151** — Quel toucher crois-tu génère plus d'attraction instantanée ?
+- **C-152** — A.
+- **C-153** — Le tirage vers toi de façon spontanée.
+- **C-154** — B.
+- **C-155** — La main sur la taille de façon constante et protectrice.
+- **C-156** — Écris A ou B.
+- **C-157** — Et explique rapidement pourquoi tu as choisi celui-là.
+- **C-158** — Nous allons voir lequel gagne dans cette vidéo.
+- **C-159** — Maintenant vient le 7e toucher et celui-ci est complètement sous-estimé.
+- **C-160** — Ça s'appelle le toucher guide.
+- **C-161** — Cette petite zone dans le bas de son dos, juste près de la colonne, est une mine d'or de chimie émotionnelle.
+- **C-162** — Quand tu la guides gentiment avec ta main là, comme en la déplaçant sur le côté, en la faisant passer par une porte ou en la dirigeant dans une foule, tu lui donnes une sensation de sécurité.
+- **C-163** — Ce toucher unique dit, je suis conscient de toi, je prends soin de toi.
+- **C-164** — C'est de l'énergie masculine subtile dans son expression maximale.
+- **C-165** — Calme, présente, protectrice.
+- **C-166** — Et la vérité, les femmes aspirent exactement à cet équilibre.
+- **C-167** — Un toucher qui soit assertif mais jamais contrôlant.
+- **C-168** — Elle ne va pas te le dire, mais elle va le sentir instantanément.
+- **C-169** — Cette combinaison de conscience et de chaleur, c'est comme si son corps reconnaissait qu'elle est en train d'être guidée, pas poussée.
+- **C-170** — Et ça, c'est rare, mon ami.
+- **C-171** — C'est pour ça qu'elle va s'en souvenir, parce que la plupart des hommes sont soit trop passifs et ne guident rien, soit trop agressifs et la poussent.
+- **C-172** — Mais toi, quand tu domines ce toucher guide parfait, tu deviens ce point médian qu'elle cherche désespérément mais ne trouve presque jamais.
+- **C-173** — Comme le comprenait Machiavel parfaitement, le véritable pouvoir ne se démontre pas avec la force brute, mais avec une direction subtile.
+- **C-174** — L'homme qui peut guider sans forcer est l'homme que les femmes suivent volontairement, parce qu'elles sentent qu'elles sont en train de le suivre, alors qu'en réalité, c'est lui qui orchestre tout le mouvement.
+- **C-175** — Et maintenant, nous arrivons au 8e et dernier toucher, le plus dévastateur de tous.
+- **C-176** — Celui qui peut littéralement te transformer en son obsession pendant des semaines.
+- **C-177** — Ça s'appelle le soulèvement de menton.
+- **C-178** — Mon ami, si tu veux savoir quel type de toucher vit complètement gratuitement dans sa tête, c'est celui-ci.
+- **C-179** — Ce soulèvement gentil de son menton, peut-être avant un baiser ou même juste pendant que vous parlez, est l'un des gestes les plus cinématographiques que tu puisses faire.
+- **C-180** — C'est la confiance sans mots.
+- **C-181** — Il dit regarde-moi.
+- **C-182** — Et quand il est fait gentiment avec un contact visuel, il est magnétique, parce que ce geste la fait se sentir complètement vue.
+- **C-183** — Comme si tu n'étais pas seulement en train de toucher son visage, mais toute sa présence.
+- **C-184** — C'est tendre, mais chargé, délicat, mais profondément intime.
+- **C-185** — Et ce qui est drôle, c'est que chaque femme aime secrètement ce moment, mais aucune ne l'admettra à voix haute, parce que ça se sent comme quelque chose sorti d'un film.
+- **C-186** — Le genre de moment qui la prend au dépourvu, lui vole son souffle et reste à se rejouer dans son esprit pendant des jours.
+- **C-187** — Alors oui, mon ami, fais-le bien.
+- **C-188** — Et non seulement tu vas toucher sa peau, tu vas toucher sa mémoire, tu vas t'installer dans son esprit d'une façon qu'aucun autre homme n'a réussi.
+- **C-189** — Mais j'ai besoin que tu comprennes quelque chose de crucial sur tous ces touchers.
+- **C-190** — Ce ne sont pas des trucs isolés, ce ne sont pas des techniques que tu appliques mécaniquement comme si tu suivais un manuel d'instruction.
+- **C-191** — Ces touchers fonctionnent parce qu'ils communiquent quelque chose de plus profond.
+- **C-192** — Ils communiquent de la présence, ils communiquent de la confiance.
+- **C-193** — Ils communiquent que tu es un homme qui sait ce qu'il veut et n'a pas peur de le prendre.
+- **C-194** — Les femmes peuvent agir comme si elles étaient mystérieuses, comme si elles étaient impossibles à comprendre, mais dans leur noyau, elles aspirent à la connexion autant que les hommes.
+- **C-195** — Le toucher physique est leur langage de sécurité et d'intimité.
+- **C-196** — C'est comment elles se sentent vues, choisies et émotionnellement vivant.
+- **C-197** — Quand ces touchers se font correctement, non seulement tu crées de l'alchimie, tu crées de la confiance.
+- **C-198** — Et ça, c'est la différence entre attraction et connexion véritable.
+- **C-199** — Tu verras, mon ami, la plupart des hommes passent des années à essayer de déchiffrer quoi dire, quel message envoyer, quelle conversation avoir.
+- **C-200** — Mais ils oublient complètement le langage le plus puissant qui existe entre hommes et femmes, le langage du toucher physique.
+- **C-201** — Parce que les mots peuvent mentir, les mots peuvent manipuler, mais le toucher ne ment pas.
+- **C-202** — Le toucher révèle ta véritable énergie.
+- **C-203** — Quand toi, tu touches une femme avec la confiance d'un homme qui connaît sa valeur, elle le sent.
+- **C-204** — Quand tu la touches avec la présence de quelqu'un qui est complètement là avec elle, elle l'enregistre au niveau subconscient.
+- **C-205** — Et quand tu combines ces huit touchers avec ta présence masculine authentique, tu deviens quelque chose qu'elle ne peut trouver chez aucun autre homme.
+- **C-206** — Comme le comprenait Machiavel profondément, le pouvoir véritable n'a pas besoin de s'annoncer, il se sent.
+- **C-207** — Et quand une femme sent ton pouvoir à travers ses toucher, quand elle expérimente ta présence masculine de cette façon si viscérale, il n'y a pas de conversation au monde qui puisse rivaliser avec ça.
+- **C-208** — Parce que tu ne fais pas appel à son esprit logique, tu parles directement avec son corps, avec son système nerveux, avec cette partie d'elle que tu ne peux pas rationaliser ni contrôler.
+- **C-209** — Mais mon ami, j'ai besoin que tu comprennes quelque chose d'important.
+- **C-210** — Cette connaissance que tu viens de recevoir est extrêmement puissante.
+- **C-211** — Avec ces huit touchers, tu peux créer des connexions que d'autres personnes tardent des mois à construire.
+- **C-212** — Tu peux générer une attraction que d'autres hommes rêvent seulement d'expérimenter.
+- **C-213** — Mais avec ce pouvoir vient la responsabilité.
+- **C-214** — N'utilise pas ces touchers pour collectionner des femmes et nourrir ton ego.
+- **C-215** — Ne les utilise pas pour jouer avec des émotions et après écarter des personnes.
+- **C-216** — Utilise-les pour créer des connexions réelles avec des femmes qui en valent la peine, pour construire quelque chose d'authentique où les deux s'élèvent.
+- **C-217** — Parce que quand tu utilises ce pouvoir avec intégrité, non seulement tu deviens un homme que les femmes désirent, tu deviens un homme que les femmes respectent.
+- **C-218** — Les règles du jeu existent déjà, je ne les ai pas inventées.
+- **C-219** — Le langage du toucher physique a été ici depuis que les humains existent.
+- **C-220** — Je te montre simplement comment fonctionne la réalité pour que tu puisses utiliser cette connaissance sagement.
+- **C-221** — Maintenant, tu décides quoi faire avec ça.
+- **C-222** — Tu peux être un autre type qui utilise des techniques pour manipuler ou tu peux être l'homme qui comprend le jeu suffisamment bien pour créer quelque chose de réel.
+- **C-223** — Récapitulons rapidement les huit touchers que tu viens d'apprendre.
+- **C-224** — Un, l'étreinte par derrière qui mélange sécurité avec désir.
+- **C-225** — Deux, la main sur la taille, spécialement en public, qui communique fierté et protection.
+- **C-226** — Trois, Jouer avec ses cheveux ou les remettre qui démontre une attention aux détails.
+- **C-227** — 4 Le baiser sur le front qui transmet respect et paix.
+- **C-228** — 5 La main sur la cuisse de façon subtile qui crée une électricité fondée.
+- **C-229** — 6 Le tirage vers toi qui génère adrénaline et alchimie.
+- **C-230** — 7 Le toucher guide dans le bas de son dos qui communique un leadership doux et 8 Le soulèvement de menton qui crée ce moment de cinéma qu'elle n'oublie jamais.
+- **C-231** — Domine ces huit touchers.
+- **C-232** — Applique-les au moment correct avec l'énergie correcte et tu vas noter un changement radical dans comment les femmes te répondent.
+- **C-233** — Non pas parce que tu les manipules, mais parce que finalement tu parles leur langage.
+- **C-234** — Le langage qui va au-delà des mots.
+- **C-235** — Le langage du toucher qui communique ta présence masculine de la façon la plus pure possible.
+- **C-236** — Si cette vidéo t'a ouvert les yeux, si tu as compris quelque chose sur les femmes que tu n'avais jamais compris avant, mets un like maintenant même.
+- **C-237** — Abonne-toi à la chaîne parce que la prochaine vidéo va être encore plus explosive.
+- **C-238** — Je vais te révéler exactement les signes qui te disent quand une femme veut que tu la touches, mais qu'elle ne va pas le dire à voix haute.
+- **C-239** — Les signes subtils qui ne mentent jamais.
+- **C-240** — Partage cette vidéo avec cet ami qui continue de ne pas comprendre pourquoi il ne réussit pas à générer une alchimie physique avec les femmes.
+- **C-241** — Aide-le à se réveiller à cette réalité.
+- **C-242** — Et rappelle-toi mon ami, utilise ce pouvoir avec responsabilité pour créer des connexions réelles, pour construire quelque chose qui en vaille la peine, pas pour détruire des cœurs juste parce que maintenant tu sais comment le faire.
+- **C-243** — On se voit dans la prochaine vidéo où je te révèle les signes inimitables qu'elle attend ton toucher.
+
+## Vidéo D
+
+- **D-001** — Dans les prochaines minutes, ta façon de communiquer avec les femmes changera pour toujours.
+- **D-002** — Je ne te donnerai pas de théorie abstraite, ni de concept vide.
+- **D-003** — Ce que tu es sur le point de découvrir, ce sont 10 secrets conversationnels soutenus par la psychologie appliquée, des techniques qui fonctionnent dans le monde réel et que la plupart des hommes n'apprendront jamais parce qu'ils ont peur d'affronter des vérités inconfortables.
+- **D-004** — Ces secrets transformeront chaque interaction que tu auras.
+- **D-005** — Pendant que d'autres hommes luttent pour maintenir une conversation de 5 minutes, toi, tu auras le pouvoir de créer des connexions magnétiques que les femmes ne pourront pas oublier.
+- **D-006** — Alors, prête attention parce que chaque mot compte.
+- **D-007** — Et avant de commencer, si ce contenu te semble précieux, mets un like à cette vidéo.
+- **D-008** — Cela m'aide à continuer de partager des stratégies qui fonctionnent réellement.
+- **D-009** — Maintenant, oui, allons droit au premier secret.
+- **D-010** — Secret numéro 1.
+- **D-011** — Le pouvoir du désintérêt calibré.
+- **D-012** — Voici la vérité que personne ne te dit.
+- **D-013** — Quand tu démontres trop d'intérêt envers une femme, spécialement au début, tu actives son système d'alarme interne.
+- **D-014** — Son cerveau interprète ton enthousiasme excessif comme une faible disponibilité d'options.
+- **D-015** — En d'autres termes, elle pense que tu es un homme sans option, qui s'accroche désespérément à n'importe quelle opportunité.
+- **D-016** — Mais quand tu calibres ton intérêt, quand tu montres une curiosité authentique mélangée à une pincée d'indifférence, il se passe quelque chose de fascinant.
+- **D-017** — Son radar de survie évolutif se déclenche.
+- **D-018** — Cet homme a des options.
+- **D-019** — Cet homme a de la valeur.
+- **D-020** — J'ai besoin de gagner son attention.
+- **D-021** — Machiavel l'a compris parfaitement quand il a écrit que le désir augmente quand l'objet désiré s'éloigne.
+- **D-022** — Je ne suis pas en train de dire que tu sois un idiot ou que tu l'ignores complètement.
+- **D-023** — Ça, c'est stupide.
+- **D-024** — La clé est dans l'équilibre.
+- **D-025** — Écoute activement, mais ne sois pas pendu à chaque mot comme si c'était de l'or.
+- **D-026** — Pose-lui des questions intéressantes, mais ne la bombarde pas avec 20 questions de suite.
+- **D-027** — Souris quand elle dit quelque chose de drôle, mais ne ris pas exagérément à chaque commentaire qu'elle fait.
+- **D-028** — Cet équilibre communique quelque chose de puissant.
+- **D-029** — Tu es un homme avec du discernement, quelqu'un qui ne donne pas sa validation à n'importe qui.
+- **D-030** — Laisse-moi te donner un exemple réel.
+- **D-031** — J'ai connu un ami, appelons-le Marco, qui échouait toujours avec les femmes.
+- **D-032** — Chaque fois qu'il aimait quelqu'un, il répondait à ses messages en quelques secondes, la comblait de compliments et était disponible 24 heures sur 24.
+- **D-033** — Résultat, il finissait toujours dans la friend zone.
+- **D-034** — Quand je lui ai enseigné ce principe, il a changé son approche.
+- **D-035** — Il a commencé à prendre son temps pour répondre, non pas par je m'en foutisme, mais parce qu'il était réellement occupé à construire sa vie.
+- **D-036** — Il a arrêté de faire des compliments vides et ne reconnaissait que les choses qu'il impressionnait authentiquement.
+- **D-037** — En 3 semaines, la dynamique a changé complètement.
+- **D-038** — Elle a commencé à le chercher plus, à lui demander ce qu'il faisait, à entrer en compétition pour son attention.
+- **D-039** — Le désintérêt calibré n'est pas de la manipulation.
+- **D-040** — C'est se respecter suffisamment pour ne mendier l'attention de personne.
+- **D-041** — C'est comprendre que ton temps et ton énergie sont précieux et que tu ne les investis que dans des personnes qui démontrent les mériter.
+- **D-042** — Quand une femme perçoit cela, son cerveau primitif ne peut pas l'éviter.
+- **D-043** — L'attraction monte en flèche automatiquement.
+- **D-044** — Secret numéro 2.
+- **D-045** — Domine l'art de la tension émotionnelle.
+- **D-046** — Les conversations ennuyeuses tuent l'attraction plus vite que n'importe quelle autre chose.
+- **D-047** — La plupart des hommes parlent de sujets prévisibles, la météo, le travail, la routine quotidienne, des conversations plates qui ne génèrent aucune émotion.
+- **D-048** — Et voici le problème.
+- **D-049** — L'attraction n'existe pas sans émotion.
+- **D-050** — La tension émotionnelle est l'ingrédient secret qui transforme une conversation ordinaire en une expérience mémorable.
+- **D-051** — Quand tu crées des pics et des vallées émotionnelles, quand tu la fais ressentir de la curiosité, de l'amusement, une touche d'incertitude et ensuite du confort, son cerveau libère de la dopamine.
+- **D-052** — Et la dopamine, mon ami, est le neurotransmetteur de l'addiction.
+- **D-053** — Comment crées-tu la tension émotionnelle ?
+- **D-054** — Premièrement, utilise le désaccord joueur.
+- **D-055** — Quand elle dit quelque chose, ne sois pas d'accord avec tout comme un chiot obéissant.
+- **D-056** — Si elle dit qu'elle adore un certain film, tu peux répondre avec un sourire.
+- **D-057** — Intéressant.
+- **D-058** — Ce film est surévalué.
+- **D-059** — Dis-moi pourquoi il te plaît tant et peut-être que tu me convaincras.
+- **D-060** — Cela crée un mini défi.
+- **D-061** — Son cerveau s'active parce qu'elle doit défendre sa position.
+- **D-062** — Et quand finalement tu lui donnes raison sur quelque chose de spécifique, cette reconnaissance a mille fois plus de valeur parce que tu ne l'offres pas gratuitement.
+- **D-063** — Deuxièmement, raconte des histoires avec une structure émotionnelle.
+- **D-064** — Ne dis pas je suis allé à la plage et c'était bien.
+- **D-065** — C'est ennuyeux.
+- **D-066** — Dis le weekend dernier, j'ai fini sur une plage complètement déserte à 3h du matin.
+- **D-067** — Longue histoire, mais ça implique une voiture en panne et une décision discutable.
+- **D-068** — Maintenant, elle est accrochée.
+- **D-069** — Elle veut en savoir plus.
+- **D-070** — Tu as créé une boucle ouverte qui génère de la curiosité.
+- **D-071** — Troisièmement, alterne entre le léger et le profond.
+- **D-072** — Passe de faire des blagues idiotes à lui demander quelque chose qui la fasse réfléchir.
+- **D-073** — Comment ?
+- **D-074** — Quel a été le moment dans ta vie où tu t'es sentie la plus vivant ?
+- **D-075** — Ces changements de registre maintiennent son cerveau constamment stimulé.
+- **D-076** — Elle ne sait jamais à quoi s'attendre de toi.
+- **D-077** — Et ça, c'est magnétique.
+- **D-078** — La tension émotionnelle est comme des montagnes russes.
+- **D-079** — Si tout est plat, les gens s'ennuient.
+- **D-080** — Mais si tu crées des montées et des descentes, des virages inattendus, les gens veulent monter encore et encore.
+- **D-081** — Deviens ces montagnes russes émotionnelles et les femmes ne pourront pas résister à ta compagnie.
+- **D-082** — Secret numéro 3.
+- **D-083** — Le silence stratégique qui amplifie ton pouvoir.
+- **D-084** — Voici une vérité brutale que la plupart des hommes ne comprennent pas.
+- **D-085** — Parler trop tue ton mystère et ton autorité.
+- **D-086** — Les hommes insécurisés remplissent chaque seconde de silence avec des mots parce que le silence les met mal à l'aise.
+- **D-087** — Mais les hommes avec un véritable pouvoir social comprennent que le silence est un outil létal.
+- **D-088** — Quand tu permets que des pauses existent dans la conversation, tu communiques plusieurs choses simultanément.
+- **D-089** — Premièrement, que tu es complètement à l'aise avec toi-même.
+- **D-090** — Tu n'as pas besoin de remplir le vide avec du bruit parce que tu n'as pas peur du silence.
+- **D-091** — Deuxièmement, que tu penses, traite, choisis tes mots soigneusement.
+- **D-092** — Cela te fait paraître réfléchi et stratégique, pas impulsif et anxieux.
+- **D-093** — Machiavel conseillait que les grands leaders parlaient peu, mais quand ils le faisaient, leurs mots avaient du poids.
+- **D-094** — La même chose s'applique en conversation.
+- **D-095** — Quand tu utilises le silence stratégiquement, tes mots acquièrent plus d'impact.
+- **D-096** — Elles prêtent plus d'attention parce qu'elle sait que tu ne gaspilles pas les mots.
+- **D-097** — Laisse-moi te donner un exemple pratique.
+- **D-098** — Imagine qu'elle te pose une question importante.
+- **D-099** — Qu'est-ce que tu cherches dans une relation ?
+- **D-100** — L'homme moyen répond immédiatement avec une réponse générique.
+- **D-101** — Je cherche quelqu'un de loyal, drôle, qui me comprenne.
+- **D-102** — Réponse oubliable.
+- **D-103** — En revanche, quand tu utilises le silence stratégique, tu fais une pause de 3 secondes.
+- **D-104** — Tu la regardes dans les yeux.
+- **D-105** — Tu réfléchis authentiquement et ensuite tu réponds avec calme.
+- **D-106** — Tu sais, c'est une question importante.
+- **D-107** — Je cherche quelqu'un qui me défie, qui n'a pas peur de me dire quand j'ai tort.
+- **D-108** — Quelqu'un avec qui je peux construire quelque chose de réel, pas juste passer le temps.
+- **D-109** — Cette pause a rendu ta réponse 100 fois plus puissante.
+- **D-110** — Tu as communiqué que tu prends les choses au sérieux, que tu n'es pas seulement en train de dire ce qu'elle veut entendre.
+- **D-111** — Le silence fonctionne aussi brillamment après qu'elle dit quelque chose.
+- **D-112** — Si elle te raconte quelque chose de personnel, ne cours pas immédiatement pour remplir l'espace.
+- **D-113** — Laisse ses mots respirer.
+- **D-114** — Acquiesce lentement, maintiens-lui le regard, ensuite réponds.
+- **D-115** — Cette petite pause lui montre que tu es réellement en train de traiter ce qu'elle a dit, que ça t'importe.
+- **D-116** — Le silence crée de la tension et nous avons déjà parlé de pourquoi la tension est magnétique.
+- **D-117** — Quand elle est habituée aux hommes qui parlent sans arrêt, en essayant désespérément de l'impressionner, ton silence calculé te transforme en une énigme.
+- **D-118** — Elle se demandera ce que tu penses.
+- **D-119** — Elle voudra en savoir plus.
+- **D-120** — Et c'est exactement là où tu la veux, curieuse, accrochée, voulant déchiffrer l'homme qui a le contrôle pour être en silence.
+- **D-121** — Secret numéro 4.
+- **D-122** — La validation intermittente qui crée l'addiction.
+- **D-123** — C'est de la psychologie pure.
+- **D-124** — Secret numéro 4.
+- **D-125** — La validation intermittente.
+- **D-126** — Et ça fonctionne parce que c'est programmé dans notre cerveau.
+- **D-127** — Cela s'appelle le renforcement intermittent.
+- **D-128** — Et c'est le même mécanisme qui rend les machines à sous si addictives.
+- **D-129** — Quand tu donnes une validation de façon prévisible, elle perd sa valeur.
+- **D-130** — Quand tu la donnes de façon intermittente, imprévisible, elle devient incroyablement puissante.
+- **D-131** — La plupart des hommes commettent deux erreurs extrêmes.
+- **D-132** — Soit ils ne donnent jamais de validation, essayant d'être le type dur et mystérieux tout le temps, soit ils la donnent constamment, comblant la femme de compliments toutes les 5 minutes.
+- **D-133** — Les deux extrêmes échouent.
+- **D-134** — Le premier paraît froid et désintéressé.
+- **D-135** — Le second paraît désespéré et perd tout son impact.
+- **D-136** — La stratégie correcte est la validation intermittente.
+- **D-137** — Tu donnes une reconnaissance authentique, mais seulement quand c'est réellement justifié.
+- **D-138** — Et quand tu le fais, c'est spécifique et significatif.
+- **D-139** — Ne dis pas tu es belle.
+- **D-140** — Un un ne dis pas tu es belle.
+- **D-141** — C'est générique et elle l'a entendu mille fois.
+- **D-142** — Dis la façon dont tu expliques les choses est incroyablement claire.
+- **D-143** — Ton esprit fonctionne d'une manière qui me fascine.
+- **D-144** — C'est puissant.
+- **D-145** — Parce que tu es en train de valider quelque chose de plus profond que son apparence physique.
+- **D-146** — Tu valides son essence, sa personnalité, sa façon d'être.
+- **D-147** — Mais voici la clé.
+- **D-148** — Tu ne le fais pas chaque fois qu'elle fait quelque chose de bien.
+- **D-149** — Tu le fais sélectivement.
+- **D-150** — Elle partage quelque chose de vulnérable avec toi.
+- **D-151** — Voilà ton moment.
+- **D-152** — Tu la valide.
+- **D-153** — Ça a demandé du courage.
+- **D-154** — C'était à je respecte que tu sois si honnête.
+- **D-155** — Boum.
+- **D-156** — Ce compliment a du poids parce que tu ne l'offres pas à chaque occasion.
+- **D-157** — Elle remarque quand tu es simplement en train d'observer, d'écouter, sans juger, mais sans flatter non plus.
+- **D-158** — Et quand finalement tu lui donnes cette reconnaissance, son cerveau l'enregistre comme quelque chose de spécial, quelque chose de gagné.
+- **D-159** — La neuroscience derrière cela est fascinante.
+- **D-160** — Quand la validation est prévisible, le cerveau s'adapte et cesse de produire de la dopamine.
+- **D-161** — C'est comme manger ta nourriture préférée tous les jours.
+- **D-162** — Finalement, elle perd sa magie.
+- **D-163** — Mais quand la validation est intermittente, le cerveau ne s'adapte jamais complètement.
+- **D-164** — Chaque fois qu'elle arrive, il y a un pic de dopamine.
+- **D-165** — Cet homme m'a reconnu.
+- **D-166** — Ça signifie quelque chose.
+- **D-167** — Un ami à moi, appelons-le Javier, était le roi des compliments vides.
+- **D-168** — Il disait à toute femme qu'elle était la plus belle du monde.
+- **D-169** — Résultat, aucune ne le prenait au sérieux.
+- **D-170** — Je lui ai enseigné ce principe.
+- **D-171** — Commence à observer plus et parler moins.
+- **D-172** — Quand finalement tu donneras un compliment, qu'il soit dévastateur de spécificité.
+- **D-173** — Il a changé son approche complètement.
+- **D-174** — Maintenant, quand il reconnaît quelque chose chez une femme, elle s'en souvient parce qu'elle sait que cet homme ne distribue pas de la validation comme si c'était des prospectus dans la rue.
+- **D-175** — La validation intermittente crée aussi quelque chose de dangereusement efficace.
+- **D-176** — Elle commencera à chercher ton approbation, pas de façon désespérée, mais oui, consciemment.
+- **D-177** — Elle voudra te montrer sa meilleure version parce qu'elle sait que ta reconnaissance a une valeur réelle.
+- **D-178** — Et quand finalement elle la reçoit, l'impact émotionnel est 10 fois plus fort que si tu la lui donnais constamment.
+- **D-179** — Secret numéro 5.
+- **D-180** — Défie-la sans l'agresser.
+- **D-181** — La plupart des hommes tombent dans l'un de deux extrêmes.
+- **D-182** — Soit ils sont complètement soumis, acceptant tout ce qu'elle dit sans rien remettre en question, soit ils sont agressifs, défiant chaque chose de façon conflictuelle.
+- **D-183** — Les deux approches échouent misérablement.
+- **D-184** — L'art est de défier avec grâce.
+- **D-185** — Quand tu la défies de façon joueuse, intelligente, sans agression, tu actives son instinct compétitif de la meilleure manière possible.
+- **D-186** — Son cerveau enregistre.
+- **D-187** — Cet homme n'a pas peur de moi.
+- **D-188** — Il n'essaie pas de me plaire.
+- **D-189** — Il a son propre esprit.
+- **D-190** — Et ça, mon ami, c'est irrésistiblement attirant.
+- **D-191** — Comment le fais-tu correctement ?
+- **D-192** — Premièrement, utilise l'humour comme véhicule.
+- **D-193** — Si elle dit quelque chose comme je suis terrible pour cuisiner, ne réponds pas.
+- **D-194** — Ah, ce n'est pas grave, je cuisinerai pour toi.
+- **D-195** — C'est soumis.
+- **D-196** — Ne dis pas non plus, alors tu es inutile en cuisine.
+- **D-197** — C'est nul.
+- **D-198** — C'est agressif.
+- **D-199** — Au lieu de souris et dis terrible pour cuisiner.
+- **D-200** — C'est un super pouvoir à l'ère d'Uber Eats.
+- **D-201** — Bien que sérieusement, peut-être que tu devrais envisager un cours.
+- **D-202** — Pas pour moi, mais pour ta survie.
+- **D-203** — C'est un défi enveloppé dans l'humour.
+- **D-204** — Tu la piques doucement, mais avec un sourire.
+- **D-205** — Elle rit, mais enregistre aussi que tu n'as pas peur de plaisanter avec elle.
+- **D-206** — Deuxièmement, remets en question ses suppositions quand c'est approprié.
+- **D-207** — Si elle dit tous les hommes sont pareils, beaucoup répondraient non, moi je suis différent.
+- **D-208** — Terrible.
+- **D-209** — Tu tombes dans son cadre.
+- **D-210** — Au lieu de cela, dis intéressante.
+- **D-211** — Généralisation.
+- **D-212** — On dirait que tu as eu de mauvaises expériences.
+- **D-213** — Mais sincèrement, c'est impossible que des millions d'hommes soient identiques.
+- **D-214** — Peut-être que le modèle est dans qui tu choisis, pas dans qui est disponible.
+- **D-215** — Cela la fait réfléchir.
+- **D-216** — Tu es en train de la défier intellectuellement, mais sans l'attaquer personnellement.
+- **D-217** — Machiavel comprenait que les grands stratèges n'acceptaient jamais les règles imposées par d'autres.
+- **D-218** — Ils établissaient toujours leurs propres termes.
+- **D-219** — En conversation, cela signifie ne pas accepter automatiquement son cadre de réalité.
+- **D-220** — Si elle essaie de te mettre à l'épreuve avec des commentaires comme prouve-moi que tu n'es pas comme les autres.
+- **D-221** — N'entre pas en mode défensif.
+- **D-222** — Réponds avec calme.
+- **D-223** — Je n'ai rien à prouver.
+- **D-224** — Connais-moi ou ne me connais pas.
+- **D-225** — C'est ta décision.
+- **D-226** — Boum.
+- **D-227** — Tu viens de retourner le script complètement.
+- **D-228** — Le défi correct inclut aussi d'avoir des opinions fortes.
+- **D-229** — Si elle demande ton opinion sur quelque chose, ne dis pas je ne sais pas ce que tu veux.
+- **D-230** — C'est pathétique.
+- **D-231** — Dis ce que tu penses réellement, même si elle n'est pas d'accord.
+- **D-232** — Elle respectera que tu es une colonne vertébrale.
+- **D-233** — Les femmes ne cherchent pas des hommes sans opinion.
+- **D-234** — Elles cherchent des hommes avec un jugement propre.
+- **D-235** — Un exemple de ma propre vie.
+- **D-236** — Je parlais avec une femme qui insistait sur le fait qu'une certaine série était la meilleure de tous les temps.
+- **D-237** — Au lieu d'être d'accord automatiquement, je lui ai dit regarde, je respecte ton opinion, mais cette série a des trous scénaristiques de la taille d'un camion.
+- **D-238** — Dis-moi ce qui te plaît réellement dedans parce que de ma perspective, c'est surévalué.
+- **D-239** — Ça aurait pu mal finir, mais non.
+- **D-240** — Elle s'est animée, a défendu son point.
+- **D-241** — Nous avons eu un débat amusant et à la fin, elle a dit j'adore que tu n'aies pas peur de dire ce que tu penses.
+- **D-242** — La plupart acquiesce seulement à tout.
+- **D-243** — La défier sans l'agresser, c'est marcher sur la corde raide.
+- **D-244** — Mais quand tu le fais bien, tu crées une dynamique où elle te voit comme un égal, pas comme quelqu'un en dessous d'elle essayant de gagner sa faveur.
+- **D-245** — Et ça change tout.
+- **D-246** — Secret numéro 6.
+- **D-247** — Contrôle le cadre émotionnel de la conversation.
+- **D-248** — Voici une vérité qui changera ta perspective.
+- **D-249** — Chaque conversation a un cadre émotionnel et quelqu'un est toujours en train de le contrôler.
+- **D-250** — Si ce n'est pas toi, c'est elle.
+- **D-251** — Et si elle contrôle le cadre, tu es en train de réagir à sa réalité au lieu de créer la tienne.
+- **D-252** — Contrôler le cadre signifie que toi, tu établis le ton émotionnel, le rythme, la direction de la conversation, pas de façon dictatoriale, mais de façon naturelle et confiante.
+- **D-253** — Quand elle essaie de changer le sujet vers quelque chose qui la bénéficie, tu décides si tu suis ou redonnes.
+- **D-254** — Quand elle essaie de te mettre à l'épreuve avec des commentaires défiants, tu décides si tu entres dans son jeu ou si tu établis un nouveau jeu.
+- **D-255** — La façon la plus puissante de contrôler le cadre est à travers ton état émotionnel.
+- **D-256** — Si tu es tranquille, confiant, détendu, elle s'ajustera inconsciemment à ton Mais si tu es nerveux, anxieux, réactif, elle prendra le contrôle parce que ton énergie est instable.
+- **D-257** — Les humains, nous sommes des créatures sociales.
+- **D-258** — Nous nous synchronisons émotionnellement avec la personne la plus stable dans l'interaction.
+- **D-259** — Imagine ceci.
+- **D-260** — Elle te pose une question piège.
+- **D-261** — Pourquoi devrions-nous continuer à parler ?
+- **D-262** — L'homme moyen entre en panique intérieurement et commence à se justifier.
+- **D-263** — Eh bien, parce que je suis intéressant, parce qu'on pourrait bien s'entendre, parce que Ça, c'est perdre le cadre.
+- **D-264** — Tu es en mode défensif, réagissant à son défi.
+- **D-265** — En revanche, si tu contrôles le cadre, tu souris et dis Parce que je suis sélectif avec mon temps et quelque chose me dit que tu pourrais être quelqu'un qui vaut la peine d'être connu.
+- **D-266** — Mais si tu ne l'es pas, je le découvrirai bientôt.
+- **D-267** — Tu viens de retourner complètement la situation.
+- **D-268** — Maintenant, elle est dans ton cadre où toi, tu es celui qui décide si elle est intéressante, pas l'inverse.
+- **D-269** — Contrôler le cadre signifie aussi ne pas permettre qu'on te mette dans des catégories.
+- **D-270** — Si elle dit Ah, tu es un de ces mecs qui Interromps cette tentative immédiatement.
+- **D-271** — En réalité, je ne suis un de rien.
+- **D-272** — Je suis moi et je ne rentre probablement pas dans les boîtes que tu utilises pour cataloguer les gens.
+- **D-273** — Cela communique l'indépendance mentale.
+- **D-274** — Tu n'acceptes pas d'étiquettes imposées.
+- **D-275** — Machiavel écrivait sur l'importance de ne jamais céder de terrain psychologique.
+- **D-276** — En conversation, céder du terrain signifie accepter des cadres qui te mettent en désavantage.
+- **D-277** — Si elle insinue que tu devrais être en train de l'impressionner et que tu l'acceptes, tu as déjà perdu.
+- **D-278** — Mais si tu maintiens ton cadre de nous sommes deux personnes apprenant à se connaître mutuellement sans hiérarchie prédéfinie, alors l'interaction est équilibrée et saine.
+- **D-279** — Une erreur commune est de confondre contrôler le cadre avec être contrôlant.
+- **D-280** — Ce n'est pas la même chose.
+- **D-281** — Contrôler le cadre, c'est avoir de la clarté sur qui tu es et ne pas permettre que les autres définissent ta réalité.
+- **D-282** — Être contrôlant, c'est essayer de manipuler chaque aspect de l'interaction.
+- **D-283** — Le premier est attirant, le second est toxique.
+- **D-284** — Pratique ça.
+- **D-285** — La prochaine fois que tu parles avec une femme, observe qui contrôle le rythme, le ton, la direction.
+- **D-286** — Si tu découvres que tu es constamment en train de réagir à ce qu'elle dit, tu es dans son cadre.
+- **D-287** — Prends une respiration, recalibre et reviens établir ta propre énergie.
+- **D-288** — Quand tu domines ça, les conversations coulent naturellement en ta faveur.
+- **D-289** — C'est secret numéro 7.
+- **D-290** — Utilise des histoires, pas des données, pour connecter émotionnellement.
+- **D-291** — Voici le problème avec la plupart des hommes.
+- **D-292** — Quand ils parlent d'eux-mêmes, ils récitent leur CV.
+- **D-293** — Je travaille dans telle entreprise.
+- **D-294** — J'ai étudié cette carrière.
+- **D-295** — J'ai ces réussites.
+- **D-296** — Données.
+- **D-297** — De pures données.
+- **D-298** — Et les données ne génèrent pas d'émotion.
+- **D-299** — Les histoires, si.
+- **D-300** — Le cerveau humain est programmé pour les histoires.
+- **D-301** — Durant des milliers d'années, nos ancêtres s'asseyaient autour du feu pour partager des histoires.
+- **D-302** — C'est la façon dont nous traitons l'information et créons la connexion émotionnelle.
+- **D-303** — Quand tu racontes une histoire bien construite, son cerveau libère de l'ocytocine, l'hormone de la connexion et de la confiance.
+- **D-304** — Les données ne font pas ça.
+- **D-305** — Alors, au lieu de dire je suis ingénieur, dis j'ai fini par construire un logiciel qui aide les hôpitaux à gagner du temps en cas d'urgence.
+- **D-306** — Ça sonne dramatique, mais j'ai littéralement été dans un hôpital en voyant comment ils utilisaient mon système durant une crise.
+- **D-307** — C'était surréaliste de voir quelque chose que j'ai fait sur un ordinateur impacter des vies réelles.
+- **D-308** — Tu vois la différence ?
+- **D-309** — Le premier exemple est plat.
+- **D-310** — Le second te fait visualiser la scène, sentir l'émotion.
+- **D-311** — Les meilleures histoires ont trois éléments, contexte, conflit et résolution.
+- **D-312** — Contexte.
+- **D-313** — Où étais-tu ?
+- **D-314** — Que se passait-il ?
+- **D-315** — Conflit.
+- **D-316** — Quel problème a surgi ?
+- **D-317** — Qu'est-ce qui était intéressant ou stimulant ?
+- **D-318** — Résolution.
+- **D-319** — Comment ça s'est terminé ?
+- **D-320** — Qu'as-tu appris ?
+- **D-321** — Qu'est-ce qui était mémorable ?
+- **D-322** — Cette structure maintient les gens accrochés parce que nos cerveaux sont affamés de récits complets.
+- **D-323** — Mais voici l'astuce.
+- **D-324** — Ne raconte pas d'histoires pour frimer.
+- **D-325** — Raconte des histoires qui révèlent ton caractère, ta façon de penser, ton humanité.
+- **D-326** — Les histoires de vulnérabilité bien calibrées sont de l'or pur.
+- **D-327** — Je ne suis pas en train de dire que tu pleures en lui racontant tes traumatismes profonds dans la première conversation.
+- **D-328** — C'est trop.
+- **D-329** — Mais partagez une anecdote où tu as commis une erreur et appris quelque chose.
+- **D-330** — C'est puissant.
+- **D-331** — Ça montre que tu es humain, que tu as une conscience de toi, que tu peux rire de toi-même.
+- **D-332** — Laisse-moi te donner un exemple.
+- **D-333** — J'ai connu un type qui essayait toujours d'impressionner les femmes en parlant de son argent, de sa voiture, de ses voyages chers.
+- **D-334** — Ça ne marchait jamais.
+- **D-335** — Ça semblait vide.
+- **D-336** — Je lui ai appris à raconter des histoires.
+- **D-337** — Au lieu de dire j'ai voyagé au Japon, il a commencé à dire au Japon, j'ai fini perdu à Kyoto à 2h du matin parce que j'ai fait confiance aveuglément à mon GPS.
+- **D-338** — J'ai fini dans une impasse où un monsieur âgé, qui ne parlait pas un mot d'anglais, m'a sauvé en utilisant seulement des gestes et un sourire.
+- **D-339** — Il m'a ramené au chemin principal.
+- **D-340** — Cette interaction de 5 minutes m'a appris plus sur la bonté humaine que tous les temples que j'ai visités.
+- **D-341** — Cette histoire connecte.
+- **D-342** — Il n'est pas en train de frimer.
+- **D-343** — Il est en train de partager une expérience humaine authentique.
+- **D-344** — Les histoires te rendent aussi mémorable.
+- **D-345** — Elle oubliera tes données.
+- **D-346** — Elle oubliera que tu es ingénieur ou comptable, mais elle se souviendra de l'histoire du monsieur japonais, l'anecdote de l'hôpital, la fois où tu as fait quelque chose qui l'a fait rire ou penser.
+- **D-347** — La mémoire humaine fonctionne avec des images et des émotions, pas avec des faits froids.
+- **D-348** — Alors, pratique de raconter des histoires.
+- **D-349** — Elle n'a pas à être parfaite, elle doit juste être authentique.
+- **D-350** — Quand elle te demande sur ta vie, ne récite pas ta biographie LinkedIn.
+- **D-351** — Raconte-lui une histoire qui capture qui tu es réellement et observe comment change complètement son niveau d'intérêt.
+- **D-352** — Secret numéro 8.
+- **D-353** — Domine l'art de la lecture émotionnelle en temps réel.
+- **D-354** — Ce secret sépare les hommes moyens des hommes exceptionnels en conversation.
+- **D-355** — Il ne s'agit pas seulement de ce que tu dis, mais de quand tu le dis.
+- **D-356** — Et pour savoir quand, tu as besoin de lire son état émotionnel en temps réel.
+- **D-357** — La plupart des hommes sont si concentrés sur quoi dire après qu'ils ne prêtent pas attention aux signaux qu'elle envoie constamment.
+- **D-358** — Son langage corporel, son ton de voix, la vitesse de son discours, son niveau d'énergie.
+- **D-359** — Tout cela te dit exactement ce dont a besoin la conversation à ce moment-là.
+- **D-360** — Si elle croise les bras, donne des réponses courtes, regarde son téléphone, c'est évident.
+- **D-361** — Tu es en train de perdre son intérêt, mais beaucoup ignorent ces signaux et continuent de parler, faisant que la situation empire.
+- **D-362** — En revanche, quand tu lis ça, tu peux ajuster.
+- **D-363** — Peut-être que c'est le moment de changer de sujet ou de lui poser une question inattendue qui brise le modèle ou même dire quelque chose que peu ont le courage de dire.
+- **D-364** — Je sens que j'ai perdu ton attention il y a une minute.
+- **D-365** — Qu'est-ce qui s'est passé ?
+- **D-366** — Cela montre de la conscience de soi et de la confiance.
+- **D-367** — D'un autre côté, si elle s'incline vers toi, touche ses cheveux, ris authentiquement, maintiens un contact visuel prolongé.
+- **D-368** — Elle est accrochée.
+- **D-369** — C'est ici que beaucoup commettent l'erreur opposée.
+- **D-370** — Ils deviennent nerveux et ruinent le moment en parlant trop ou en disant quelque chose de stupide.
+- **D-371** — Quand tu lis qu'elle est connectée, maintiens simplement ce que tu es en train de faire.
+- **D-372** — Ne pense pas trop.
+- **D-373** — Continue avec cette énergie.
+- **D-374** — La lecture émotionnelle t'aide aussi à calibrer ta profondeur.
+- **D-375** — Si tu viens de la rencontrer et que tu commences à parler de sujets profonds alors qu'elle est clairement en mode léger et amusant, il y aura un décalage.
+- **D-376** — Mais si tu remarques qu'elle même emmène la conversation vers des sujets plus personnels, c'est ton signal pour approfondir aussi.
+- **D-377** — Cette synchronisation crée la sensation de cette personne me comprend réellement.
+- **D-378** — Laisse-moi te donner un exemple pratique.
+- **D-379** — Je parlais avec quelqu'un dans un café.
+- **D-380** — La conversation allait bien, mais j'ai noté un changement subtil.
+- **D-381** — Son énergie a baissé quand j'ai mentionné quelque chose sur la famille.
+- **D-382** — Je ne l'ai pas ignoré.
+- **D-383** — J'ai fait une pause et j'ai dit j'ai noté que ton énergie a changé quand j'ai mentionné ça.
+- **D-384** — Si c'est un sujet lourd, nous n'avons pas besoin d'en parler.
+- **D-385** — Elle a été agréablement surprise.
+- **D-386** — Elle a apprécié que j'ai noté et respecter ses limites sans la faire se sentir mal à l'aise.
+- **D-387** — Cette simple lecture émotionnelle a approfondi la connexion plus que n'importe quelle technique de conversation.
+- **D-388** — Machiavel comprenait que les grands stratèges n'appliquaient pas la même tactique dans chaque situation.
+- **D-389** — Ils évaluaient le terrain, lisaient leur adversaire et ajustaient leur approche en temps réel.
+- **D-390** — La même chose s'applique ici.
+- **D-391** — Tu ne peux pas avoir un script fixe.
+- **D-392** — Tu as besoin de flexibilité basée sur une lecture émotionnelle constante.
+- **D-393** — Cela requiert de la pratique.
+- **D-394** — Commence par prêter plus d'attention, seulement à ce qu'elle dit, mais à comment elle le dit, pas seulement à ses mots, mais à son énergie.
+- **D-395** — Quand tu domines la lecture émotionnelle, tu peux naviguer n'importe quelle conversation avec grâce, parce que tu sais toujours exactement où tu en es.
+- **D-396** — Secret numéro 9.
+- **D-397** — La vulnérabilité stratégique qui désarme et attire.
+- **D-398** — Voici un concept que beaucoup interprètent mal.
+- **D-399** — Les hommes pensent que montrer n'importe quelle vulnérabilité est de la faiblesse, alors ils construisent des murailles, n'admettent jamais d'erreurs, ne montrent jamais d'humanité, et finissent par paraître des robots froids sans personnalité.
+- **D-400** — D'un autre côté, certains hommes partagent chaque insécurité, chaque problème, chaque traumatisme dans la première conversation.
+- **D-401** — Et ça, c'est écrasant et inapproprié.
+- **D-402** — La clé est dans la vulnérabilité stratégique.
+- **D-403** — Partagez des moments d'humanité authentique, mais calibrés, qui te rendent relatable sans paraître faible.
+- **D-404** — Quand tu le fais bien, tu désarmes ses défenses.
+- **D-405** — Son cerveau enregistre, cet homme est réel.
+- **D-406** — Il ne feint pas d'être parfait.
+- **D-407** — Je peux lui faire confiance.
+- **D-408** — Et la confiance, mon ami, est le pont vers l'attraction profonde.
+- **D-409** — À quoi cela ressemble-t-il en pratique?
+- **D-410** — Ce n'est pas lui raconter toutes tes peurs, c'est partager une anecdote où tu as commis une erreur et appris quelque chose.
+- **D-411** — Une fois, j'ai assumé que je savais ce dont quelqu'un avait besoin sans demander.
+- **D-412** — J'ai fini par lui offrir quelque chose de complètement erroné.
+- **D-413** — J'ai appris qu'écouter est plus important qu'assumer.
+- **D-414** — Cela montre de la conscience de soi et de la croissance.
+- **D-415** — Ce n'est pas de la faiblesse, c'est de la force déguisée en honnêteté.
+- **D-416** — La vulnérabilité stratégique peut aussi être d'admettre quand quelque chose t'a affecté.
+- **D-417** — Si elle partage quelque chose de personnel, au lieu de simplement répondre avec un conseil générique, tu peux dire, ça me rappelle quelque chose que j'ai vécu.
+- **D-418** — Ça a aussi été compliqué.
+- **D-419** — Cette réciprocité de l'équilibre.
+- **D-420** — Tu n'es pas seulement l'homme dur qui a tout résolu.
+- **D-421** — Tu es humain.
+- **D-422** — Mais voici la limite cruciale.
+- **D-423** — N'utilise jamais la vulnérabilité pour chercher validation ou sympathie.
+- **D-424** — Si tu dis j'ai eu une vie difficile, personne ne me comprend.
+- **D-425** — Ça, c'est se plaindre.
+- **D-426** — C'est une énergie de victime.
+- **D-427** — Ça, c'est une énergie de victime.
+- **D-428** — Mais si tu dis j'ai affronté des situations compliquées, mais chacune m'a appris quelque chose de précieux sur moi-même.
+- **D-429** — Ça, c'est de la vulnérabilité depuis une position de force.
+- **D-430** — Un ami à moi avait l'habitude d'être le type qui n'admettait jamais d'erreur.
+- **D-431** — Il avait toujours raison.
+- **D-432** — Il était toujours en contrôle.
+- **D-433** — Les femmes le percevaient comme arrogant et inaccessible.
+- **D-434** — Quand je lui ai enseigné ce concept, il a commencé à partager de petits moments d'humanité.
+- **D-435** — Je ne suis pas fier de ça, mais il y a eu un temps où j'ai priorisé ma carrière sur les personnes qui m'importaient.
+- **D-436** — Ça m'a coûté des relations précieuses.
+- **D-437** — Maintenant, je cherche l'équilibre.
+- **D-438** — Quand il a partagé ça, la femme avec qui il parlait s'est ouverte complètement.
+- **D-439** — Finalement, elle l'a vu comme humain, pas comme une statue inatteignable.
+- **D-440** — La vulnérabilité stratégique inclut aussi d'admettre quand tu ne sais pas quelque chose.
+- **D-441** — Si elle te demande sur un sujet que tu méconnais, n'invente pas.
+- **D-442** — Dis honnêtement, je ne sais pas grand-chose là-dessus.
+- **D-443** — Raconte-moi.
+- **D-444** — Cela montre de la sécurité.
+- **D-445** — Les hommes insécures feignent de tout savoir.
+- **D-446** — Les hommes sûrs admettent ce qu'ils ne savent pas et sont authentiquement intéressés à apprendre.
+- **D-447** — Cette technique fonctionne parce que nous sommes tous fatigués des gens qui feignent la perfection, spécialement sur les réseaux sociaux où tous montrent seulement le meilleur.
+- **D-448** — Quand quelqu'un est authentiquement réel, il se distingue.
+- **D-449** — Et se distinguer en authenticité est la façon la plus puissante d'attirer.
+- **D-450** — Secret numéro 10.
+- **D-451** — Donc donc donc termine la conversation avant elle.
+- **D-452** — C'est peut-être le secret le plus contre-intuitif mais dévastateur d'efficacité.
+- **D-453** — La plupart des hommes allongent les conversations jusqu'à ce qu'elles perdent intérêt, jusqu'à ce que le moment magique s'évapore, jusqu'à ce qu'elle cherche des excuses pour partir.
+- **D-454** — Et alors, quand finalement ça se termine, la dernière impression qu'elle a de toi est que tu n'as pas su quand t'arrêter.
+
+## Vidéo E
+
+- **E-001** — Elle dit à ses amis qu'elle ne sortirait jamais avec un homme plus âgé.
+- **E-002** — Mais alors, elle en rencontre un qui ne la poursuit pas, ne la supplie pas.
+- **E-003** — Et pourtant, sans dire un seul mot, fait que son cœur s'accélère.
+- **E-004** — Ce n'est pas l'argent, ce n'est pas l'apparence, c'est la certitude.
+- **E-005** — Parce qu'une femme peut sentir le doute à des kilomètres, mais quand elle sent ta conviction, elle se rend.
+- **E-006** — Dans cette vidéo, tu découvriras les cinq déclencheurs psychologiques qui font qu'une jeune femme désire un homme plus âgé et les erreurs qui transforment le désir en répulsion.
+- **E-007** — Si tu es nouveau sur la chaîne, abonne-toi et reste jusqu'à la fin de la vidéo.
+- **E-008** — Et au passage, mets un like, partage et profite du contenu.
+- **E-009** — Regarde.
+- **E-010** — Je vais être direct parce que nous sommes assez grands pour ne pas tourner autour du pot.
+- **E-011** — La différence entre l'homme plus âgé qui fait qu'une jeune femme le poursuive et celui qui finit par être l'oncle gênant dont se moquent ses amis, n'est pas dans l'argent, n'est pas dans le physique, n'est même pas dans à quel point ta vie est intéressante.
+- **E-012** — Elle est dans quelque chose de bien plus primitif.
+- **E-013** — Elle est dans la certitude.
+- **E-014** — Et je sais que ça sonne abstrait.
+- **E-015** — Alors, laisse-moi ramener ça sur terre avec quelque chose qui t'est probablement arrivé.
+- **E-016** — Tu es avec elle.
+- **E-017** — Le rendez-vous se passe bien.
+- **E-018** — Il y a des rires.
+- **E-019** — Il y a de l'alchimie.
+- **E-020** — Le moment arrive de se dire au revoir.
+- **E-021** — Et toi, tu sais, tu sais que tu devrais l'embrasser.
+- **E-022** — Mais alors, tu commences à douter.
+- **E-023** — Ce sera trop tôt ?
+- **E-024** — Et si elle pense que je suis un vieux désespéré ?
+- **E-025** — Et si elle me rejette ?
+- **E-026** — Bon, et pendant que toi, tu es là à calculer, à douter, à chercher des signaux plus évidents, elle l'a déjà senti.
+- **E-027** — Elle a senti ton insécurité comme si tu lui avais crié je ne suis pas sûr de moi au visage.
+- **E-028** — Et là, à cet instant précis, quelque chose s'est éteint en elle.
+- **E-029** — Parce que voici la vérité inconfortable que personne ne te dit.
+- **E-030** — Les femmes ont un radar pour le doute, spécialement les jeunes femmes.
+- **E-031** — Elles sont habituées à des types insécures de leur âge, qui ne savent pas ce qu'ils veulent, qui demandent la permission pour tout, qui ont besoin de validation constante.
+- **E-032** — Et quand une jeune femme s'intéresse à un homme plus âgé, sais-tu ce qu'elle cherche au fond ?
+- **E-033** — Elle cherche quelqu'un qui sache déjà qui il est, quelqu'un qui n'ait pas besoin de lui demander où elle veut aller parce qu'il a déjà décidé de l'emmener dans un endroit qu'il sait être parfait.
+- **E-034** — Quelqu'un qui ne lui envoie pas un hey, tu fais quoi ?
+- **E-035** — toutes les trois heures, en attendant qu'elle lui renvoie la sécurité qu'elle est toujours intéressée.
+- **E-036** — Machiavel a écrit sur le pouvoir et la perception il y a plus de 500 ans.
+- **E-037** — Et l'une de ses observations les plus brutales s'applique parfaitement ici.
+- **E-038** — Les gens respectent plus celui qui agit avec conviction que celui qui agit avec bonté, mais sans direction.
+- **E-039** — Il ne s'agit pas de manipuler.
+- **E-040** — Il s'agit de savoir où tu vas.
+- **E-041** — Maintenant, écoute ça avec attention parce que c'est la plus grande erreur que commettent les hommes plus âgés.
+- **E-042** — Ils pensent que parce qu'ils sont plus âgés, ils doivent compenser quelque chose.
+- **E-043** — Alors ils deviennent complaisants, ils demandent trop, demandent la permission pour des choses qui n'ont pas besoin de permission.
+- **E-044** — Ça te dérange si ?
+- **E-045** — C'est bon si.
+- **E-046** — Tu préfères que Mon ami, elle ne veut pas d'un autre gars insécure.
+- **E-047** — Elle en a déjà assez comme ça.
+- **E-048** — Laisse-moi te donner un exemple concret.
+- **E-049** — Au lieu de lui dire où tu aimerais aller quand tu l'invites à sortir, tu lui dis simplement je passe te chercher à 8h.
+- **E-050** — On va aller à cet endroit de cuisine japonaise à la Condesa.
+- **E-051** — Après, on marchera un moment.
+- **E-052** — Mets quelque chose de confortable mais joli.
+- **E-053** — Tu vois la différence ?
+- **E-054** — Tu n'es pas autoritaire.
+- **E-055** — Tu n'es pas contrôlant.
+- **E-056** — Tu es un homme qui sait ce qu'il veut et qui a la confiance de prendre des décisions.
+- **E-057** — Et ça, ça, c'est ce qui la fait se sentir en sécurité avec toi.
+- **E-058** — Parce que voici le secret que personne ne te raconte.
+- **E-059** — Quand toi, tu n'as pas de doute sur toi-même, elle n'en a pas non plus.
+- **E-060** — Quand tu sais que tu es la meilleure option pour elle, elle commence à le croire aussi.
+- **E-061** — Cela s'appelle la certitude.
+- **E-062** — Et c'est le fondement de tout le reste dont nous allons parler dans cette vidéo.
+- **E-063** — Sans certitude, peu importe quelles autres techniques tu utilises, sans certitude, tout le reste tombe.
+- **E-064** — Alors demande-toi maintenant même, combien de fois as-tu arrêté de faire quelque chose avec une femme parce que tu as eu peur ?
+- **E-065** — Combien de fois n'es-tu pas allé pour le baiser ?
+- **E-066** — Tu n'as pas pris la décision.
+- **E-067** — Tu n'as pas dit ce que tu pensais réellement par peur de la perdre.
+- **E-068** — Chaque fois que tu as fait ça, tu as perdu un peu de son attraction.
+- **E-069** — Parce que l'attraction ne se construit pas en étant parfait.
+- **E-070** — Elle se construit en étant décidé.
+- **E-071** — Et si ce que je suis en train de te dire fait sens pour toi, si tu es en train de voir que ces erreurs, tu les as commises toi aussi, reste par ici et abonne-toi à la chaîne parce que nous allons décortiquer ça beaucoup plus à fond.
+- **E-072** — Et crois-moi ce qui vient va changer comment tu vois tes interactions avec les femmes pour toujours.
+- **E-073** — Maintenant bien, la certitude sans stratégie peut te faire paraître arrogant ou pire encore comme un vieux qui ne comprend pas les limites.
+- **E-074** — Alors laisse-moi te montrer le niveau suivant.
+- **E-075** — Comment faire qu'elle travaille pour ta validation sans que tu aies l'air d'un mufle.
+- **E-076** — Ici vient quelque chose qui va sonner contradictoire au début mais reste avec moi.
+- **E-077** — La façon la plus rapide de perdre une jeune femme est d'essayer trop de l'impressionner.
+- **E-078** — Et je sais que ça sonne bizarre parce que tout dans ta tête te dit je suis plus âgé.
+- **E-079** — Je dois lui démontrer pourquoi elle devrait s'intéresser à moi.
+- **E-080** — Alors tu commences à lui jeter des fleurs.
+- **E-081** — Waouh !
+- **E-082** — Comme tu es intelligente.
+- **E-083** — J'adore comment tu penses.
+- **E-084** — Tu es si mature pour ton âge.
+- **E-085** — Et chaque compliment que tu lui donnes est un clou de plus dans le cercueil de l'attraction.
+- **E-086** — Pourquoi ?
+- **E-087** — Parce que tu lui donnes quelque chose qu'elle a déjà en excès.
+- **E-088** — Validation masculine.
+- **E-089** — Penses-y.
+- **E-090** — Si elle a 25 ans et qu'elle est moyennement attirante, elle a déjà 50 types sur Instagram lui disant combien elle est belle.
+- **E-091** — Elle a déjà trois ex petits amis la suppliant de revenir.
+- **E-092** — Elle a déjà des collègues de travail lui faisant des compliments passifs agressifs en attendant leur tour.
+- **E-093** — Tu n'as pas besoin d'être le numéro 51.
+- **E-094** — Tu avez besoin d'être le seul qui ne joue pas à ce jeu.
+- **E-095** — Maintenant, cela ne signifie pas que tu sois froid ou indifférent.
+- **E-096** — Il ne s'agit pas de faire le difficile de façon calculée.
+- **E-097** — Il s'agit de changer complètement ton approche.
+- **E-098** — Au lieu de la valider avec des compliments, valide-la avec ton attention authentique.
+- **E-099** — Laisse-moi t'expliquer la différence.
+- **E-100** — Elle te raconte quelque chose sur son travail, sur un projet sur lequel elle travaille, sur une idée qu'elle a eue.
+- **E-101** — Le typique homme plus âgé qui essaie de l'impressionner dit Waouh, c'est incroyable.
+- **E-102** — Tu es si talentueuse.
+- **E-103** — Quelle chance ils vont avoir de travailler avec toi.
+- **E-104** — Et qu'est-ce qui vient de se passer là ?
+- **E-105** — Tu lui as fermé la conversation.
+- **E-106** — Tu lui as donné le prix final sans qu'elle fasse aucun effort.
+- **E-107** — Maintenant, regarde la différence.
+- **E-108** — Elle te raconte la même chose et toi tu dis Intéressant.
+- **E-109** — Et comment t'est venue cette idée ?
+- **E-110** — Qu'est-ce qui t'a fait penser à cet angle spécifique ?
+- **E-111** — Tu vois, tu ne la flattes pas, mais tu lui donnes quelque chose de bien plus précieux.
+- **E-112** — Tu es en train de lui démontrer que ce qu'elle pense t'importe vraiment, pas seulement à quoi elle ressemble.
+- **E-113** — Tu es en train de la faire approfondir.
+- **E-114** — Tu es en train de la mettre au défi de mieux s'expliquer.
+- **E-115** — Et dans ce processus, quelque chose de fascinant commence à se produire dans son cerveau.
+- **E-116** — Elle commence à travailler pour ton approbation parce qu'inconsciemment, elle se rend compte que tu n'es pas comme les autres, que ta validation ne vient pas gratuitement, que tu as des standards.
+- **E-117** — Et ça, précisément ça, c'est ce qui la fait commencer à se demander Je lui plais ?
+- **E-118** — Me trouve-t-elle intéressante ?
+- **E-119** — Que pense-t-il réellement de moi ?
+- **E-120** — Machiavel comprenait cela dans le contexte du pouvoir politique.
+- **E-121** — Ce qui se donne trop facilement perd toute sa valeur.
+- **E-122** — Je ne dis pas que tu traites les femmes comme des sujets, mais le principe est réel.
+- **E-123** — Ce qui coûte du travail à obtenir est valorisé davantage.
+- **E-124** — Maintenant, voici la partie où beaucoup s'embrouillent.
+- **E-125** — Cela ne signifie pas que tu ignores ce qu'elle te dit.
+- **E-126** — Cela ne signifie pas que tu sois condescendant ou que tu la fasses se sentir stupide.
+- **E-127** — De fait, c'est tout le contraire.
+- **E-128** — Cela signifie que tu la traites comme un égal intellectuel qui doit gagner ton respect, pas comme une princesse qui a besoin que tu la mettes sur un piédestal.
+- **E-129** — Et laisse-moi te donner un autre exemple super spécifique qui ruine tout, les réseaux sociaux.
+- **E-130** — Tu rencontres une jeune femme, tu l'ajoutes sur Instagram et tu commences à mettre un like à toutes ses photos, à lui commenter, à réagir à ses stories.
+- **E-131** — Basiquement, tu es devenu son fan numéro 1.
+- **E-132** — Et qu'est-ce que tu viens de lui communiquer sans dire un seul mot ?
+- **E-133** — Que tu es attentif à elle tout le temps, que tu es disponible, que tu es déjà acquis.
+- **E-134** — En revanche, l'homme qu'elle ne peut pas sortir de sa tête est celui qui a vu ses stories mais n'a pas réagi.
+- **E-135** — Celui qui a mis un like à une photo il y a 2 semaines, mais a ignoré les cinq dernières.
+- **E-136** — Celui qui est clairement en train de vivre sa vie sans être obsédé par elle.
+- **E-137** — Est-ce juste ?
+- **E-138** — Je ne sais pas, mais c'est comme ça que fonctionne l'attraction.
+- **E-139** — La clé est là.
+- **E-140** — Quand tu lui poses des questions authentiques, quand tu la défies intellectuellement, quand tu t'intéresses vraiment à ce qu'elle pense, mais que tu ne la mets pas sur un piédestal juste parce qu'elle existe, tu es en train de lui dire sans mots, je suis quelqu'un de sélectif.
+- **E-141** — Mon approbation signifie quelque chose et je suis encore en train de décider si tu remplis mes standards.
+- **E-142** — Ce cadre mental change tout le jeu parce que maintenant ce n'est plus elle qui est en train d'évaluer si tu es suffisamment bon pour elle.
+- **E-143** — Maintenant, c'est toi qui est en train d'évaluer si elle est suffisamment intéressante pour toi.
+- **E-144** — Et quand tu réussis ce changement de perception, quand elle sent qu'elle doit t'impressionner toi, c'est là qu'elle commence à te poursuivre.
+- **E-145** — Laisse-moi te demander.
+- **E-146** — Combien de fois as-tu ruiné ton opportunité avec une femme en lui donnant trop de validation très vite ?
+- **E-147** — Si ça t'est arrivé, laisse un conseil dans les commentaires qui puisse servir à d'autres hommes qui traversent la même chose.
+- **E-148** — Nous sommes tous passés par là.
+- **E-149** — Maintenant, bien.
+- **E-150** — Ce dont nous venons de parler est puissant, mais il y a quelque chose d'encore plus subtil que tu peux faire pour te positionner comme quelqu'un qui la comprend réellement à un niveau que d'autres ne peuvent pas.
+- **E-151** — Et c'est exactement ce que nous allons voir maintenant.
+- **E-152** — Je vais partager avec toi quelque chose j'ai appris après des années à voir comment interagissent les hommes avec les femmes.
+- **E-153** — La plupart des types parlent pour les femmes.
+- **E-154** — Les hommes qu'elles ne peuvent pas oublier parlent à travers elles.
+- **E-155** — Qu'est-ce que cela signifie?
+- **E-156** — Cela signifie qu'ils ont la capacité de lire entre les lignes, de comprendre ce qu'elle est en train de dire réellement au-delà des mots.
+- **E-157** — Et quand tu es un homme plus âgé interagissant avec une jeune femme, cette capacité te donne un pouvoir presque injuste parce qu'elle est habituée à des gars de son âge qui ont besoin qu'on leur explique tout comme à des enfants, qui ne captent pas les sous-entendus, qui ne comprennent pas ses peurs, ses insécurités, ses motivations réelles.
+- **E-158** — Et alors tu arrives et sans qu'elle te dise rien d'explicite, tu sais déjà quel type de personne elle est.
+- **E-159** — Tu as déjà compris ses modèles.
+- **E-160** — Tu as déjà vu des choses en elle que même ses amis n'ont pas remarqué.
+- **E-161** — Ça la désarme complètement.
+- **E-162** — Cela s'appelle cold reading en anglais, mais je préfère appeler ça lire les gens.
+- **E-163** — Et non, ce n'est pas de la magie.
+- **E-164** — C'est simplement prêter attention aux détails que d'autres ignorent et utiliser ton expérience de vie pour connecter les points.
+- **E-165** — Laisse-moi te donner un exemple concret de comment l'utiliser.
+- **E-166** — Tu parles avec elle et tu remarques de petites choses.
+- **E-167** — Comment elle parle de ses amis, comment elle décrit des situations, quel type d'histoires elle partage.
+- **E-168** — Et après un moment, tu lui dis quelque chose comme ça.
+- **E-169** — Tu sais quelque chose que j'ai remarqué chez toi.
+- **E-170** — Je parie que tu as une très bonne intuition pour lire les gens.
+- **E-171** — Genre, quand une de tes amies arrive avec un nouveau copain qui clairement ne lui convient pas, toi, tu le sais tout de suite.
+- **E-172** — Tu le sens.
+- **E-173** — Je me trompe?
+- **E-174** — 90 % du temps, elle va dire oui, comment tu as su?
+- **E-175** — Et là, tu viens de faire trois choses puissantes.
+- **E-176** — Premièrement, tu lui as démontré que tu prêtes une attention réelle à qui elle est, pas seulement à quoi elle ressemble.
+- **E-177** — Deuxièmement, tu lui as fait un compliment déguisé.
+- **E-178** — Tu lui as dit qu'elle est perspicace, mais sans sonner comme tous les autres qui la flatte pour l'évidence.
+- **E-179** — Troisièmement, et c'est le plus important, tu as créé un pont pour qu'elle t'évalue toi.
+- **E-180** — Parce que maintenant, tu peux lui dire bon, puisque tu as une si bonne intuition, que captes-tu de moi ?
+- **E-181** — Et si la connexion est bonne, elle va dire quelque chose de positif.
+- **E-182** — Elle ne va pas dire je capte de mauvaises ondes parce que ce serait inconfortable.
+- **E-183** — Elle va dire quelque chose comme tu me parais sûr de toi ou tu me donnes une bonne impression ou quelque chose dans ce genre.
+- **E-184** — Et qu'est-ce que tu viens de réussir ?
+- **E-185** — Tu as fait qu'elle te flatte toi sans que ce soit forcé, sans que tu le lui aies demandé directement.
+- **E-186** — Ça, mon ami, c'est du jiu-jitsu conversationnel.
+- **E-187** — Mais il y a quelque chose d'encore plus profond que tu peux faire avec ça.
+- **E-188** — Et c'est ici que la chose devient intéressante.
+- **E-189** — Tu peux utiliser le cold reading pour planter des idées dans son esprit qui facilite la relation.
+- **E-190** — Regarde cet exemple.
+- **E-191** — Tu lui dis, une chose que j'aime chez toi, c'est que tu es des personnes qui, quand elles veulent quelque chose, y vont, peu importe ce que disent ses amis ou sa famille.
+- **E-192** — Si toi tu décides que quelque chose en vaut la peine, tu le poursuis sans demander la permission.
+- **E-193** — Je parie qu'au lycée, s'il y avait un gars qui te plaisait, tu n'attendais pas qu'il fasse le premier pas.
+- **E-194** — Tu prenais l'initiative.
+- **E-195** — Tu vois ce que tu viens de faire ?
+- **E-196** — Tu lui as peint un tableau de qui elle est.
+- **E-197** — Quelqu'un d'indépendant, qui n'a pas besoin d'approbation externe, qui va chercher ce qu'elle veut, peu importe ce que pensent les autres.
+- **E-198** — Et voici ce qui est brillant.
+- **E-199** — Quand elle accepte cette description, et presque toujours elle le parce que c'est flatteur.
+- **E-200** — Tu viens de désarmer son plus grand obstacle pour être avec toi.
+- **E-201** — Parce que soyons honnêtes, l'une des raisons pour lesquelles beaucoup de jeunes femmes hésitent à sortir avec des hommes plus âgés est la peur du jugement social.
+- **E-202** — Que vont dire mes amis ?
+- **E-203** — Que va penser ma famille ?
+- **E-204** — Mais si tu viens de la positionner comme quelqu'un qui n'a besoin de l'approbation de personne, elle-même se donnera la permission d'aller de l'avant avec toi.
+- **E-205** — Machiavel a écrit sur comment les grands leaders ne répondent pas seulement à la réalité, mais la façonnent à travers la perception.
+- **E-206** — Ici, tu es en train de faire la même chose.
+- **E-207** — Tu ne manipules pas.
+- **E-208** — Tu es en train de l'aider à se voir elle-même d'une manière qui lui donne la liberté.
+- **E-209** — Maintenant, laisse-moi te demander quelque chose.
+- **E-210** — À ton avis, qu'est-ce qui fonctionne le mieux pour démontrer que tu comprends réellement une femme ?
+- **E-211** — A.
+- **E-212** — Lui faire une observation spécifique sur sa personnalité qu'elle n'attendait pas.
+- **E-213** — B.
+- **E-214** — Lui poser une question ouverte sur quelque chose qui la passionne et approfondir à partir de là.
+- **E-215** — Écris A ou B dans les commentaires et explique brièvement pourquoi tu as choisi celle-là.
+- **E-216** — Je veux voir quelle approche gagne dans cette vidéo.
+- **E-217** — Parce que la vérité est que les deux fonctionnent, mais dépendent du contexte et du type de connexion que tu es en train de construire.
+- **E-218** — L'important est ceci.
+- **E-219** — Quand tu apprends à lire les gens pour de vrai, quand tu utilises ton expérience de vie pour comprendre ce qui se passe sous la surface, tu deviens quelqu'un de complètement différent de tous les autres hommes dans sa vie.
+- **E-220** — Tu deviens quelqu'un qui la comprend.
+- **E-221** — Et être comprise est l'un des besoins émotionnels les plus profonds qu'a tout être humain.
+- **E-222** — Maintenant, bien.
+- **E-223** — Tout ce dont nous avons parlé, la certitude, ne pas lui donner de validation bon marché, la lire mieux que personne, l'amener dans ton monde, ça marche incroyable.
+- **E-224** — Mais si tu commets l'erreur suivante, tout part en vrille.
+- **E-225** — Et cette erreur est d'essayer de s'insérer dans son monde au lieu de l'amener dans le tien.
+- **E-226** — Laisse-moi te raconter une erreur que je vois tout le temps.
+- **E-227** — Un homme de la quarantaine rencontre une nana de 25 ans.
+- **E-228** — Elle lui plaît.
+- **E-229** — Il veut l'impressionner.
+- **E-230** — Et alors, il commence à enquêter quelle musique elle écoute, quelle série elle regarde, quels endroits elle fréquente.
+- **E-231** — Il télécharge TikTok.
+- **E-232** — Il apprend qui est Bad Bunny.
+- **E-233** — Il va dans des boîtes où tous ont 10 ans de moins que lui.
+- **E-234** — Et il pense qu'il fait la bonne chose.
+- **E-235** — Il pense qu'il est en train de connecter avec elle, mais ce qu'il est réellement en train de faire, c'est de se perdre lui-même.
+- **E-236** — Et voici ce qui est ironique.
+- **E-237** — Une partie de la raison pour laquelle elle s'est senti attirée vers un homme plus âgé en premier lieu est parce qu'il représente quelque chose de distinct de son monde habituel.
+- **E-238** — Elle a déjà des amis de son âge.
+- **E-239** — Elle sait déjà ce que c'est de sortir avec des gars qui vont aux mêmes endroits qu'elle.
+- **E-240** — Elle a déjà vécu cette dynamique mille fois.
+- **E-241** — Quand elle s'intéresse à toi, elle cherche, consciemment ou inconsciemment, l'accès à quelque chose de plus.
+- **E-242** — Il ne s'agit pas que ton monde soit meilleur que le sien, il s'agit qu'il est différent et cette différence est une partie de l'attrait.
+- **E-243** — Alors, quand toi tu abandonnes ton monde pour essayer de t'insérer dans le sien, tu élimines précisément ce qui te rendait intéressant.
+- **E-244** — Machiavel a observé que les princes qui réussissaient le mieux n'étaient pas ceux qui essayaient de plaire à tout le monde, mais ceux qui maintenaient leur identité ferme et faisaient que les autres gravitaient vers eux.
+- **E-245** — Ce n'est pas de la cruauté, c'est de l'authenticité stratégique.
+- **E-246** — Maintenant, cela ne signifie pas que tu méprises ce qu'elle aime.
+- **E-247** — Il ne s'agit pas de lui dire ta musique, c'est de la merde ou tes amis sont immature.
+- **E-248** — Ça te fait passer pour un aigri condescendant.
+- **E-249** — Il s'agit de quelque chose de plus subtil.
+- **E-250** — Tu respectes son monde, mais tu ne vis pas dedans.
+- **E-251** — De temps en temps, tu vas dans cette boîte avec elle.
+- **E-252** — C'est bien.
+- **E-253** — De temps en temps, tu accompagnes son groupe d'amis.
+- **E-254** — Parfait.
+- **E-255** — Mais ça ne devient pas ta vie entière parce que ton véritable pouvoir est de l'amener dans ta réalité.
+- **E-256** — Et c'est ici que ton âge devient un avantage absolu.
+- **E-257** — Tu as des expériences qu'elle n'a pas, des connaissances qu'elle n'a pas, accès à des conversations, des lieux, des activités qui sont complètement nouveaux pour elle.
+- **E-258** — Un exemple réel.
+- **E-259** — Un de mes clients sortait avec une nana de 28 ans.
+- **E-260** — Il en avait 52.
+- **E-261** — Il aimait aller au stand de tir les samedis matin.
+- **E-262** — C'était son rituel, son espace.
+- **E-263** — Il m'a dit je ne crois pas que ça va lui plaire.
+- **E-264** — Probablement qu'elle pense que les armes sont dangereuses ou quelque chose comme ça.
+- **E-265** — Je lui ai répondu tu lui as déjà demandé ou tu supposes seulement.
+- **E-266** — Il l'a emmenée.
+- **E-267** — Elle n'avait jamais tiré de sa vie.
+- **E-268** — Il lui a enseigné depuis zéro comment tenir l'arme, comment viser, comment contrôler la respiration.
+- **E-269** — Ce fut l'un des meilleurs rendez-vous qu'ils aient eu.
+- **E-270** — Pourquoi ça a marché ?
+- **E-271** — Parce qu'il n'essayait pas de l'impressionner.
+- **E-272** — Il partageait quelque chose de réel de sa vie.
+- **E-273** — Et dans ce processus, il l'a faite se sentir comme une adulte, pas comme une petite fille qui a besoin d'être divertie.
+- **E-274** — Et ça, la faire se sentir mature, capable, partie de quelque chose de plus sérieux, est une partie fondamentale du fantasme qu'ont beaucoup de jeunes femmes sur les hommes plus âgés.
+- **E-275** — Elle ne veut pas que tu sois son ami.
+- **E-276** — Elle ne veut pas que tu sois un autre gars insécure déguisé en homme plus âgé.
+- **E-277** — Elle veut que tu l'introduises à des choses qu'elle ne connaît pas.
+- **E-278** — Finances, investissements, comment fonctionne réellement le système, politique sans les cris hystériques des réseaux sociaux, conversations sur le monde qui vont au-delà des commérages et des mèmes.
+- **E-279** — Apprends-lui comment lire un contrat, comment négocier un salaire, comment investir ses premiers 1000 dollars.
+- **E-280** — conversations sont intimes d'une façon que la plupart des hommes ne comprennent pas.
+- **E-281** — Parce que tu es en train de lui démontrer que non seulement elle t'importe physiquement, sa croissance t'importe, son futur.
+- **E-282** — Et cela crée un lien beaucoup plus profond que n'importe quelle nuit de fête.
+- **E-283** — Mais voici l'avertissement le plus important de toute cette vidéo.
+- **E-284** — Jamais, au grand jamais, sous aucune circonstance, ne lui donne de l'argent.
+- **E-285** — Peu m'importe quelle est l'excuse.
+- **E-286** — Peu m'importe si elle a juste besoin d'aide pour le loyer ce mois-ci ou si elle traverse un moment difficile.
+- **E-287** — Au moment où tu introduis l'argent dans l'équation, la nature de la relation change pour toujours.
+- **E-288** — Tu n'es plus son partenaire, tu es son bienfaiteur.
+- **E-289** — Et elle n'est plus avec toi parce qu'elle veut y être, elle y est parce qu'elle a besoin d'y être.
+- **E-290** — Apprends-lui sur l'argent.
+- **E-291** — Partage ta connaissance, mais ne sois pas sa banque.
+- **E-292** — La différence entre un mentor et un partenaire est claire.
+- **E-293** — L'un paie, l'autre inspire.
+- **E-294** — Et si elle est vraiment avec toi pour les bonnes raisons, elle ne va jamais te demander d'argent, point.
+- **E-295** — Maintenant, tout ce dont nous avons parlé jusqu'à présent, la certitude, la faire travailler pour ta validation, la lire mieux que personne, l'amener dans ton monde, ça marche.
+- **E-296** — Regarde.
+- **E-297** — Au final, tout se résume à ceci.
+- **E-298** — Être plus âgé peut être ton plus grand avantage ou ta pire faiblesse.
+- **E-299** — Toi, tu choisis lequel.
+- **E-300** — Si tu maintiens ta certitude, si tu la fais travailler pour ta validation, si tu la comprends mieux que personne, si tu l'amènes dans ton monde au lieu de te perdre dans le sien, et si tu maintiens le contrôle sur toi-même, elle va te poursuivre de façon que tu n'imagines pas.
+- **E-301** — Mais si tu doutes, si tu deviens nécessiteux, si tu abandonnes qui tu es pour lui plaire, tu vas finir par être une autre erreur qu'elle regrette.
+- **E-302** — Ce n'est pas de la manipulation, c'est le jeu et le jouer avec intelligence.
+- **E-303** — Maintenant, je veux que tu fasses quelque chose.
+- **E-304** — Laisse dans les commentaires un conseil qui aurait servi à ton toi plus jeune quand tu as commencé à sortir avec des femmes.
+- **E-305** — Quelque chose que tu as appris à la dure.
+- **E-306** — Aide les autres hommes qui sont là où tu étais.
+- **E-307** — Et si ce contenu t'a servi, reste par ici.
+- **E-308** — Nous allons continuer de décortiquer ces dynamiques sans filtre.
+- **E-309** — On se voit dans la prochaine.
