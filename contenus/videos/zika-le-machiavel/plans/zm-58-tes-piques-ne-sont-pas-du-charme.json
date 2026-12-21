@@ -1,0 +1,482 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-58",
+  "title": "Tes piques ne sont pas du charme",
+  "output": "zm_58_tes_piques_ne_sont_pas_du_charme.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Dakar (rooftop birthday party at dusk, seaside café, small office), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 158,
+  "character": "a 32-year-old Senegalese man, dark skin, short beard, wearing a white shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "TES PIQUES NE SONT PAS DU CHARME",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "TU LA PIQUES POUR QU'ELLE SE JUSTIFIE ?",
+      "segments": [
+        {
+          "text": "Mon frère… tu lui lances des piques, et tu appelles ça du charme ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "du charme"
+          ]
+        },
+        {
+          "text": "Et si elle ne s'attachait pas, mais se défendait ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "se défendait"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire d'Alioune peut t'aider.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a rooftop birthday party in Dakar at dusk, string lights, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "rooftop party, distant music and laughter",
+            "vol": 0.1,
+            "q": "rooftop party"
+          }
+        },
+        {
+          "prompt": "a cup set down on a saucer, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "cup set down on a saucer",
+            "at": "start",
+            "vol": 0.15,
+            "q": "cup saucer"
+          }
+        },
+        {
+          "text": "J'ai un ami, Alioune. Il est agent immobilier à Dakar.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il a appris une « technique » : coller une étiquette.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "une étiquette"
+          ]
+        },
+        {
+          "text": "Il rencontre Ramatoulaye à l'anniversaire d'un collègue.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Elle dit qu'elle sort peu. Il sourit : « Toi, tu dois briser des cœurs. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "briser des cœurs"
+          ]
+        },
+        {
+          "text": "Elle rit, gênée, et s'explique.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "Dakar skyline at dusk from a rooftop, wide shot",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a man in a white shirt holding keys to an apartment, seen from behind",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "people mingling at a rooftop party, silhouettes only",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Elle parle de son yoga. Il dit : « Ah, tout le monde passe par là. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle s'explique encore. Alioune est content.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Au troisième rendez-vous, elle pose sa tasse.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Avec toi, j'ai l'impression de passer un examen. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "un examen"
+          ]
+        },
+        {
+          "text": "« Tout ce que je dis, tu le retournes contre moi. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "contre moi"
+          ]
+        },
+        {
+          "text": "Elle se lève, gentiment. Il n'y aura pas de quatrième rendez-vous.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Le soir, Alioune relit leurs messages.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Pas une seule vraie question. Que des piques.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Que des piques"
+          ]
+        },
+        {
+          "text": "Il la croyait attirée. Elle se défendait.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "se défendait"
+          ]
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups on a seaside café table, ocean behind, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "seaside café, waves, cups",
+            "vol": 0.12,
+            "q": "seaside cafe"
+          }
+        },
+        {
+          "prompt": "a woman's hand setting down a cup firmly, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "an empty chair pushed back from a café table",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a phone with a message thread scrolling, text not readable, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il comprend : faire se justifier quelqu'un, ce n'est pas lui plaire. C'est l'user.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "l'user"
+          ]
+        },
+        {
+          "text": "Une pique sert à se sentir fort. Pas à connaître l'autre.",
+          "pause_after": 1.2,
+          "emphasis": [
+            "se sentir fort"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette on a balcony facing the ocean at night, still",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a phone screen turned off on a table, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il lui écrit : « Tu avais raison. Merci. » Et il s'arrête là.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Plus tard, il rencontre Seynabou, architecte.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Elle parle de son métier. Il demande : « Qu'est-ce qui te plaît, là-dedans ? »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "te plaît"
+          ]
+        },
+        {
+          "text": "Et il écoute la réponse. Sans la retourner contre elle.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle parle longtemps. Cette fois, elle n'a rien à défendre.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "rien à défendre"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an architect's drawings spread on a table, close-up, hands only",
+          "motion": "push_in",
+          "foley": {
+            "text": "ocean breeze on a terrace",
+            "vol": 0.12,
+            "q": "ocean breeze"
+          }
+        },
+        {
+          "prompt": "two people talking on a terrace by the sea, seen from behind, relaxed",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une vraie question a remplacé dix piques. Toi… tu cherches à la connaître, ou à la tester ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two cups on a table, warm light, nobody visible",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tes blagues la font rire, ou la font se justifier ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à ta dernière pique « pour voir sa réaction ».",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-la.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a hand resting on a table next to a cup, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Si elle doit se défendre, ce n'est plus un jeu.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "plus un jeu"
+          ]
+        },
+        {
+          "text": "Remplace l'étiquette par une question : « Et toi, comment tu vois ça ? »",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Taquiner, oui, si vous riez tous les deux. Rabaisser, jamais.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Rabaisser, jamais"
+          ]
+        },
+        {
+          "text": "Si ça la gêne, crois-la. Et arrête.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "D'après Machiavel, chapitre dix-sept du Prince : on peut être respecté, mais il faut éviter d'être haï.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "d'être haï"
+          ]
+        },
+        {
+          "text": "À force de piques, tu deviens celui qu'on évite.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an open notebook with a question mark drawn, close-up",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a door open onto a bright street, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : on ne se rapproche de personne en l'attaquant.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Alors pose de vraies questions. Et écoute !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "vraies questions"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking alone along the Corniche at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Commence au prochain rendez-vous. Avant qu'elle se lève.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over the Dakar coast, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Vraie question",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Vraie question ».",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui confond piques et charme.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a terrace in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Une pique te fait paraître fort. Une question te la fait connaître.",
+    "author": "Mr Zika"
+  }
+}

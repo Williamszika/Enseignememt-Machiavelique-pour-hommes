@@ -1,0 +1,482 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-59",
+  "title": "Ne devine pas qui elle est, demande-le",
+  "output": "zm_59_ne_devine_pas_demande.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Pointe-Noire (pharmacy counter at night, restaurant table, hospital corridor in daylight), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 159,
+  "character": "a 34-year-old Congolese man, dark skin, short hair, glasses, wearing a white pharmacist coat or a dark shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "NE DEVINE PAS, DEMANDE",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "TU LUI DIS QUI ELLE EST ?",
+      "segments": [
+        {
+          "text": "Mon frère… tu lui dis qui elle est, avant même de le lui avoir demandé ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "qui elle est"
+          ]
+        },
+        {
+          "text": "Et si elle avait l'impression que tu parles à une autre ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "à une autre"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire de Stanislas peut changer ton regard.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two glasses on a restaurant table at night, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "quiet restaurant at night, low voices",
+            "vol": 0.1,
+            "q": "restaurant night"
+          }
+        },
+        {
+          "prompt": "a man's hand gesturing confidently mid-sentence, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "pharmacy shelf bottles clinking softly",
+            "at": "start",
+            "vol": 0.15,
+            "q": "bottles clink"
+          }
+        },
+        {
+          "text": "J'ai un ami, Stanislas. Il est pharmacien à Pointe-Noire.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Une vidéo lui a appris à « lire » : deviner, puis affirmer.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "deviner"
+          ]
+        },
+        {
+          "text": "Il sort avec Célestine depuis un mois.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Il lui dit : « Je parie que tu sens quand quelqu'un ment. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Elle sourit : « Comment tu sais ? » Il est fier. Ça marche.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Ça marche"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a pharmacy counter in Pointe-Noire at night, green cross light, nobody visible",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a man in a white coat arranging boxes on shelves, seen from behind",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a phone with a video playing, screen not readable",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il continue. « Toi, tu n'as besoin de personne. » « Toi, tu es forte. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Un soir, elle arrive les yeux fatigués. Son père est à l'hôpital.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Stanislas dit : « Toi, tu es forte. Tu vas gérer. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "Tu vas gérer"
+          ]
+        },
+        {
+          "text": "Elle le regarde longtemps.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "« Tu me dis toujours qui je suis. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "« Mais tu ne m'as jamais demandé comment je vais. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "comment je vais"
+          ]
+        },
+        {
+          "text": "Elle part tôt ce soir-là.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Stanislas reste seul à table.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Que sait-il vraiment d'elle ? Pas grand-chose.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a woman's tired hands around a cup, close-up, face not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "phone ringing in a quiet room",
+            "vol": 0.12,
+            "q": "phone ring"
+          }
+        },
+        {
+          "prompt": "an empty chair across from a man at a restaurant table",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a man sitting alone at a table, profile in shadow",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a phone ringing on a table, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il comprend : il ne la lisait pas. Il lui collait une image qui l'arrangeait.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "une image"
+          ]
+        },
+        {
+          "text": "Deviner, c'est parler de soi. Demander, c'est s'intéresser à l'autre.",
+          "pause_after": 1.2,
+          "emphasis": [
+            "Demander"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette in an empty pharmacy at night, still",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "glasses placed on a closed notebook, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Le lendemain, il l'appelle : « Hier, j'ai répondu à côté. Comment tu vas, vraiment ? »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "vraiment"
+          ]
+        },
+        {
+          "text": "Elle se tait. Puis elle dit : « J'ai peur. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "J'ai peur"
+          ]
+        },
+        {
+          "text": "Il ne dit pas « tu es forte ». Il dit : « Je suis là. Dis-moi. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Je suis là"
+          ]
+        },
+        {
+          "text": "Le samedi, il l'accompagne à l'hôpital. Il écoute.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il apprend des choses qu'aucune vidéo n'aurait devinées.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "aucune vidéo"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a hospital corridor in daylight, two people walking side by side, seen from behind",
+          "motion": "push_in",
+          "foley": {
+            "text": "hospital corridor ambience, soft footsteps",
+            "vol": 0.12,
+            "q": "hospital corridor"
+          }
+        },
+        {
+          "prompt": "two hands near each other on a waiting room bench, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Une question a ouvert ce que dix devinettes fermaient. Toi… que sais-tu vraiment d'elle ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a single lamp over a table with two cups, nobody visible",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tu lui demandes qui elle est, ou tu le décides pour elle ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à une chose que tu crois savoir d'elle, sans l'avoir demandée.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-la.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a hand resting on a table, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Pose des questions ouvertes : « Comment tu vis ça ? » « Qu'est-ce qui compte pour toi ? »",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Écoute la réponse, même si elle ne te flatte pas.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ne te flatte pas"
+          ]
+        },
+        {
+          "text": "Ne lui colle pas d'étiquette, même gentille. Une étiquette, ça enferme.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ça enferme"
+          ]
+        },
+        {
+          "text": "Quand elle va mal, demande-lui ce dont elle a besoin.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "D'après Machiavel, chapitre vingt-trois du Prince : celui qui veut la vérité doit être un grand demandeur.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "grand demandeur"
+          ]
+        },
+        {
+          "text": "Pas un grand devin.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs facing each other in a quiet room, morning light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "an open door onto a bright street, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : aucune technique ne remplace une question sincère.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "une question sincère"
+          ]
+        },
+        {
+          "text": "Alors demande. Et écoute vraiment !",
+          "pause_after": 1.0,
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking alone along the Pointe-Noire seafront at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Commence ce soir. Une vraie question, une seule.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over the Pointe-Noire coast, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Comment tu vas",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Comment tu vas ».",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui croit tout deviner.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a balcony in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Ne devine pas qui elle est. Demande-le, et écoute.",
+    "author": "Mr Zika"
+  }
+}
