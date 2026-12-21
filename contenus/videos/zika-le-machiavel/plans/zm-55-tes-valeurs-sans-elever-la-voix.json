@@ -1,0 +1,482 @@
+{
+  "rubrique": "Zika le Machiavel",
+  "episode": "ZM-55",
+  "title": "Tes valeurs, sans élever la voix",
+  "output": "zm_55_tes_valeurs_sans_elever_la_voix.mp4",
+  "intro": {
+    "title_card": false
+  },
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "voice_id": "5l4ttmr4SKNgi0HnOelT",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "use_speaker_boost": true,
+      "speed": 1.03
+    }
+  },
+  "image_provider": null,
+  "style": "cinematic vertical photo, Kpalimé (green hills, waterfall path, courtyard dinner at night), warm lamps and soft daylight, chiaroscuro, shallow depth of field, 35mm film grain, no text, no logos, no faces visible, no children's faces",
+  "negative": "text, letters, subtitles, logo, watermark, brand names, extra fingers, deformed hands, distorted face, blurry, oversaturated, cartoon, children's faces",
+  "seed": 155,
+  "character": "a 31-year-old Togolese man, dark skin, short hair, wearing a khaki shirt, seen from behind or in profile, face never sharp",
+  "music": {
+    "generate": false
+  },
+  "room_tone": 0.02,
+  "sons": {
+    "source": "reel"
+  },
+  "cover": {
+    "text": "TES VALEURS, SANS CRIER",
+    "shot": 0
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "register": "ferme",
+      "look": "sombre",
+      "hook_text": "TU DIS OUI À TOUT POUR PLAIRE ?",
+      "segments": [
+        {
+          "text": "Mon frère… tu dis oui à tout pour qu'elle t'apprécie ?",
+          "pause_after": 0.7,
+          "emphasis": [
+            "oui à tout"
+          ]
+        },
+        {
+          "text": "Et si, à force, il ne restait plus rien de toi ?",
+          "pause_after": 0.6,
+          "emphasis": [
+            "plus rien de toi"
+          ]
+        },
+        {
+          "text": "Reste avec moi. L'histoire de Sélom peut te rendre ta voix.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a dinner table in a courtyard at night, plates and glasses, faces not visible",
+          "motion": "push_in",
+          "foley": {
+            "text": "evening courtyard, crickets, distant voices",
+            "vol": 0.1,
+            "q": "courtyard night"
+          }
+        },
+        {
+          "prompt": "a man's hand setting down a glass, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "histoire",
+      "register": "conteur",
+      "look": "souvenir",
+      "segments": [
+        {
+          "text": "Je vais te raconter une histoire.",
+          "pause_after": 0.6,
+          "sfx": {
+            "text": "glass set down on a wooden table",
+            "at": "start",
+            "vol": 0.15,
+            "q": "glass table"
+          }
+        },
+        {
+          "text": "J'ai un ami, Sélom. Il est guide touristique à Kpalimé.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Depuis trois mois, il fréquente Laure.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il rit à toutes les blagues, il est d'accord sur tout.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Même quand il n'est pas d'accord.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "pas d'accord"
+          ]
+        },
+        {
+          "text": "Un samedi, chez elle, son cousin lui propose un arrangement.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "green hills of Kpalimé at morning, wide shot",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a guide's backpack and hiking stick by a door, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a forest path leading to a waterfall, nobody visible",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "situation",
+      "register": "conteur",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "« Tu gonfles les prix des touristes, et on partage. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "on partage"
+          ]
+        },
+        {
+          "text": "Laure sourit : « Allez, Sélom, ce n'est rien. »",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Tous les regards se tournent vers lui.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Sélom sent son ventre se serrer.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Il pense aux familles qu'il guide.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il pense à son père, qui rendait la monnaie jusqu'au dernier franc.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il ouvre la bouche pour dire oui. Comme d'habitude.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "dire oui"
+          ]
+        },
+        {
+          "text": "Et il s'arrête.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "il s'arrête"
+          ]
+        },
+        {
+          "text": "Il pose son verre.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Silence.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "people around a courtyard table at night, seen from behind, warm lamps",
+          "motion": "push_in",
+          "foley": {
+            "text": "plates and laughter at a dinner table",
+            "vol": 0.12,
+            "q": "dinner table"
+          }
+        },
+        {
+          "prompt": "a hand sliding a folded paper across a table, close-up",
+          "motion": "slow_zoom"
+        },
+        {
+          "prompt": "a man sitting still at a table, profile in shadow",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "an old coin purse in an elderly hand, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "declic",
+      "register": "intime",
+      "look": "sombre",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il comprend : depuis trois mois, il s'efface pour être accepté.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "s'efface"
+          ]
+        },
+        {
+          "text": "Et celui qui s'efface ne peut plus rien défendre.",
+          "pause_after": 1.2
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man's silhouette at a table, still, chiaroscuro",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "a glass set down on a wooden table, close-up",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "register": "conteur",
+      "look": "souvenir",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Il dit, calmement : « Non. Ça, je ne le fais pas. »",
+          "pause_after": 0.6,
+          "emphasis": [
+            "je ne le fais pas"
+          ]
+        },
+        {
+          "text": "Il ajoute : « Je ne vous juge pas. Mais ce n'est pas moi. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ce n'est pas moi"
+          ]
+        },
+        {
+          "text": "Pas de leçon. Pas de voix qui monte.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "Pas de voix qui monte"
+          ]
+        },
+        {
+          "text": "Plus tard, Laure lui demande pourquoi. Il explique, simplement.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "Il ne sait pas ce qu'elle décidera. Mais ce soir-là, il dort en paix.",
+          "pause_after": 1.0,
+          "emphasis": [
+            "en paix"
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two people walking on a dark road after dinner, seen from behind",
+          "motion": "push_in",
+          "foley": {
+            "text": "waterfall in the forest, birds",
+            "vol": 0.12,
+            "q": "waterfall"
+          }
+        },
+        {
+          "prompt": "a waterfall at dawn, nobody visible",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "relance",
+      "register": "intime",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Un non calme lui a rendu sa voix. Toi… à quoi as-tu dit oui en pensant non ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a single lamp over an empty table, close-up",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "miroir",
+      "register": "intime",
+      "look": "net",
+      "transition_in": "cut",
+      "segments": [
+        {
+          "text": "Et toi, mon frère ? Tu vis tes valeurs, ou tu les ranges pour plaire ?",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "an empty chair facing the camera in a dim room, single lamp",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "temps_pour_toi",
+      "register": "intime",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Pense à la dernière fois où tu as souri sans être d'accord.",
+          "pause_after": 2.0
+        },
+        {
+          "text": "Tu l'as ? Garde-la.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a hand resting flat on a table, dim light",
+          "motion": "static"
+        }
+      ]
+    },
+    {
+      "id": "conseils",
+      "register": "ferme",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Défendre tes valeurs, ce n'est pas être raide ni arrogant.",
+          "pause_after": 0.8,
+          "emphasis": [
+            "ni arrogant"
+          ]
+        },
+        {
+          "text": "C'est dire non à ce qui va contre toi, même si ça coûte une approbation.",
+          "pause_after": 0.8
+        },
+        {
+          "text": "Dis-le court, sans crier : « Ça, je ne le fais pas. »",
+          "pause_after": 0.8,
+          "emphasis": [
+            "sans crier"
+          ]
+        },
+        {
+          "text": "Pas besoin de convaincre. Pas besoin d'humilier. Vis-les, tout simplement.",
+          "pause_after": 0.6
+        },
+        {
+          "text": "D'après Machiavel, chapitre vingt et un du Prince : on estime celui qui se déclare clairement, pas celui qui reste entre deux.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "se déclare clairement"
+          ]
+        },
+        {
+          "text": "Celui qui est d'accord sur tout, on ne sait plus qui il est.",
+          "pause_after": 0.8
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a straight path through green hills, morning light",
+          "motion": "push_in"
+        },
+        {
+          "prompt": "an open notebook with a pen, close-up, words not readable",
+          "motion": "slow_zoom"
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "register": "montee",
+      "look": "net",
+      "relance": true,
+      "segments": [
+        {
+          "text": "Et écoute-moi bien : ta paix vaut plus que leur approbation.",
+          "pause_after": 0.6,
+          "emphasis": [
+            "ta paix"
+          ]
+        },
+        {
+          "text": "Alors parle calmement. Et tiens bon !",
+          "pause_after": 1.0,
+          "emphasis": [
+            "tiens bon"
+          ],
+          "color": "rouge"
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "a man walking alone on a hill road at sunrise, seen from behind",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "appel",
+      "register": "solennel",
+      "look": "net",
+      "segments": [
+        {
+          "text": "Commence aujourd'hui. N'attends pas d'avoir disparu.",
+          "pause_after": 1.5
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "sunrise over Kpalimé hills, wide shot",
+          "motion": "push_in"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "register": "intime",
+      "look": "net",
+      "on_screen": "ABONNE-TOI · 🔔",
+      "comment_word": "Calmement",
+      "segments": [
+        {
+          "text": "Écris en commentaire « Calmement ».",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Envoie cette vidéo à l'ami qui dit oui à tout.",
+          "pause_after": 0.5
+        },
+        {
+          "text": "Abonne-toi et active la cloche : chaque mercredi, d'homme à homme.",
+          "pause_after": 1.0
+        }
+      ],
+      "shots": [
+        {
+          "prompt": "two chairs on a terrace in morning light, nobody visible",
+          "motion": "static"
+        }
+      ]
+    }
+  ],
+  "quote": {
+    "text": "Tes valeurs n'ont pas besoin de cris. Elles ont besoin de toi.",
+    "author": "Mr Zika"
+  }
+}
